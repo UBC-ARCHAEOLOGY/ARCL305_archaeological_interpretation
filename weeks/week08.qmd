@@ -1,28 +1,270 @@
 ---
 title: "Week 8 — Technology, Skill, and Practice"
 toc: true
+toc-depth: 3
+back-to-top-navigation: false
 ---
+
+<style>
+.week08-feedback {
+  border: 1px solid #9aaaba;
+  border-radius: .35rem;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+}
+.week08-feedback > summary {
+  color: #153a60;
+  cursor: pointer;
+  font-weight: 600;
+}
+.week08-feedback > summary:focus-visible {
+  outline: 2px solid #245aa0;
+  outline-offset: .2rem;
+}
+.week08-feedback > p {
+  margin: .6rem 0 .25rem;
+}
+</style>
 
 ## Overview
 
-Study guide forthcoming.
+A cuneiform tablet carries a message and preserves traces of the work that made writing possible. At Amarna, some scholarly tablets were heated even though they were likely to stay where they were made. These tablets bring a question about learning into a study of clay and fire.
 
-## Key Questions
+### Central archaeological question
 
-Content forthcoming.
+**How can archaeologists move from traces of manufacture to a defensible claim about what people learned and how they organized the work?**
 
-## Key Concepts
+### Learning objectives
 
-Content forthcoming.
+- Reconstruct a tablet-making sequence and distinguish surviving traces from proposed steps.
+- Explain how mineral changes can bracket a firing temperature.
+- Distinguish clay provenance, place of manufacture, and findspot.
+- Compare training and retention as explanations for firing scholarly tablets.
+- Identify evidence that could support a claim about who performed or learned an operation.
 
-## Required Readings
+## Part I. Reconstruct the work
 
-See the [course syllabus](../syllabus.qmd).
+Begin with a practical sequence. Workers obtain and prepare suitable clay, shape a surface that can take an impression, make signs with a stylus, and let the tablet harden. Drying and firing are different processes. A worker could finish a tablet without firing it, or reuse unfired clay. Describe these alternatives before deciding what happened to a particular object.
 
-## Lecture Materials
+Archaeologists use **chaîne opératoire** to follow a sequence of operations and investigate the knowledge and choices involved. The lecture distinguishes listing steps from explaining why people followed a particular sequence (updated lecture PDF, pp. 21–25). Dobres (2010:104–108) distinguishes approaches that emphasize practical performance from those that emphasize cultural reasons for doing things a certain way. Both questions apply here. Clay consistency matters to the legibility of a sign. Shared routines and arrangements for getting clay help explain why a particular way of working persists. A usable description asks what the clay permitted, how someone learned to judge it, and who had access to the clay and facilities. Miller (2007:29–31) distinguishes tracking changes to the material from investigating the movements that produced them. An analysis of gesture asks, for example, how a worker turned or supported the tablet while impressing signs. Clay preparation, writing, and firing might also have been divided among several people. The sequence alone cannot tell us how the tasks were assigned.
 
-Lecture materials forthcoming.
+![Follow the operations from clay to a finished tablet. Compare the traces that survive at each stage. Where would the analyst need evidence beyond the finished tablet? Original teaching diagram based on the updated lecture PDF, pp. 22–25, and Mynářová (2025:350–356, tables 2–3).](figures/week08-tablet-sequence.svg){fig-alt="Four tablet-making operations and their traces. Mineral inclusions can constrain clay source. Surface and edge marks could show forming, but the Amarna preparation routine is poorly documented. Wedges record stylus action. Mineral alteration can indicate heating without identifying a worker."}
 
-## Weekly Reflection
+## Part II. Read the traces separately
 
-See [Assignments](../assignments/index.qmd).
+**Clay composition** helps identify a likely raw-material source. **Form and impressions** can preserve shaping and writing decisions. **Evidence of heating** addresses what happened to the material. **Find context** tells us where the object entered the recovered deposits. Ingold’s account of changing material properties (2007:1, 14–15) helps explain why the timing of the work matters. Clay that readily takes a stylus impression while moist behaves differently as it dries. A scribe had to judge when to work the surface. The preserved impressions show that the clay could take marks at that point, while leaving the exact moisture and preparation routine open. A tablet can be written in a tradition learned elsewhere even when its clay is local. The object, the technique, and the writing convention may have travelled differently.
+
+To estimate firing, analysts examined thin sections under a petrographic microscope. Minerals differ in the temperatures and conditions under which their structures and optical properties change. In the large Berlin fragment of the gift inventory **EA 14**, glauconite had changed to yellow, while calcite was unchanged. The analysts interpreted that combination as **probably above 500°C and no higher than 700°C** (Mynářová 2025:352, table 2, citing Goren et al.). The altered mineral helps establish the lower end, and the unchanged mineral constrains the upper end when that mineral’s expected response is known. The interpretation depends on the starting material, duration and conditions of heating, and whether useful markers survive. EA 380 provides a contrast: its small sample did not permit an estimate.
+
+Mineral changes record heat exposure. A later fire or post-excavation heating for conservation could also leave traces. Mynářová notes comparable results across collections and no demonstrated modern refiring for the relevant British Museum and Berlin samples. Together with recovery and collection histories, this supports an ancient production step in the correspondence sample (2025:351–352). It leaves room to assess individual tablets separately.
+
+## Part III. Worked case — why fire scholarly tablets?
+
+### Compare three groups
+
+| Comparison | Observation and limit |
+|---|---|
+| Egyptian correspondence and gift inventory | Table 1 lists **12 documents** (11 letters and one inventory). Table 2 reports petrology on **eight document IDs**, counting the two fragments of EA 14 under one ID. Estimates cluster around or below 500°C, with EA 14’s broader bracket and EA 380’s indeterminate sample. Hardening for handling or travel is plausible where a text was meant for dispatch (pp. 350–352). |
+| Scholarly tablets at Amarna | Clay provenance was established for **16 of 31 tablets and fragments** in the scholarly corpus. Thirteen samples were assigned to Egypt and three to Euphrates sediments, with uncertainty about the exact attribution for some. Estimated Egyptian examples often cluster around or below 500°C. Some are uncertain or probably unfired. For EA 349, the suggestion of up to 700°C lacks clear indicators. Table 3 gives no firing estimate for EA 368 (pp. 352–355). The approximately 800°C scholarly entries are EA 342, EA 344, and EA 356 in Table 3. |
+| Hazor letter EA 227 | **EA 227** (British Museum E29830) was estimated at about **800°C**. The article describes EA 228 as highly fired without giving a numerical estimate. Mynářová compares these imports with older evidence of tablet-making in Hazor and proposes a longer local tradition as one reason for the higher temperature (p. 360). |
+
+![Compare the impressed signs, surviving edges, and scales. Both are scholarly texts recovered at Amarna, but the sampled clay and firing estimates differ. Which differences require laboratory evidence to establish? Obverses excerpted from Mynářová (2025:356, fig. 3a, EA 356, and 358, fig. 4a, EA 358). Photographs by Olaf M. Teßmer, Staatliche Museen zu Berlin – Vorderasiatisches Museum, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Panels cropped from the article pages and placed side by side. [Open full-size comparison](figures/week08-scholarly-tablets.png).](figures/week08-scholarly-tablets.png){fig-alt="Left, the obverse of EA 356, a cracked tablet with rows of wedge impressions. Right, the obverse of EA 358, surviving in separate inscribed pieces. The original scales are preserved. Appearance alone cannot establish the clay source or firing estimate."}
+
+EA 356 (*Adapa and the South Wind*, VAT 348) and EA 358 (an unidentified narrative, VAT 1612 + 2708) make a useful comparison. The former is assigned to Euphrates-region clay and approximately 800°C, while the latter is assigned to Egyptian Esna marl and probably below 500°C, with limited indicators (Mynářová 2025:353–355, table 3). The photographs show the inscribed objects and their condition. The laboratory comparisons supply the material and temperature claims. Mynářová discusses disagreement among analyses over clay attribution, especially for EA 356, and treats several lines of evidence together (p. 355).
+
+### Locate EA 368 carefully
+
+**EA 368** is an Egyptian–Akkadian vocabulary (Ashmolean 1921.1154). Its Nile silt indicates Egyptian material, distinct from the Esna marl common in the sample. Its **findspot** was rubbish fill in Room 8 of Building O49.23 in Amarna’s Main City. Those observations help Mynářová propose manufacture outside the royal scriptorium. Rubbish can move, however, and Nile silt is available in more than one place. To locate the workshop more securely, look for securely associated tablet blanks, matching prepared clay, or waste from shaping or firing (2025:354, table 3).
+
+### Why fire a text likely to stay at Amarna?
+
+Transport may explain firing a dispatch or an imported scholarly copy. It has less force for a scholarly text made and likely used locally. Mynářová argues that firing belonged to the technical practice scribes had to learn alongside inscribing signs (2025:355, 360). Heat gives the argument a specific operation to explain. In Mesopotamia, some unfired exercises could be recycled, which makes it worth asking why local producers made some Amarna exercises durable.
+
+**Training and retention make different predictions.** If completing the whole sequence was part of early training, firing might occur among repetitive elementary exercises, including mistakes and incomplete work, as well as among polished copies. If the aim was retention, one might expect firing to concentrate among finished model or reference texts stored where they could be consulted. Both practices could coexist. Compare genre, completion, context, and firing status across samples with similar preservation. Unfired clay survives differently, so absence can reflect recovery. These are proposed tests. The published analysis does not identify a training session or prove that a pupil operated the fire.
+
+### Compare firing conditions without ranking skill by temperature
+
+Mynářová proposes that caution and less experience with tablet firing may help account for lower temperatures at Amarna. The two possible ovens near the Records Office are candidate facilities. Other updraft kilns at Amarna show that higher temperatures were technically possible, but that does not establish what the Records Office installations were used for or how hot individual tablets became there (2025:355–356, 360). Clay, desired durability, and production routines could also matter. Compare similar clay and tablet purpose, and seek direct evidence linking tablets, waste and installations before claiming that higher temperature reflects more skill.
+
+## Part IV. Learn an operation and organize the work
+
+Dobres (2010:107–111) treats manufacture as socially situated action. A learner might develop a feel for clay moisture by watching, trying, and getting corrected. A specialist might do the firing while apprentices learned to shape or inscribe. Alternatively, apprentices could take on more operations as they gained experience. Either arrangement could produce a fired exercise.
+
+![Read the lecture’s practical and social questions together. Apply them to one operation: what does the clay or fire require, and who could demonstrate the action or control access to the equipment? Updated Week 8 lecture PDF, p. 25. [Open full-size slide](figures/week08-lecture-chain.png).](figures/week08-lecture-chain.png){fig-alt="The lecture contrasts material constraints with social and symbolic action, using the operational sequence to connect material performance to learned conventions and gesture."}
+
+Repeated conventions can support an inference about shared practice. For a stronger claim about learning, compare patterns such as progressively corrected signs, partially finished blanks, and recurring ways of shaping tablets in contexts that also support instruction. For a claim about the division of work, seek independent evidence such as associated tools, firing waste, workspace arrangements, or records identifying roles. As in [Week 6](week06.qmd), give the observation, the reasoning that links it to a claim, and a rival explanation that could also fit.
+
+### Use comparisons to test what a shared technique means
+
+Banning (2026:28–29) uses stone tools to show how refitted flakes and the orientation of scars can reveal decisions made during manufacture. He also cautions that a quickly made tool may be adequate for its task. Apply the same reasoning at Amarna. A low firing estimate may reflect a satisfactory working choice. To argue for learning, look for a sequence of decisions or corrections and compare examples made for similar tasks.
+
+Gyucha and colleagues (2024:9, §9.2) found that some paste-making practices continued in the Szeghalom–Vésztő area across the Late Neolithic to Early Copper Age transition even as vessel forms and decorative repertoires changed. The analyzed Early Copper Age ceramics lacked the vegetal temper found in some earlier examples. At Amarna, the comparison suggests a test: compare sign conventions, clay preparation and firing separately before inferring that they spread together. A recurring technique could reflect shared instruction, access to the same materials, or both.
+
+## Part V. Prepare either Weekly Reflection pathway
+
+Start with a focused question from both required readings. For example: *What would make firing more likely to be part of learning than a later decision to retain a model text?* Identify one production trace, a source locator, a plausible rival account, and a finding that would change your assessment.
+
+- **Pathway A · GenAI Critical Evaluation.** Read the assigned texts before consulting a tool. Ask it to evaluate a specific inference, such as whether Table 3 supports the claim that all local scholarly tablets were fired. Verify its answer against the table and the author’s discussion, and explain what the tool clarified, missed, or distorted in your own one-page, single-spaced reflection. Include your principal prompt and a brief statement about its contribution.
+- **Pathway B · Scholarly Critical Comparison.** Compare two published interpretations on a focused problem. For example, compare Goren and colleagues’ clay attributions with Yellin’s competing interpretation as discussed in Mynářová (2025:355), then evaluate the evidence and assumptions using the original publications where available. State your own conclusion and how it affects the claim you can make about technological learning. The training-versus-retention exercise above helps formulate a question. Retention is a proposed alternative in this guide, so use scholarly sources for the two positions in your submission.
+
+Check the [Weekly Reflections page](../assignments/index.qmd#weekly-reflections-24), the [syllabus](../syllabus.qmd#week-8-technology-skill-and-practice), and Canvas for official deadlines and instructions.
+
+## Critical reading and interpretation practice
+
+### 1. Explain the temperature estimate
+
+A sample has one mineral that changed with heating and another that retained its original properties. What can these observations establish? What information would you need before putting a numerical range on the result?
+
+<details class="week08-feedback">
+<summary>Example response for question 1 — Explain the temperature estimate</summary>
+
+The altered mineral suggests the tablet reached a condition that could produce that change. The unaltered mineral can help constrain the upper end. I would need the mineral identities and experimental information about their responses to heat.
+
+</details>
+
+<details class="week08-feedback">
+<summary>Explanation for question 1 — Explain the temperature estimate</summary>
+
+The estimate comes from bracketing a plausible range. Duration and firing conditions can affect how minerals change, so a single visible alteration rarely supplies an exact temperature.
+
+</details>
+
+### 2. Test the transport explanation
+
+Explain why the Egyptian scholarly tablets matter for evaluating the claim that Amarna tablets were fired to withstand transport. Then propose a finding that would help you distinguish firing as part of scribal training from firing to preserve reference copies.
+
+<details class="week08-feedback">
+<summary>Example response for question 2 — Test the transport explanation</summary>
+
+If local scholarly texts also show firing, hardening for a journey explains only part of the evidence. I would compare repeated beginner exercises with more finished copies suited to retention.
+
+</details>
+
+<details class="week08-feedback">
+<summary>Explanation for question 2 — Test the transport explanation</summary>
+
+Both training and retention can yield fired school texts. The comparison needs evidence about text use and the likelihood that unfired examples would survive and be recovered.
+
+</details>
+
+### 3. Interpret EA 368 at the right scale
+
+What does the Nile silt contribute to the argument about EA 368? What can the fill in which it was found tell us about where it was made? Name one additional observation that would strengthen a workshop attribution.
+
+<details class="week08-feedback">
+<summary>Example response for question 3 — Interpret EA 368 at the right scale</summary>
+
+The Nile silt supports an Egyptian raw-material source and differs from the Esna marl common in the record. The fill locates where the tablet was deposited and recovered. Matching blanks and preparation debris in a securely identified workshop would strengthen a manufacturing attribution.
+
+</details>
+
+<details class="week08-feedback">
+<summary>Explanation for question 3 — Interpret EA 368 at the right scale</summary>
+
+Raw material, production location, and place of discovery are distinct. Discard can move a finished tablet beyond the place where it was made.
+
+</details>
+
+### 4. Read the Hazor comparison
+
+Develop one competing explanation for the temperature contrast between Egyptian tablets and EA 227. Say what you would need to hold comparable before using this contrast to infer a difference in firing experience.
+
+<details class="week08-feedback">
+<summary>Example response for question 4 — Read the Hazor comparison</summary>
+
+Producers may have fired tablets to the temperature they considered sufficient for their intended use. I would compare documents with similar uses and comparable materials, and check how the temperatures were estimated.
+
+</details>
+
+<details class="week08-feedback">
+<summary>Explanation for question 4 — Read the Hazor comparison</summary>
+
+Comparable material, intended use, and analytical method would narrow the alternatives. A repeated difference would still leave a choice among local firing routines, experience, and other factors. Evidence about production history or the operation of installations would help discriminate further.
+
+</details>
+
+### 5. Read a production sequence
+
+A fragment preserves wedge impressions, but its clay source and heating history are unknown. Name one operation you can infer and two you would investigate separately.
+
+<details class="week08-feedback">
+<summary>Example response for question 5 — Read a production sequence</summary>
+
+The wedges support impressing signs into workable clay. Compare the mineral inclusions with source samples to investigate procurement. Investigate heat alteration separately to see whether the material records firing.
+
+</details>
+
+<details class="week08-feedback">
+<summary>Explanation for question 5 — Read a production sequence</summary>
+
+An impression preserves the result of a gesture. It supplies little information about where the clay was obtained or how the finished tablet hardened.
+
+</details>
+
+### 6. Test a claim about learning
+
+An excavated room contains fired tablets with repeated elementary signs, corrected impressions, and matching uninscribed blanks. What could this hypothetical association support? Can it establish who fired the tablets?
+
+<details class="week08-feedback">
+<summary>Example response for question 6 — Test a claim about learning</summary>
+
+If the finds belong to the same activity phase, the repeated and corrected signs together with matching blanks would support supervised inscription and local preparation as possibilities. The fired tablets show heating. Both apprentices and specialist firers could have produced that result.
+
+</details>
+
+<details class="week08-feedback">
+<summary>Explanation for question 6 — Test a claim about learning</summary>
+
+A cluster of related traces strengthens an argument for practice and preparation. To identify who fired the tablets, look for evidence about how tasks were assigned, such as an independently linked workspace or documentary evidence.
+
+</details>
+
+### 7. Connect Dobres to the Amarna case
+
+A workshop consistently used Esna marl for both letters and scholarly texts. Give one practical question and one question about learned routine or access that could explain the shared choice. What evidence would help you compare them?
+
+<details class="week08-feedback">
+<summary>Example response for question 7 — Connect Dobres to the Amarna case</summary>
+
+Test whether Esna marl held wedge impressions or survived handling better than a plausible alternative. Then ask whether access to particular clay stocks or shared teaching habits concentrated marl use within the workshop. Compare clay performance with evidence of procurement and use across independently identified workspaces.
+
+</details>
+
+<details class="week08-feedback">
+<summary>Explanation for question 7 — Connect Dobres to the Amarna case</summary>
+
+A material advantage could help explain the choice, and workshop organization could affect who could make it. The two accounts can work together if there is evidence for both.
+
+</details>
+
+## Self-check
+
+In two or three sentences, use one Amarna tablet or group to state an observation, a qualified interpretation, and an observation that would change your assessment.
+
+<details class="week08-feedback">
+<summary>Example response for the Week 8 self-check — Build and qualify a claim</summary>
+
+Some local scholarly tablets show evidence of firing. This makes practice in finishing tablets plausible, though producers may also have wanted durable reference copies. If comparable preservation and recovery showed that only finished model texts were fired, I would give retention more weight.
+
+</details>
+
+<details class="week08-feedback">
+<summary>Explanation for the Week 8 self-check — Build and qualify a claim</summary>
+
+The example links a measured process to an interpretation and names a rival that could fit. It also identifies a distribution that would change their relative support, while leaving the identity of the person who fired each tablet open.
+
+</details>
+
+## Required readings
+
+- Dobres, Marcia-Anne. 2010. [“Archaeologies of Technology.”](https://go.exlibris.link/WGYKrr6C) *Cambridge Journal of Economics* 34(1), 103–114.
+- Mynářová, Jana. 2025. “Unveiling Materiality: Investigating Cuneiform Tablet Production Tradition in Egypt through Amarna Tablets.” *Cambridge Archaeological Journal* 35(2), 347–363. [Open-access article](https://doi.org/10.1017/S0959774325000101) · [UBC Library link](https://go.exlibris.link/SJwv4sPd)
+
+### Optional and supplementary readings used in this guide
+
+- Banning, E. B. 2026. “Lithic Technology and What We Learn from Stone Tools.” In *Archaeological Reasoning*, pp. 21–46. See pp. 28–29 on inferring decisions from production traces.
+- Gyucha, Attila, and colleagues. 2024. “Potters’ Technological Choices in Turbulent Times.” *Journal of Anthropological Archaeology* 76:101622. See §9.2 on changes in visible style and continuities in some paste recipes.
+- Miller, Heather M.-L. 2007. *Archaeological Approaches to Technology*. See pp. 29–31 on production charts, gestures, and the division of work.
+- Ingold, Tim. 2007. “Materials against Materiality.” *Archaeological Dialogues* 14(1):1–16. A supplementary reading on how material properties change through processes such as drying.
+
+See the [course syllabus](../syllabus.qmd#week-8-technology-skill-and-practice) and the [Week 8 lecture index](../lecture-notes/index.qmd#week-8-technology-skill-and-practice).
