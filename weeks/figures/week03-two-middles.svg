@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 409" width="420" height="409" role="img" aria-labelledby="title desc">
+<title id="title">Two jobs for middle-range reasoning</title><desc id="desc">Binfordian work links firing defects to production and checks for redeposition. Mertonian work asks what produced specialization and compares expected distributions from different social arrangements.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#475A6E"/></marker></defs>
+<rect width="420" height="409" rx="9" fill="#FAF9F5"/>
+<g fill="none" stroke="#475A6E" stroke-width="2" marker-end="url(#arrow)">
+</g>
+<rect x="18" y="16" width="384" height="172" rx="7" fill="#E8F0FA" stroke="#245AA0"/>
+<text x="210.0" y="45" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#245AA0">Binfordian · link traces to processes</text>
+<text x="210.0" y="74" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Could firing produce these defects?</text>
+<text x="210.0" y="97" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Compare with experimentally fired pots.</text>
+<text x="210.0" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">To locate a workshop, check whether</text>
+<text x="210.0" y="143" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">the waste was moved.</text>
+<rect x="18" y="218" width="384" height="172" rx="7" fill="#DFEFEB" stroke="#006A66"/>
+<text x="210.0" y="247" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#006A66">Mertonian · explain a social pattern</text>
+<text x="210.0" y="276" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Could regular buyers sustain specialists?</text>
+<text x="210.0" y="299" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Compare who made and received pots.</text>
+<text x="210.0" y="322" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Check whether access fits exchange</text>
+<text x="210.0" y="345" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">or managed distribution.</text>
+</svg>

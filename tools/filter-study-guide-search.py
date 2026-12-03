@@ -1,4 +1,4 @@
-"""Exclude practice feedback from Quarto search entries for the Week 1, Week 2 and Week 6 guides."""
+"""Exclude practice feedback from Quarto search entries for the Weeks 1, 2, 3 and 6 guides."""
 import json
 import re
 from html import escape, unescape
@@ -52,7 +52,7 @@ def main():
     output = Path('docs')
     index = output / 'search.json'
     entries = json.loads(index.read_text())
-    for week, expected_panels in ((1, 16), (2, 16), (6, 16)):
+    for week, expected_panels in ((1, 16), (2, 16), (3, 16), (6, 16)):
         filter_guide(output, entries, week, expected_panels)
     index.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n')
 

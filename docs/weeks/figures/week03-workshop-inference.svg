@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" width="420" height="520" role="img" aria-labelledby="title desc">
+<title id="title">Workshop inference: from pattern to mechanisms</title><desc id="desc">Recorded defects and firing features motivate a linking argument for local production. With local firing supported, compare exchange demand and institutional provisioning through their different predictions for the distribution of goods.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#475A6E"/></marker></defs>
+<rect width="420" height="520" rx="9" fill="#FAF9F5"/>
+<g fill="none" stroke="#475A6E" stroke-width="2" marker-end="url(#arrow)">
+<path d="M210 108V134"/>
+<path d="M210 253V277H108V301"/>
+<path d="M210 277H312V301"/>
+<path d="M108 438V450H148V461"/>
+<path d="M312 438V450H272V461"/>
+</g>
+<rect x="23" y="15" width="374" height="93" rx="7" fill="#E8F0FA" stroke="#245AA0"/>
+<text x="210.0" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#245AA0">Record the pattern</text>
+<text x="210.0" y="73" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Firing defects and features recur</text>
+<text x="210.0" y="96" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">in several excavated compounds.</text>
+<rect x="23" y="137" width="374" height="116" rx="7" fill="#DFEFEB" stroke="#006A66"/>
+<text x="210.0" y="166" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#006A66">Link traces to local production</text>
+<text x="210.0" y="195" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Compare firing defects with experiments.</text>
+<text x="210.0" y="218" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Check in-place heat effects and refits.</text>
+<text x="210.0" y="241" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Test whether waste was dumped there.</text>
+<rect x="12" y="304" width="192" height="134" rx="7" fill="#F7E8CF" stroke="#854600"/>
+<text x="108.0" y="333" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#854600">Market demand</text>
+<text x="108.0" y="362" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Regular buyers</text>
+<text x="108.0" y="385" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">support specialists.</text>
+<text x="108.0" y="408" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Check for dispersed</text>
+<text x="108.0" y="431" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">household access.</text>
+<rect x="216" y="304" width="192" height="134" rx="7" fill="#F7E8CF" stroke="#854600"/>
+<text x="312.0" y="333" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#854600">Managed supply</text>
+<text x="312.0" y="362" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Authorities direct</text>
+<text x="312.0" y="385" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">supply and labour.</text>
+<text x="312.0" y="408" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">Check for restricted</text>
+<text x="312.0" y="431" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#15263B">collection or delivery.</text>
+<rect x="42" y="464" width="336" height="47" rx="7" fill="#DFEFEB" stroke="#006A66"/>
+<text x="210.0" y="493" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#006A66">Compare with dated evidence</text>
+</svg>

@@ -2,1261 +2,304 @@
 title: "Week 3 — Levels of Archaeological Interpretation"
 toc: true
 toc-depth: 3
+back-to-top-navigation: false
 ---
 
+<style>
+.week03-feedback {
+  border: 1px solid #9aaaba;
+  border-radius: .35rem;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+}
+.week03-feedback > summary {
+  color: #153a60;
+  cursor: pointer;
+  font-weight: 600;
+}
+.week03-feedback > summary:focus-visible {
+  outline: 2px solid #245aa0;
+  outline-offset: .2rem;
+}
+.week03-feedback > p {
+  margin: .6rem 0 .25rem;
+}
+</style>
 
-## Central Question
-
-**How can archaeologists move responsibly from material traces in the
-present to explanations of past human behavior, social organization, and
-historical change?**
-
-Archaeological evidence does not narrate the past by itself.
-Archaeologists observe artifacts, features, sediments, bones, chemical
-signatures, spatial distributions, buildings, and landscapes in the
-present. They then construct arguments that connect those observations
-to claims about activities, institutions, meanings, and processes that
-usually cannot be observed directly.
-
-This makes Week 3 fundamentally about **epistemology**: how
-archaeological knowledge is possible, how it is justified, and how we
-decide whether one interpretation is better supported than another.
-
-The central position developed in the lecture is:
-
-> **Archaeological knowledge is theory-mediated but materially
-> constrained.**
-
-"Theory-mediated" means that observations and interpretations depend on
-concepts, classifications, methods, comparisons, background knowledge,
-and research questions. "Materially constrained" means that
-archaeologists cannot simply make the past mean anything they want.
-Evidence can conflict with expectations, weaken an interpretation,
-support alternatives, and force researchers to revise what they thought
-they knew.
-
-# 1. From Evidence to Interpretation
-
-``` text
-PRESENT OBSERVATIONS
-artifacts | features | bones | sediments | isotopes | spatial patterns
-                              ↓
-                    INFERENTIAL REASONING
-              concepts | methods | comparison |
-             formation theory | background knowledge
-                              ↓
-CLAIMS ABOUT THE PAST
-behavior | mobility | economy | social organization | historical change
-```
-
-The middle part is crucial. An object does not automatically tell us
-what happened. We need an **inferential warrant**: a reason for
-believing that observed evidence supports a claim.
-
-Finding many imported obsidian blades at a settlement, for example,
-establishes an observation. It does not by itself establish a market
-economy. Archaeologists would need to ask how the obsidian arrived, who
-had access to it, how it was distributed, whether exchange was
-centralized or decentralized, and what alternative mechanisms could
-produce the same pattern.
-
-The archaeological record is therefore neither a transparent set of
-facts nor an arbitrary text.
-
-# 2. What Is Epistemology?
-
-**Epistemology** is the study of knowledge: its sources, limits,
-justification, and reliability.
-
-For archaeology, the problem is unusually sharp because archaeologists
-normally cannot observe the people and processes they study directly.
-Banning emphasizes that archaeology shares this difficulty with other
-**historical disciplines** that reconstruct past events from evidence
-available now.
-
-The fundamental question is:
-
-> **How do we know what we think we know about the past?**
-
-How do we know that a stone edge was used for cutting? That a person
-migrated? That households participated in markets? That political
-authority became more centralized? Epistemology asks what makes those
-claims warranted rather than merely possible.
-
-# 3. Trigger's Three Epistemological Orientations
-
-Bruce Trigger uses three broad traditions to organize debates about
-archaeological knowledge:
-
-  ------------------------------------------------------------------------
-  Orientation       Main emphasis     Major contribution Major risk
-  ----------------- ----------------- ------------------ -----------------
-  **Positivism**    Observation,      Explicit and       Reductionism or
-                    hypothesis        testable arguments overly narrow
-                    testing,                             accounts of human
-                    empirical                            action
-                    regularity                           
 
-  **Idealism**      Meaning,          Recognizes agency, Interpretation
-                    intention,        meaning, and       can become
-                    culturally        theory-ladenness   difficult to
-                    mediated                             constrain if
-                    perception                           taken too far
-
-  **Realism**       External reality  Combines           Requires careful
-                    plus fallible     interpretation     explanation of
-                    knowledge         with evidential    how evidence
-                                      constraint         constrains claims
-  ------------------------------------------------------------------------
+## Overview
 
-These are **analytical tendencies**, not rigid boxes.
+In [Week 2](week02.qmd), the section drawing showed why a flake beside a charcoal patch in plan might belong to a different deposit. Week 3 carries that care into a larger question. If a scatter really is production refuse, what would it take to identify a workshop, and what further evidence might explain how its products reached other households?
 
-# 4. Positivism: Observation and Testing
+### Central archaeological question
 
-Positivism emphasizes disciplined observation, explicit propositions,
-comparison, and empirical testing. This orientation strongly influenced
-**processual archaeology** or the **New Archaeology** of the 1960s and
-1970s. Processual archaeologists argued that archaeology should move
-beyond description and chronology toward explanation.
+**How do archaeologists move from a material pattern to an explanation of past social life?**
 
-Its strength is methodological explicitness. Researchers should identify
-what they are explaining, what variables matter, what relationship is
-proposed, what evidence should exist if the explanation is correct, and
-what would count against it.
+### Learning objectives
 
-But strict positivist approaches can become reductive. Human beings do
-not simply respond mechanically to environmental or economic pressures.
-Meaning, ideology, history, agency, identity, and power can also affect
-behavior.
+- Distinguish observed patterns, linking arguments and explanations of social organization.
+- Identify the roles of low-level generalizations, middle-level explanations and high-level frameworks.
+- Distinguish Binfordian middle-range reasoning from Mertonian middle-range theory.
+- Compare mechanisms and specify what evidence would change an interpretation.
 
-> **Explanation matters, but explanation must not flatten the complexity
-> of human action.**
+## Part I. From evidence to knowledge
 
-# 5. Idealism: Meaning and Intention
+### What makes a material trace significant?
 
-Idealist approaches emphasize that human action is meaningful. People
-act within culturally constituted worlds. A building is not simply
-shelter. A burial is not simply disposal of a corpse. A pot may be
-simultaneously a tool, commodity, heirloom, status marker, ritual
-object, or sign of belonging.
+Urban and Schortman (2019:1–2) describe finding fragments of conch shell at La Sierra, an inland site in the Naco Valley of northwestern Honduras. Identifying the fragments gave them something to explain. Their occurrence inland and in an archaeological context made the find surprising, because the researchers had not expected imported shell. A coastal source would imply that the material moved, but it would not establish whether people acquired it through down-the-line exchange, direct travel or another route. The event shows how a find can become evidence when it challenges an expectation that the researchers can state and examine.
 
-R. G. Collingwood emphasized reconstructing reasoning and intentions
-involved in past action. Later interpretive and postprocessual
-archaeologies likewise emphasized meaning, symbolism, agency, ideology,
-and historically situated understanding.
+Consider a **hypothetical workshop case** that we will follow this week. Several excavated compounds have fragments with firing defects, heat-altered features and finished pottery. Some comparable compounds have fewer traces of production. The record may support a claim about how pottery was made, where it was made or how producers organized exchange. Each claim has different requirements. An excavator can observe deformation, glaze and position. The conclusion that a concentration is a workshop depends on how those traces came to be together.
 
-A major insight is the **theory-ladenness of observation**. Calling
-something a "house," "temple," "elite burial," "ethnic style," or even
-an "artifact type" already involves concepts and classification.
+### Three orientations toward archaeological knowledge
 
-> **Interpretation is unavoidable; unconstrained interpretation is not
-> enough.**
+**Epistemology** asks what justifies a claim to knowledge. Trigger (2006:28–30) contrasts three approaches used in the lecture. A positivist orientation emphasizes systematically observed regularities and explicit tests. For the workshop case, define what counts as a firing defect and record it consistently before comparing concentrations. Idealist approaches emphasize how ideas, intentions and cultural categories shape what practices mean. The distinction between a gift, an obligation and a sale, for instance, cannot come from household access to pottery alone. A realist approach treats past processes as independent of our theories while recognizing that descriptions of them are fallible and mediated by concepts. An unexpected stratigraphic contact can displace a workshop interpretation even when the original observations were made with that interpretation in mind.
 
-# 6. Realism: Theory-Mediated but Constrained
+**Source reading.** Compare what each orientation takes seriously. In the workshop case, consistent recording helps establish a pattern, while interpreting a transfer as a gift or a sale requires evidence about what the exchange meant to participants. Source ARCL305 Week 3 lecture, slide 4.
 
-Realism provides a way beyond a simple opposition between objective
-facts and subjective interpretation.
+These approaches help us ask why the evidence should matter. Common sense may supply a candidate explanation, such as treating specialized pottery making as a paid occupation because that is familiar today. Explicit reasoning makes the assumption open to comparison with other ways of organizing labour. The archaeological record can constrain those comparisons without determining a single narrative.
 
-A realist position can hold two propositions simultaneously:
+## Part II. Build and test explanations
 
-1.  **Ontological realism:** past events and material processes occurred
-    independently of what archaeologists now think about them.
-2.  **Epistemic fallibilism:** our knowledge is constructed through
-    imperfect concepts, methods, instruments, classifications, and
-    research traditions.
+### Separate production from deposition
 
-This is why archaeological knowledge can be both **constructed** and
-**constrained**. Trigger argues that archaeological data were created
-independently of archaeologists and can therefore resist our
-interpretations.
+A **linking argument** explains why a trace can support an inference about a process. Pottery may deform during firing. A waster in a later dump may therefore be evidence of manufacturing failure somewhere, while its location could record disposal. If misfired fragments refit across a floor beside an in-place firing feature, the link to local production strengthens. If pieces instead refit across the supposed workshop and a younger fill, the deposit’s formation history needs reconsideration. As in [Week 2](week02.qmd), the position of an object and the event that created it may tell different stories.
 
-The point is not certainty. The point is **accountability to evidence**.
+![Inspect the irregular glazed surface and broken edge of the tenth-century waster from Qanat Tepe, Nishapur. The Met identifies this object as production waste. What additional field observations would show whether it was recovered near where it was fired? The Metropolitan Museum of Art, Rogers Fund, 1940, object 40.170.501, [Public Domain](https://www.metmuseum.org/art/collection/search/450171). This object is separate from the hypothetical workshop case.](figures/week03-nishapur-waster.jpg){fig-alt="Close view of a pottery fragment from Nishapur with an irregular brown surface, patches of blue glaze and broken edges."}
 
-# 7. Archaeology Between Science, Social Science, and Humanities
+### Move between observations, candidates and predictions
 
-Is archaeology a science? The readings show why a simple yes/no answer
-is not very useful.
+**Induction** moves from observations to a provisional generalization, such as a recurring association of firing features and wasters in sampled compounds. **Abduction** proposes a possible explanation for a surprising pattern. For example, the concentration suggests repeated local firing. **Deduction** derives an expectation from a hypothesis and its conditions. If workshops routinely fired pots in a feature and debris was left in place, we should find production debris on associated surfaces. Recovering the expected trace increases support only to the extent that relevant alternatives predict it less well. Failing to find it counts more against the hypothesis if the surfaces are intact and sampling was adequate (Banning 2026:4–10; Orser 2015:69–88).
 
-Orser describes archaeology as occupying a position between science and
-history, drawing on systematic empirical methods and humanistic
-interpretation. Smith argues more specifically that much archaeology
-belongs comfortably within the modern **social sciences**.
+Urban and Schortman (2019:2–3) use **inference to the best explanation** to compare plausible accounts. Ask how much evidence each covers, which assumptions it needs, what could count against it, and whether it can make sense of new evidence without a string of exceptions. An inference goes beyond the observations and can be revised. **Equifinality** is one reason to keep alternatives in view: local production and disposal of waste made elsewhere may both leave dense concentrations. A formal hypothesis specifies enough to test an expectation. An underdeveloped suggestion can start inquiry, but it needs clearer assumptions or predictions before it can carry an explanation.
 
-Smith's science emphasizes reason and observation, critical testing,
-provisional findings, interconnected evidence and theory, and evaluation
-by communities of researchers. It does not require universal laws or
-laboratory experiments.
+Smith (2017:521–522, 525–526) argues for empirically accountable social explanations and causal mechanisms. If workshop counts rise with population, that association leaves open the steps linking the two. More buyers could support specialist labour. Population and workshops could also rise together if a governing institution resettled producers. A useful hypothesis explains who acts, what connects their decisions, and where the candidate accounts yield different expectations. Correspondence asks whether claims fit the recorded evidence. Coherence asks whether claims at different levels work together. A coherent account still needs empirical tests (Trigger 2006:35–36).
 
-This matters because archaeology studies ancient cities, political
-systems, migrations, inequalities, and long-term historical
-change---phenomena that cannot simply be recreated in a laboratory.
+## Part III. Three levels of archaeological theory
 
-# 8. Common Sense Is Not Enough
+**Source reading.** Read the right-hand column first for a recurring pattern, then the middle column for a testable explanation of that pattern. The left-hand column gives broader principles that can inform the explanation. Source [Urban and Schortman (2019:7, table 1.1)](https://www.routledge.com/Archaeological-Theory-in-Practice/Urban-Schortman/p/book/9780429289149).
 
-Urban and Schortman distinguish **common sense** from systematic
-theoretical reasoning.
+### Start with a low-level generalization
 
-Common sense is indispensable in everyday life, but it is built from
-culturally learned categories and assumptions that often remain
-implicit.
+A **low-level generalization** describes a regularity in the material record. For the hypothetical case, say that the proportion of excavated compounds with firing defects and heat-altered features is higher in a later phase. Specify how you assigned phases, sampled compounds and classified the features and debris. An apparent trend could result from better preservation of later features or greater excavation coverage. Comparable sampled contexts might strengthen it, while loss of the trend under that comparison would weaken it. It is a statement about materials and their distribution. Establishing the activity that produced it takes a linking argument (Trigger 2006:30–32; Urban and Schortman 2019:6–9).
 
-Suppose an archaeologist assumes weapons are male, domestic tools are
-female, large houses are elite, unusual objects are religious, or
-monumental buildings require centralized states. These propositions may
-feel intuitive because they fit a familiar worldview. Familiarity is not
-evidence.
+### Propose a middle-level social explanation
 
-Theory is useful partly because it makes concepts and relationships
-**explicit enough to criticize and test**.
+A **middle-level explanation** proposes a causal relationship or mechanism that reaches beyond the particular assemblage while remaining specific enough to investigate. Suppose regular exchange brings potters a reliable pool of buyers. That can make repeated production worthwhile and allow some producers to supply several households. An alternative is that authorities provision producers and direct the distribution of pots. Both mechanisms can support specialist labour. Compare independently dated workshop access, sourcing of pots at different destinations, and what repeated deliveries to a restricted compound would imply for a model predicting dispersed household access.
 
-# 9. Explanation
+### Use a high-level framework to ask broader questions
 
-Urban and Schortman treat explanation as an attempt to identify causes
-and consequences and answer why something occurred as observed.
+A **high-level framework** directs attention to broad relationships. Political economy might ask who controls labour, inputs and surplus. An ecological approach might ask how fuel, clay and transport costs influence workshop location. Neither focus is a site finding. A testable proposition derived from a framework can lose support if it repeatedly predicts the wrong pattern, but the fate of a broad framework rarely turns on one cluster (Trigger 2006:33–36; Urban and Schortman 2019:7–9).
 
-**Description:** imported obsidian becomes more frequent in later
-settlement phases.
+The lecture illustrates the same distinctions with Boserup’s agricultural intensification argument (slide 15; Trigger 2006:32–35). Fields, tools and settlement distributions are observations that can establish material regularities. A proposed mechanism connects population pressure to increased labour investment and more intensive cultivation. Broad frameworks orient the analysis toward ecology or political economy. If a well-dated shift in labour-intensive cultivation preceded the inferred increase in population, that would weaken the proposed direction of causation. Other processes, such as changing obligations to provide surplus, would still need tests of their own.
 
-**Explanation:** expanding exchange networks reduced acquisition costs
-and increased household access to imported obsidian.
+**Source reading.** Follow the proposed steps from population pressure through labour investment to intensified cultivation. Which independently dated observations could show whether the changes happened in the proposed order? Source ARCL305 Week 3 lecture, slide 15, with Trigger (2006:32–35).
 
-The second statement adds a causal mechanism and therefore requires
-additional evidence.
+## Part IV. Two uses of middle-range
 
-# 10. Inference to the Best Explanation
+### Binfordian linking arguments
 
-Urban and Schortman emphasize **inference to the best explanation
-(IBE)**. Several explanations may be compatible with the same
-observations. Archaeologists compare alternatives and ask which account
-best explains the available evidence.
+Binfordian middle-range reasoning asks how actions and formation processes produce spatial or material patterns. **Actualistic research** observes processes and their traces in the present through ethnoarchaeology, experiments or taphonomy. Binford’s observations at a Nunamiut hunting stand, for example, connected the distribution of debris with activities and discard. The lecture notes use small debris near an activity location and larger items tossed farther away to illustrate how measured relationships can yield expectations. Transfer to a past site requires checking relevant circumstances. Cleaning, duration of use and movement after deposition could change the pattern (lecture slides 19–21; Binford 1978).
 
-Important criteria include:
+At the hypothetical workshop, an experimental firing can help distinguish a heat-related defect from a break after burial. It evaluates the link between process and trace. To infer production **at that location**, also check the spatial and stratigraphic evidence connecting failures to an in-place firing feature. Hawkes’ ladder highlights why some claims require more inferential steps than others, and Schiffer’s formation analysis asks what altered those relationships. The difficulty of a claim depends on the evidence and warrants available in a particular case (lecture slides 16–17).
 
--   **generality** --- explains a wider and more diverse body of
-    evidence;
--   **relative simplicity** --- avoids unnecessary assumptions;
--   **refutability** --- could be shown to be wrong;
--   **expandability** --- can accommodate relevant new evidence.
+**Source reading.** In Hawkes’ ladder, the upward arrow marks increasingly insecure inference as the claims move from technology through subsistence and social organization toward spiritual life. The downward arrow marks increasing material visibility toward production and technology. At the workshop, firing defects compared with experimental pieces can help identify firing technology. A claim about who controlled labour requires other evidence, such as who could enter workshops, how tools and materials were supplied, and where pots went. Those observations can help compare household and institutional control. Source ARCL305 Week 3 lecture, slide 17.
 
-"Best" does not mean proven forever. IBE is **open-ended**.
+### Mertonian empirical social theory
 
-> **Do not ask only whether an interpretation fits the evidence. Ask
-> whether alternatives fit it as well or better.**
+Mertonian middle-range theory asks how a recurrent social process works. Smith (2011:167–171) uses the term in this sense for empirical urban theory. The workshop hypothesis that predictable exchange supports specialization is an example of this kind of theory. It specifies a mechanism that can be compared across cases and whose implications can be checked. Even if experiments establish that a fragment was misfired, that result does not establish how demand, labour or exchange were organized.
 
-# 11. Deduction, Induction, and Abduction
+![Compare the two questions. The Binfordian route tests whether a firing process can account for a trace. The Mertonian route tests whether stable demand could support repeated production for exchange. Read the last line of each panel to see what additional evidence would give the inference leverage.](figures/week03-two-middles.svg){fig-alt="Two panels compare Binfordian linking evidence about firing defects and production location with Mertonian evidence about repeat buyers and specialist organization."}
 
-Banning distinguishes three forms of reasoning.
+**Source reading.** Read across Smith’s comparison of selected inventories of archaeological and social-science theory. Find one approach that could generate a testable question about how workshops obtained buyers or inputs. Source [Smith (2017:525, fig. 1)](https://doi.org/10.15184/aqy.2017.19).
 
-**Deduction:** the conclusion must be true if the premises are true.
-Stratigraphic reasoning can sometimes take this form.
+This distinction is about the work a claim does. Trigger (2006:32–33) treats Binfordian linking theory as a particular kind of middle-level theory because it relates behaviour to archaeological traits. The lecture uses **middle-level social explanation** for the narrower social-scientific task and **Binfordian middle-range reasoning** for the linking task. Urban and Schortman (2019:16–17) also discuss linking work within their larger account of middle-level theory. Read a source’s definition before assuming its categories match another author’s.
 
-**Induction:** evidence supports a conclusion without logically
-guaranteeing it. Archaeology relies heavily on induction because it
-works with samples, analogies, probabilities, and incomplete evidence.
+## Part V. Put the levels to work
 
-**Abduction:** an informed conjecture or preliminary explanation. An
-unusual artifact might suggest a possible function, which can then be
-investigated through residues, use-wear, comparison, or experiment.
+### Compare accounts using the same case
 
-Abduction is especially important for **generating new questions**. It
-should not be confused with confirmation.
+Suppose the larger concentration of defects survives the sampling checks and the formation evidence supports production at several compounds. It still takes a social explanation to account for how production was organized.
 
-# 12. Hypotheses, Theories, and Speculation
+![Follow the workshop case from a recorded material pattern, through a linking test for local firing, to two competing social mechanisms. Compare what purchases or exchange across households and institutionally directed deliveries would lead you to look for next.](figures/week03-workshop-inference.svg){fig-alt="A flowchart shows recorded firing defects and features, tests local firing against redeposition, and branches into market demand and institutional provisioning with different distribution expectations."}
 
-A **hypothesis** is a proposition that guides investigation and can be
-evaluated with evidence. A **theory** organizes concepts and
-relationships, generates questions and expectations, and helps explain
-observations.
+| Candidate mechanism | Evidence that could favour it | What would weaken the inference |
+|---|---|---|
+| Reliable demand through exchange supports specialist production. | Products linked to several producers recur across many independently accessible households, including those beyond the immediate production area. | Goods stay concentrated in one institution’s stores, or comparison shows that the apparent spread reflects mixing between phases. |
+| An institution provisions producers and directs deliveries. | Workshops and storage belong to the same phase and circulation system, with access and repeated deliveries concentrated through a restricted compound. | Secure production areas with independent access occur across many compounds and distribution repeatedly bypasses the proposed hub. |
 
-**Speculation** can generate possibilities, but it becomes
-archaeologically stronger only when an evidential route exists for
-evaluating it.
+Neither distribution alone establishes its mechanism. Household workshops can satisfy institutional obligations, dispersed exchange can happen alongside central collection, and gifts or kin networks can move goods. Combine evidence with different dependencies. Sourcing can link pots to a production area. Dating can bear on when workshops and destinations were active. Access features and records of storage can bear on control. If all three depend on the same unverified phase assignment, apparent agreement may be misleading. This extends Week 2’s lesson about how evidence can challenge the categories that first made a pattern visible.
 
-``` text
-question → hypothesis → evidence → evaluation
-                ↑                    ↓
-                └──── revision ──────┘
-```
+Lucas and Witmore (2022, supplementary) ask what commitment to theory can look like outside a single dominant paradigm. Start with a question and identify the work you need a concept to do. Compare the specific explanation with rivals, document the limits of the evidence and keep the theory open to revision.
 
-Evidence can strengthen, weaken, or redirect hypotheses.
+For the [Week 3 lecture materials](../lecture-notes/index.qmd#week-3-what-is-theory-in-archaeology), [reading schedule](../syllabus.qmd#week-3-what-is-theory-in-archaeology), and [weekly reflection instructions](../assignments/weekly-reflections/week03.qmd), use the current course pages. In the reflection, identify one inference and ask what would change the assessment.
 
-# 13. Testability: What Would Count Against the Claim?
+## Critical reading and interpretation practice
 
-Smith's practical question is:
 
-> **How would you know if you are wrong?**
+### 1. Separate trace from interpretation
 
-The lecture translates this into:
+**Hypothetical case.** Two rooms contain similar amounts of ash but different kinds of animal bone. Identify the observation and one interpretation that needs a separate argument.
 
-> **What evidence would make this interpretation less plausible?**
+<details class="week03-feedback">
+<summary>Example response for question 1 — Separate trace from interpretation</summary>
 
-Suppose growing political centralization is proposed to have caused
-craft production to become more centrally controlled. What else should
-be visible---production concentration, standardization, controlled raw
-materials, administrative devices? What observations would weaken the
-claim?
+The ash quantities and identified bones are recorded patterns. The claim that the rooms hosted different meals requires evidence that the bones came from food preparation or consumption associated with those rooms.
 
-If **every possible result** can be redescribed as support, the
-explanation is difficult to evaluate.
+</details>
 
-# 14. Mechanisms: Correlation Is Not Explanation
+<details class="week03-feedback">
+<summary>Explanation for question 1 — Separate trace from interpretation</summary>
 
-Settlement size may correlate with craft specialization. Imported goods
-may correlate with wealth. Population density may correlate with
-agricultural intensification.
+Ash can result from more than one activity, and refuse can move. The link depends on context and formation.
 
-But correlation alone does not tell us **why** variables are connected.
+</details>
 
-A **causal mechanism** specifies a process capable of generating the
-observed relationship.
+### 2. Identify the level of an argument
 
-``` text
-OBSERVED PATTERN
-       ↓
-PROPOSED MECHANISM
-       ↓
-ADDITIONAL EXPECTATIONS
-       ↓
-INDEPENDENT TESTS
-```
+**Hypothetical case.** Classify these claims by the work they do: red-slipped pottery became more common; higher population density supported specialist exchange; historical materialism directs attention to labour and surplus; experimental burning links surface alteration to heating.
 
-# 15. Correspondence, Coherence, and Equifinality
+<details class="week03-feedback">
+<summary>Example response for question 2 — Identify the level of an argument</summary>
 
-Trigger highlights two tests of explanation.
+The pottery trend is a low-level generalization. The density claim is a middle-level social hypothesis. A mechanism would specify, for example, how more nearby buyers could make regular specialist production worthwhile. Historical materialism provides a broad framework. The burning experiment provides a linking argument between a trace and a process.
 
-**Correspondence** asks whether an explanation fits relevant empirical
-evidence. A claim that drought caused political collapse requires
-evidence that drought occurred at the relevant time and place.
+</details>
 
-**Coherence** asks whether the argument is logically consistent.
+<details class="week03-feedback">
+<summary>Explanation for question 2 — Identify the level of an argument</summary>
 
-Strong explanations need both.
+Each claim calls for different support. A reliable identification of heating does not itself explain the economy of an occupation.
 
-**Equifinality** means that different processes can produce similar
-outcomes. Political decentralization might result from drought, warfare,
-succession crises, economic disruption, internal political conflict, or
-combinations of these.
+</details>
 
-Equifinality is one reason archaeologists must compare alternatives
-rather than move directly from pattern to cause.
+### 3. Distinguish two meanings of middle
 
-# 16. Not All Theory Works at the Same Level
+**Hypothetical case.** A researcher uses kiln experiments to identify firing debris, then proposes that regular market demand supported specialist potters. How do the two inferences differ?
 
-The lecture distinguishes three levels:
+<details class="week03-feedback">
+<summary>Example response for question 3 — Distinguish two meanings of middle</summary>
 
-``` text
-HIGH-LEVEL THEORY
-broad frameworks of society, history, and long-term change
-                  ↕
-MIDDLE-LEVEL THEORY
-testable explanatory propositions about recurrent social processes
-                  ↕
-LOW-LEVEL GENERALIZATIONS
-empirical regularities in archaeological observations
-```
+The first connects recovered debris to a process that could have produced it. The second proposes a social mechanism connecting demand and specialization.
 
-These are not mechanical stages. Archaeologists move back and forth
-among them.
+</details>
 
-# 17. Low-Level Generalizations: Establish the Pattern
+<details class="week03-feedback">
+<summary>Explanation for question 3 — Distinguish two meanings of middle</summary>
 
-Low-level generalizations are closest to archaeological observations.
+A valid linking argument makes the evidence for production stronger. Evidence for market demand and specialist organization must still be assessed.
 
-Examples include pottery types in particular stratigraphic horizons,
-house forms concentrated in one settlement sector, burial forms changing
-after a chronological threshold, or obsidian from one source increasing
-through time.
+</details>
 
-They answer:
+### 4. Compare two mechanisms
 
-> **What regularity do we observe?**
+**Hypothetical case.** Larger settlements contain more workshops. Propose two mechanisms and give one observation that would help distinguish them.
 
-Trigger emphasizes that correlations among archaeological observations
-are not yet explanations of human behavior.
+<details class="week03-feedback">
+<summary>Example response for question 4 — Compare two mechanisms</summary>
 
-``` text
-Observation:
-Later households contain more imported obsidian.
+Greater demand could support more producers. Central authorities could also concentrate production. Dispersed producers and pots from several sources in ordinary households would favour the demand account over a model predicting that products were collected at one restricted compound. A centrally directed system could still use household producers, so I would check access and destination as well as workshop location.
 
-Low-level generalization:
-Imported obsidian increased through time.
-```
+</details>
 
-That is important, but it does not explain why.
+<details class="week03-feedback">
+<summary>Explanation for question 4 — Compare two mechanisms</summary>
 
-# 18. Middle-Level Theory: Testable Social Explanation
+The same numerical pattern fits both mechanisms. Spatial organization gives the comparison leverage when the sample and dating are comparable.
 
-Middle-level theory occupies an intermediate level of abstraction. It
-asks what **recurrent social mechanism** might explain an empirical
-pattern.
+</details>
 
-Examples might connect:
+### 5. Test an analogy
 
--   population pressure and agricultural intensification;
--   market expansion and occupational specialization;
--   settlement density and interaction frequency;
--   institutional centralization and administrative infrastructure;
--   inequality and differential access to resources.
+**Hypothetical case.** Recent pottery workshops leave dense clusters of wasters. You find a similar cluster at an old settlement. What should you check before interpreting the cluster as a workshop?
 
-Middle-level theories are broader than a single case but empirically
-specific enough to investigate.
+<details class="week03-feedback">
+<summary>Example response for question 5 — Test an analogy</summary>
 
-> **What social process could generate this recurring pattern, and what
-> additional evidence should that process produce?**
+Check whether the fragments systematically show firing defects and whether they are associated with in-place firing features rather than a later dump.
 
-# 19. High-Level Theory: Broad Frameworks
+</details>
 
-High-level theory works at greater abstraction.
+<details class="week03-feedback">
+<summary>Explanation for question 5 — Test an analogy</summary>
 
-Examples in the lecture include cultural ecology, Marxism and historical
-materialism, structuralism, evolutionary approaches, practice theory,
-poststructuralism, materiality, and agency.
+An analogy offers an expectation to test. A waster cluster can help identify production debris while its location may reflect later disposal.
 
-These frameworks orient attention. They suggest what entities,
-variables, relationships, or historical processes may matter.
+</details>
 
-They are not normally confirmed or rejected by one artifact
-distribution. Their usefulness is assessed indirectly through the
-coherence, scope, and repeated empirical performance of more specific
-arguments.
+### 6. Bring the readings into conversation
 
-Urban and Schortman's metaphor is useful: theory resembles a
-**flashlight**. It illuminates some aspects of a complex world while
-leaving others in shadow.
+Using Urban and Schortman and Smith, identify one job a broad framework does and one job a testable middle-level explanation does. Apply each to a settlement with centralized storage.
 
-# 20. Worked Example: Boserup and Agricultural Intensification
+<details class="week03-feedback">
+<summary>Example response for question 6 — Bring the readings into conversation</summary>
 
-Trigger uses Ester Boserup's proposition as an example of middle-level
-theory.
+A broad framework can direct attention to control of surplus. A middle-level explanation could propose that predictable contributions allowed storage managers to redistribute food. That mechanism suggests looking for patterns of collection, access and distribution.
 
-``` text
-Increasing population pressure
-              ↓
-Greater demand for production
-              ↓
-Increased labor investment
-              ↓
-More intensive cultivation
-```
+</details>
 
-At the **low level**, archaeologists might document increasing
-settlement density, terraces or irrigation, changing field systems,
-agricultural tools, crop changes, or altered land use.
+<details class="week03-feedback">
+<summary>Explanation for question 6 — Bring the readings into conversation</summary>
 
-At the **middle level**, the Boserupian proposition links population
-conditions to labor investment and agricultural intensification,
-producing archaeological expectations.
+A framework guides the question. A mechanism specifies steps that can be checked against evidence and compared with alternatives. Repeated supplies moving from contributors through a restricted collection point would lend support to managed redistribution. Storage and access shared among several households during shortages would also be compatible with household risk pooling. Either claim needs evidence about who could use the stored food.
 
-At the **high level**, results may contribute to broader debates about
-cultural ecology, political economy, household labor, state formation,
-or human-environment relations.
+</details>
 
-Different levels therefore answer different questions.
+### 7. Let an anomalous object change the question
 
-# 21. Hawkes' Ladder of Inference
+**Hypothetical case.** One vessel has the rim of one class and the surface treatment of another. What can you do with this anomaly before deciding whether to revise the typology?
 
-Christopher Hawkes proposed a famous hierarchy of interpretive
-difficulty:
+<details class="week03-feedback">
+<summary>Example response for question 7 — Let an anomalous object change the question</summary>
 
-``` text
-technology
-    ↓
-subsistence and economy
-    ↓
-social and political organization
-    ↓
-religious ideas and beliefs
-```
+Record both attributes, check the vessel’s context, and see whether other reliably dated vessels combine them. If so, ask whether the attributes track different practices or change at different rates.
 
-Its lasting value is not that religion is always impossible to infer or
-technology always easy. The difficulty of an inference depends on
-context and evidence.
+</details>
 
-The durable lesson is:
+<details class="week03-feedback">
+<summary>Explanation for question 7 — Let an anomalous object change the question</summary>
 
-> **Different claims require different warrants.**
+Damage could obscure an attribute, and a mixed context could distort the dating of the vessel. If both attributes are secure, the categories may need revision. Keep the original observations available so each possibility can be investigated.
 
-# 22. Formation Processes and the Inferential Bridge
+</details>
 
-Michael Schiffer's work directs attention to transformations between
-human activity and archaeological observation:
+## Self-check
 
-**use → reuse → discard → deposition → disturbance → decay → sampling →
-recovery**
+Take an explanation from this guide. Identify the observed pattern and the proposed mechanism. Name one observation that would make you reconsider the mechanism.
 
-Before an artifact distribution is used to explain social organization,
-archaeologists need confidence that the pattern is not primarily a
-product of formation processes.
+<details class="week03-feedback">
+<summary>Example response for the Week 3 self-check</summary>
 
-This prepares us for **Binfordian middle-range theory**.
+The observed pattern is a cluster of probable workshops within one area. One proposed mechanism is that elites supplied potters with inputs and required deliveries to a central compound. To test it, look for workshop access and where products were distributed. Workshops with independent entrances and distributions that consistently bypass a proposed collection point would weaken a model that predicts centralized collection there. Independent entrances alone would not rule out obligations to deliver goods.
 
-# 23. The Terminological Problem: Two Meanings of "Middle"
+</details>
 
-One of Week 3's most important distinctions is that **Robert K. Merton
-and Lewis Binford used similar terminology for different intellectual
-purposes**.
+<details class="week03-feedback">
+<summary>Explanation for the Week 3 self-check</summary>
 
-``` text
-MERTONIAN / SMITHIAN
-MIDDLE-RANGE THEORY
-empirical social theory
-explains recurrent social mechanisms
+The observation tests a specific expectation of the proposed mechanism. Workshop clustering alone also fits explanations based on local demand or shared access to raw materials.
 
-             ≠
+</details>
 
-BINFORDIAN
-MIDDLE-RANGE THEORY
-linking / formation theory
-connects traces to behavior and processes
-```
 
-For teaching clarity, the lecture uses:
+## References
 
--   **middle-level empirical theory** for the Mertonian/Smithian form of
-    social explanation;
--   **Binfordian middle-range theory (MRT)** for archaeological linking
-    and formation arguments.
+**Required**
 
-This is a **pedagogical and functional distinction**. It should not be
-turned into a false claim that the histories are completely separate.
+- Urban, Patricia A., and Edward M. Schortman. 2019. Explanation, Theory, and the Social Sciences. In *Archaeological Theory in Practice*, pp. 1–24. Routledge, Abingdon.
+- Smith, Michael E. 2017. Social Science and Archaeological Enquiry. *Antiquity* 91(356):520–528. [Publisher DOI](https://doi.org/10.15184/aqy.2017.19).
 
-Trigger explicitly notes that middle-level theory and Binfordian
-middle-range theory are **not identical**, because middle-level theory
-may concern human behavior alone whereas middle-range theory must
-connect behavior with archaeologically observable traits. But Trigger
-also treats Binford's middle-range theory as a **special type of
-middle-level theory**.
+**Optional**
 
-# 24. Binfordian Middle-Range Theory: Statics to Dynamics
+- Banning, Edward B. 2026. Introduction: How Archaeologists Figure Things Out. In *Archaeological Reasoning: A Guide to Understanding the Past*, pp. 1–19. Bloomsbury Academic, New York.
+- Orser, Charles E., Jr. 2015. *Archaeological Thinking: How to Make Sense of the Past*. Chapters 1 and 4, pp. 1–25 and 69–88. Rowman & Littlefield, Lanham.
+- Trigger, Bruce G. 2006. Archaeological Interpretation. In *A History of Archaeological Thought*, 2nd ed., pp. 26–38. Cambridge University Press.
 
-Binfordian MRT addresses a specific inferential problem:
+**Supplementary**
 
-> **How can observable material patterns in the present be linked to
-> unobservable behavioral and formation processes in the past?**
+- Binford, Lewis R. 1978. Dimensional Analysis of Behavior and Site Structure: Learning from an Eskimo Hunting Stand. *American Antiquity* 43(3):330–361. [Publisher record](https://www.cambridge.org/core/journals/american-antiquity/article/dimensional-analysis-of-behavior-and-site-structure-learning-from-an-eskimo-hunting-stand/0305F6AE67A614CDCDC766CD08E4E240).
+- Lucas, Gavin, and Christopher Witmore. 2022. Paradigm Lost: What Is a Commitment to Theory in Contemporary Archaeology? *Norwegian Archaeological Review* 55(1):64–77. [Publisher DOI](https://doi.org/10.1080/00293652.2021.1986127).
+- Smith, Michael E. 2011. Empirical Urban Theory for Archaeologists. *Journal of Archaeological Method and Theory* 18:167–192. [Publisher DOI](https://doi.org/10.1007/s10816-010-9097-5).
 
-``` text
-OBSERVED STATICS
-bones | artifacts | hearths | spatial distributions
-                    ↓
-BINFORDIAN MRT
-actualistic comparison | ethnoarchaeology |
-experiments | taphonomy | formation processes
-                    ↓
-INFERRED DYNAMICS
-discard | butchery | mobility | activity organization |
-occupation history | site formation
-```
+## Takeaway
 
-The bridge must be **argued rather than assumed**.
-
-# 25. Actualistic Research
-
-**Actualistic research** studies present processes to understand how
-material patterns are generated.
-
-Important forms include:
-
-**Ethnoarchaeology** --- investigates relationships among observed
-behavior, material culture, spatial organization, and discard.
-
-**Experimental archaeology** --- reproduces processes such as stone-tool
-manufacture, burning, building, breakage, or use-wear formation.
-
-**Taphonomy** --- studies processes affecting remains between death,
-deposition, burial, recovery, and analysis.
-
-These methods do not provide direct analogies that can simply be copied
-onto the past. They investigate **causal relationships between processes
-and material consequences**.
-
-# 26. Worked Example: Nunamiut Ethnoarchaeology
-
-Binford's ethnoarchaeological research among the Nunamiut became a
-classic example of middle-range reasoning.
-
-Paleolithic archaeologists debated why Mousterian stone-tool assemblages
-differed. François Bordes emphasized recurring assemblage types and
-interpreted much variation as cultural tradition. Lewis and Sally
-Binford argued that some variation might instead reflect activities and
-site function.
-
-Binford's observations of hearth-centered activities contributed to the
-distinction between:
-
--   a **drop zone** near the activity area, where small debris
-    accumulated;
--   **toss zones** farther away, where larger unwanted materials were
-    discarded.
-
-``` text
-             FORWARD TOSS AREA
-            larger discarded items
-
-                    ↑
-
-             +----------------+
-             |   DROP ZONE    |
-             |  small debris  |
-             |     HEARTH     |
-             | seated activity|
-             +----------------+
-
-                    ↓
-
-             BACKWARD TOSS AREA
-```
-
-The importance of the example is methodological, not that it permanently
-settled every Mousterian debate.
-
-``` text
-observed behavior
-       ↓
-behavior–material relationship
-       ↓
-testable archaeological expectation
-```
-
-# 27. Mertonian Middle-Range Theory
-
-Robert K. Merton developed **theories of the middle range** in sociology
-between two extremes:
-
--   narrow empirical observations with little explanatory reach;
--   all-encompassing grand theories operating at very high abstraction.
-
-Mertonian middle-range theory identifies social mechanisms general
-enough to apply beyond one case but specific enough to investigate
-empirically.
-
-Examples include social mobility, institutional organization, division
-of labor, markets, reference groups, and social networks.
-
-This performs a different epistemological job from Binfordian MRT.
-
-# 28. Smith and Empirical Social Theory
-
-Michael E. Smith emphasizes empirically accountable social explanation
-in archaeology.
-
-This kind of theory has:
-
--   less abstraction than high-level social theory;
--   more empirical content;
--   explicit concepts and mechanisms;
--   observable implications that can be evaluated archaeologically.
-
-It asks questions such as:
-
--   How do markets become integrated?
--   How does population concentration alter interaction?
--   How does occupational specialization develop?
--   How do institutions affect access to resources?
--   How does the built environment shape social interaction?
-
-These are questions about **how social systems operated**, not primarily
-about how a deposit formed.
-
-# 29. Worked Example: Markets and Household Production
-
-Imagine archaeologists studying households across several settlements
-and documenting:
-
--   imported materials;
--   craft tools;
--   production debris;
--   household goods;
--   settlement distributions.
-
-A middle-level social explanation might propose increasing market
-integration and occupational specialization.
-
-``` text
-EMPIRICAL OBSERVATIONS
-household goods | imports | craft tools | production evidence
-                         ↓
-MIDDLE-LEVEL SOCIAL THEORY
-market exchange | specialization | division of labor
-                         ↓
-TESTABLE EXPECTATIONS
-broader distributions | production differentiation |
-variation in household access | settlement-size relationships
-```
-
-The explanatory question is not simply:
-
-> How did these artifacts enter the archaeological record?
-
-It is:
-
-> **What social and economic mechanisms generated recurrent patterns
-> across households and settlements?**
-
-# 30. The Critical Distinction
-
-  -----------------------------------------------------------------------
-  Feature                 **Binfordian            **Mertonian / Smithian
-                          middle-range theory**   empirical theory**
-  ----------------------- ----------------------- -----------------------
-  Central problem         How do material remains What mechanisms explain
-                          relate to past behavior recurrent patterns in
-                          and formation           social organization?
-                          processes?              
-
-  Inferential focus       Traces ↔ behavior /     Social patterns ↔
-                          formation               causal mechanisms
-
-  Typical methods         Ethnoarchaeology,       Comparative,
-                          experiment, taphonomy,  institutional, spatial,
-                          actualistic studies     urban, economic
-                                                  analysis
-
-  Example question        Why does debris cluster How did market
-                          around this hearth?     integration affect
-                                                  household production?
-
-  Contribution            Strengthens links       Explains how social
-                          between record and      systems operate
-                          behavior                
-  -----------------------------------------------------------------------
-
-Neither is inherently "higher" or more important. They solve **different
-epistemological problems**.
-
-# 31. A Better Model of Archaeological Reasoning
-
-A single vertical ladder can be misleading. A better model recognizes
-two connected inferential tasks:
-
-``` text
-                    HIGH-LEVEL THEORY
-      broad frameworks of society, history, power, ecology
-                            ↕
-             MIDDLE-LEVEL EMPIRICAL THEORY
-      testable mechanisms of markets, institutions,
-        labor, inequality, social organization
-
-====================================================
-
-ARCHAEOLOGICAL OBSERVATIONS
-artifacts | features | bones | deposits | chemical signatures
-                            ↕
-             BINFORDIAN MIDDLE-RANGE THEORY
-      linking arguments about behavior and formation
-                            ↕
-               CLAIMS ABOUT PAST ACTIVITIES
-      discard | mobility | production | occupation | use
-```
-
-The domains interact. Formation theory may establish that obsidian
-blades were discarded during household production. Those reconstructed
-activities can then become evidence in a middle-level explanation of
-specialization and market exchange.
-
-``` text
-material traces
-      ↓
-formation / linking arguments
-      ↓
-reconstructed activities
-      ↓
-middle-level social mechanisms
-      ↓
-broader theoretical interpretation
-```
-
-# 32. Strong and Weak Theory
-
-Lucas and Witmore challenge another assumption: that theory must always
-arrive first as a ready-made conceptual framework.
-
-They distinguish **strong theory** from **weak theory**.
-
-**Strong theory** tends to supply a framework in advance. It brings
-concepts, categories, and expectations to a case and seeks to organize
-observations through them.
-
-**Weak theory** deliberately hesitates. It gives greater room for
-objects, places, anomalies, and unexpected observations to redirect
-inquiry.
-
-Their example of the "recalcitrant" potsherd is useful. Most sherds fit
-established categories. One burned sherd does not. Instead of forcing it
-into an existing box, the archaeologist allows its awkwardness to
-generate a new question.
-
-Weak theory is therefore associated with **slow archaeology**, patience,
-prolonged observation, ambiguity, and openness to unforeseen insights.
-
-This does not mean "no theory." It asks:
-
-> **How much should theory determine in advance, and how much should the
-> archaeological situation be allowed to redirect our thinking?**
-
-# 33. Theory After Grand Paradigms
-
-Lucas and Witmore also question the familiar history of archaeology as a
-succession of dominant "-isms."
-
-Twentieth-century theory debates were often narrated as competition
-among culture history, processualism, postprocessualism, Marxism,
-structuralism, and other paradigms.
-
-Contemporary archaeology is more theoretically plural. Concepts such as
-agency, materiality, gender, practice, networks, and ontology may be
-used without total allegiance to one grand school.
-
-But theoretical pluralism does not mean theory disappears.
-
-The danger of declaring "the death of theory" is a return to **naive
-empiricism**: the idea that enough data can reveal the past without
-conceptual mediation.
-
-The Week 3 answer is clear:
-
-> **There is no theory-free route from archaeological data to historical
-> explanation.**
-
-# 34. Worked Example: Competing Explanations
-
-Imagine a settlement in which later households contain more imported
-pottery and obsidian than earlier households.
-
-### Low-level pattern
-
-Imported goods increase through time.
-
-### Possible explanations
-
-1.  regional market exchange intensified;
-2.  political elites redistributed imported goods;
-3.  migration brought people with different consumption practices;
-4.  sampling happened to expose wealthier later households;
-5.  chronological mixing inflated the later counts.
-
-### Formation/linking questions
-
-Are the deposits contemporary? Are goods in primary contexts? Were later
-deposits sampled more intensively? Are objects household consumption
-refuse or redeposited material?
-
-### Middle-level social questions
-
-If markets intensified, should access become broader across households?
-If elite redistribution dominated, should imports cluster near
-high-status residences? If migration is important, do isotopic or
-stylistic patterns provide independent evidence?
-
-### High-level questions
-
-How would the result bear on wider models of political economy,
-inequality, urbanization, or regional integration?
-
-The example shows why archaeological interpretation requires **several
-kinds of theory doing different jobs**.
-
-# 35. Guided Practice
-
-## Exercise A: Identify the level
-
-Classify each statement as low-level generalization, middle-level social
-explanation, high-level framework, or Binfordian linking argument.
-
-1.  Red-slipped pottery increases from Phase II to Phase III.
-2.  Greater settlement density increased opportunities for specialized
-    exchange.
-3.  Experimental burning shows that this surface alteration forms above
-    a particular temperature.
-4.  Historical materialism directs attention to relations between labor,
-    surplus, and power.
-
-Then explain *why* each belongs where you placed it.
-
-## Exercise B: Find the mechanism
-
-Observation: larger settlements contain more craft workshops.
-
-Generate two different mechanisms that could produce this relationship.
-For each, identify one additional archaeological expectation.
-
-## Exercise C: Testability
-
-Choose an interpretation from an archaeological article and ask:
-
--   What observations support it?
--   What would make it less plausible?
--   Is there any possible observation the author would accept as
-    contrary evidence?
--   Are alternatives compared?
-
-## Exercise D: Strong versus weak theory
-
-Imagine that one artifact refuses to fit your typology.
-
-A strong-theory response might classify it using the closest existing
-category.
-
-A weak-theory response might pause and ask why the object resists the
-classification.
-
-What new research question could the anomaly generate?
-
-# 36. Reading Guide
-
-## Urban and Schortman, "Explanation, Theory, and the Social Sciences"
-
-Focus on:
-
--   explanation as causal reasoning;
--   inference to the best explanation;
--   generality, simplicity, refutability, and expandability;
--   common sense versus systematic theoretical reasoning;
--   low-, middle-, and high-level theory;
--   analogy and middle-range theory;
--   why social-science explanations remain provisional.
-
-**Question:** How does theory improve on common sense without giving
-archaeologists certainty?
-
-## Michael E. Smith, "Social Science and Archaeological Enquiry"
-
-Focus on:
-
--   archaeology as social science;
--   science as epistemology rather than merely laboratory technique;
--   reason, observation, criticism, provisional knowledge, and scholarly
-    communities;
--   testability;
--   causality and mechanisms;
--   the relationship among natural sciences, social sciences, and
-    humanities.
-
-**Question:** What makes an archaeological explanation scientifically
-accountable in Smith's sense?
-
-## E. B. Banning, "How Archaeologists Figure Things Out"
-
-Focus on:
-
--   archaeology as a historical discipline;
--   epistemology;
--   deduction, induction, and abduction;
--   analogy;
--   hypotheses, theories, and speculation;
--   the research cycle;
--   uncertainty in archaeological inference.
-
-**Question:** Why are most archaeological conclusions inductive rather
-than deductively certain?
-
-## Lucas and Witmore, "Paradigm Lost"
-
-Focus on:
-
--   what theory does rather than simply which theory an archaeologist
-    follows;
--   decline of grand paradigms;
--   theoretical pluralism;
--   critique of naive empiricism;
--   strong versus weak theory;
--   recalcitrant objects;
--   slow archaeology and openness to surprise.
-
-**Question:** What changes when theory is allowed to emerge through
-engagement with archaeological things rather than simply being applied
-to them?
-
-## Charles E. Orser Jr., Chapters 1 and 4
-
-Focus on:
-
--   critical archaeological thinking;
--   evidence versus belief;
--   competing interpretations;
--   archaeology between science and history;
--   logic and rigor;
--   changing interpretations;
--   the need to distinguish warranted interpretation from unsupported
-    claims.
-
-**Question:** What habits of reasoning allow archaeologists to evaluate
-competing interpretations without assuming that archaeological knowledge
-is final?
-
-## Bruce G. Trigger, "Archaeological Interpretation"
-
-Focus on:
-
--   science as a method of knowing;
--   theories and explanation;
--   positivism, idealism, and realism;
--   low-, middle-, and high-level generalizations;
--   middle-level versus middle-range theory;
--   correspondence and coherence;
--   equifinality;
--   why induction and deduction are not an either/or choice.
-
-**Question:** How do different levels of generalization connect
-archaeological observations to explanations of human behavior?
-
-# 37. Core Concepts to Know
-
-  -----------------------------------------------------------------------
-  Concept                             Working definition
-  ----------------------------------- -----------------------------------
-  **Epistemology**                    Study of the nature, sources,
-                                      limits, and justification of
-                                      knowledge
-
-  **Theory-mediated knowledge**       Knowledge produced through
-                                      concepts, methods, categories, and
-                                      background assumptions
-
-  **Evidential constraint**           Capacity of evidence to support,
-                                      weaken, or force revision of
-                                      interpretations
-
-  **Positivism**                      Orientation emphasizing systematic
-                                      observation, explicit hypotheses,
-                                      and empirical testing
-
-  **Idealism**                        Orientation emphasizing mind,
-                                      meaning, intention, and
-                                      conceptually mediated perception
-
-  **Realism**                         Position combining an independently
-                                      existing world with fallible
-                                      knowledge of it
-
-  **Theory-ladenness**                Recognition that observations are
-                                      shaped by concepts and categories
-
-  **Explanation**                     Account identifying why a pattern
-                                      or event occurred
-
-  **Inference to the best             Comparison of alternative
-  explanation**                       explanations to identify the most
-                                      strongly supported account
-
-  **Deduction**                       Reasoning in which a valid
-                                      conclusion necessarily follows from
-                                      true premises
-
-  **Induction**                       Reasoning in which evidence
-                                      supports but does not guarantee a
-                                      conclusion
-
-  **Abduction**                       Generation of a plausible
-                                      explanatory possibility or
-                                      hypothesis
-
-  **Hypothesis**                      Proposition formulated for
-                                      investigation and evidential
-                                      evaluation
-
-  **Testability**                     Capacity of a claim to encounter
-                                      evidence that could count against
-                                      it
-
-  **Causal mechanism**                Process that explains how or why an
-                                      observed relationship is produced
-
-  **Correspondence**                  Fit between an explanation and
-                                      relevant empirical evidence
-
-  **Coherence**                       Logical consistency of an argument
-
-  **Equifinality**                    Production of similar outcomes by
-                                      different causal processes
-
-  **Low-level generalization**        Empirical regularity among
-                                      archaeological observations
-
-  **Middle-level theory**             Empirically testable explanation of
-                                      recurrent social relationships or
-                                      mechanisms
-
-  **High-level theory**               Broad, abstract framework
-                                      concerning society, history, or
-                                      long-term change
-
-  **Middle-range theory               Linking theory connecting material
-  (Binfordian)**                      traces with past behavior or
-                                      formation processes
-
-  **Actualistic research**            Study of present processes to
-                                      investigate relationships between
-                                      processes and material consequences
-
-  **Ethnoarchaeology**                Study of material-behavior
-                                      relationships in living or
-                                      historically documented communities
-
-  **Experimental archaeology**        Controlled investigation of
-                                      processes capable of producing
-                                      archaeological traces
-
-  **Taphonomy**                       Study of transformations affecting
-                                      organic remains between death and
-                                      recovery
-
-  **Strong theory**                   Theory that supplies substantial
-                                      conceptual structure in advance of
-                                      engagement with a case
-
-  **Weak theory**                     Theorizing that withholds
-                                      ready-made explanation and allows
-                                      objects and situations to redirect
-                                      inquiry
-
-  **Naive empiricism**                Assumption that data can reveal
-                                      truth without conceptual or
-                                      theoretical mediation
-
-  **Theoretical pluralism**           Coexistence and selective use of
-                                      multiple theoretical approaches
-                                      rather than allegiance to one
-                                      paradigm
-  -----------------------------------------------------------------------
-
-# 38. Week 3 Checklist
-
-Before moving on, can you explain:
-
--   why archaeological evidence does not narrate the past by itself?
--   what epistemology means in archaeology?
--   the differences among positivism, idealism, and realism?
--   why theory-ladenness does not mean "anything goes"?
--   why Smith treats archaeology as a social science?
--   the difference between common sense and explicit theory?
--   inference to the best explanation?
--   deduction, induction, and abduction?
--   what testability means in practice?
--   why a causal mechanism is more than a correlation?
--   correspondence, coherence, and equifinality?
--   low-, middle-, and high-level theory?
--   the Boserup example at all three levels?
--   why Hawkes' ladder is useful but not a universal law?
--   what Binfordian middle-range theory is designed to do?
--   the role of actualistic research?
--   the difference between Mertonian/Smithian empirical theory and
-    Binfordian MRT?
--   strong versus weak theory?
--   why contemporary theoretical pluralism is not the same as
-    theory-free archaeology?
-
-# 39. Key Takeaways
-
-1.  **Archaeological evidence is indirect.** Archaeologists observe
-    present traces and infer past processes.
-2.  **Archaeological knowledge is theory-mediated but materially
-    constrained.**
-3.  **Epistemology asks how archaeological claims are justified.**
-4.  **Positivism, idealism, and realism emphasize different dimensions
-    of knowledge.**
-5.  **Theory-ladenness does not make evidence powerless.**
-6.  **Archaeology can operate as a social science without copying an
-    outdated model of natural science.**
-7.  **Common sense contains hidden cultural assumptions; theory makes
-    assumptions more explicit.**
-8.  **Explanation goes beyond description by proposing causes or
-    mechanisms.**
-9.  **Inference to the best explanation compares alternatives rather
-    than merely finding a story that fits.**
-10. **Most archaeological reasoning is uncertain and inductive.**
-11. **Abduction helps generate new possibilities; it does not by itself
-    confirm them.**
-12. **A strong interpretation identifies what evidence would count
-    against it.**
-13. **Correlation is not explanation; mechanisms connect causes to
-    outcomes.**
-14. **Correspondence and coherence are both necessary for strong
-    explanation.**
-15. **Equifinality requires archaeologists to consider alternative
-    causes.**
-16. **Low-level generalizations establish patterns; middle-level theory
-    explains recurrent mechanisms; high-level theory provides broad
-    frameworks.**
-17. **Binfordian MRT performs a different job: it links material statics
-    to behavioral and formation dynamics.**
-18. **Mertonian/Smithian empirical theory explains recurrent social
-    mechanisms.**
-19. **Actualistic research strengthens linking arguments but does not
-    provide automatic analogies.**
-20. **Strong and weak theory differ in how much conceptual structure
-    they impose in advance.**
-21. **Anomalies can be intellectually productive because recalcitrant
-    evidence can redirect inquiry.**
-22. **Theoretical pluralism does not eliminate theory.**
-23. **Good archaeological interpretation makes its inferential
-    architecture visible and open to criticism.**
-
-# 40. Bringing the Week Together
-
-The whole lecture can be represented as a sequence:
-
-``` text
-MATERIAL TRACES IN THE PRESENT
-             ↓
-FORMATION / LINKING ARGUMENTS
-             ↓
-RECONSTRUCTED PAST ACTIVITIES
-             ↓
-EMPIRICAL SOCIAL EXPLANATION
-             ↓
-BROADER THEORETICAL INTERPRETATION
-             ↕
-NEW EVIDENCE, ALTERNATIVES, CRITICISM, REVISION
-```
-
-This is not a one-way conveyor belt. Archaeologists move repeatedly
-among observations, questions, concepts, hypotheses, methods, and
-explanations.
-
-Theories influence what archaeologists look for, but unexpected evidence
-can redirect theory. Broad frameworks generate questions, but detailed
-empirical work can expose their limitations. Linking arguments make
-traces behaviorally meaningful, while social theory asks why recurrent
-behavioral patterns occurred.
-
-The goal is therefore not to eliminate theory.
-
-It is to make theory **explicit, proportionate to the evidence, open to
-alternatives, and revisable**.
-
-# References
-
-Banning, E. B. (2026). "Introduction: How Archaeologists Figure Things
-Out." In *Archaeological Reasoning*.
-
-Lucas, G., & Witmore, C. (2022). Paradigm lost: What is a commitment to
-theory in contemporary archaeology? *Norwegian Archaeological Review*.
-
-Orser, C. E., Jr. (2015). *Archaeological Thinking: How to Make Sense of
-the Past*. Rowman & Littlefield.
-
-Smith, M. E. (2017). Social science and archaeological enquiry.
-*Antiquity, 91*(356), 520--528.
-
-Trigger, B. G. (2006). "Archaeological Interpretation." In *A History of
-Archaeological Thought* (2nd ed.). Cambridge University Press.
-
-Urban, P., & Schortman, E. (2019). "Explanation, Theory, and the Social
-Sciences." In *Archaeological Theory in Practice*. Routledge.
-
-## Supplementary Sources Used Selectively
-
-Trigger, B. G. (1998). Archaeology and epistemology: Dialoguing across
-the Darwinian chasm. *American Journal of Archaeology, 102*(1), 1--34.
-
-Wylie, A. (2017). From the ground up: Philosophy and archaeology.
-*Proceedings and Addresses of the American Philosophical Association,
-91*, 118--136.
-
-## One-Sentence Summary
-
-**Archaeological interpretation becomes warranted not by removing
-theory, but by making explicit how material traces, linking arguments,
-testable social mechanisms, and broader theoretical frameworks work
-together---and by keeping every stage open to evidential challenge and
-revision.**
+Move from a material pattern to a social explanation by stating each inference and how it can be checked. Ask what produced the trace, what could account for the social pattern, and what would change your assessment.
