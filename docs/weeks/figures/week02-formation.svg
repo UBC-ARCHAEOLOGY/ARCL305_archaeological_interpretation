@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 506" width="420" height="506" role="img" aria-labelledby="title desc">
+  <title id="title">From hearth use to a recovered sample</title>
+  <desc id="desc">A hypothetical sequence: use produces ash, discard moves debris, disturbance mixes it, preservation changes what survives, and excavation recovers a sample. Real processes can overlap and recur.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#475A6E"/></marker>
+  </defs>
+  <rect width="420" height="506" rx="9" fill="#FAF9F5"/>
+  <g fill="none" stroke="#475A6E" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M210 76V101"/><path d="M210 166V191"/><path d="M210 256V281"/><path d="M210 346V371"/>
+  </g>
+  <g stroke-width="1.2">
+    <rect x="27" y="14" width="366" height="62" rx="6" fill="#E8F0FA" stroke="#245AA0"/>
+    <rect x="27" y="104" width="366" height="62" rx="6" fill="#E8F0FA" stroke="#245AA0"/>
+    <rect x="27" y="194" width="366" height="62" rx="6" fill="#F7E8CF" stroke="#854600"/>
+    <rect x="27" y="284" width="366" height="62" rx="6" fill="#F7E8CF" stroke="#854600"/>
+    <rect x="27" y="374" width="366" height="62" rx="6" fill="#DFEFEB" stroke="#006A66"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#15263B" font-size="19">
+    <text x="210" y="38" font-weight="700">1. Use</text>
+    <text x="210" y="62">A fire produces ash and charcoal.</text>
+    <text x="210" y="128" font-weight="700">2. Discard</text>
+    <text x="210" y="152">Sweeping moves debris into a hollow.</text>
+    <text x="210" y="218" font-weight="700">3. Disturbance</text>
+    <text x="210" y="242">A burrow mixes debris across layers.</text>
+    <text x="210" y="308" font-weight="700">4. Preservation</text>
+    <text x="210" y="332">Charcoal survives. Some bone decays.</text>
+    <text x="210" y="398" font-weight="700">5. Recovery</text>
+    <text x="210" y="422">Excavators sample surviving material.</text>
+    <text x="210" y="468" fill="#475A6E">One possible history.</text>
+    <text x="210" y="490" fill="#475A6E">Processes can overlap and recur.</text>
+  </g>
+</svg>

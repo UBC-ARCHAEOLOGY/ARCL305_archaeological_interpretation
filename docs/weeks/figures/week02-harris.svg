@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 666" width="420" height="666" role="img" aria-labelledby="title desc">
+  <title id="title">A section and its Harris matrix</title>
+  <desc id="desc">The pit cuts natural soil and receives a fill. A floor seals the pit fill. A posthole cuts the floor and receives a separate fill. The matrix shows six units, latest at the top.</desc>
+  <rect width="420" height="666" rx="9" fill="#FAF9F5"/>
+  <g font-family="Arial,sans-serif" fill="#15263B">
+    <text x="21" y="30" font-size="22" font-weight="700">A. Stratigraphic profile</text>
+    <rect x="22" y="91" width="376" height="115" fill="#E6D8BC" stroke="#475A6E"/>
+    <path d="M62 91 Q68 160 108 169 Q153 172 174 91Z" fill="#DFEFEB"/>
+    <rect x="22" y="74" width="376" height="17" fill="#8CAFCF" stroke="#475A6E"/>
+    <path d="M272 74 Q275 133 296 145 Q323 145 330 74Z" fill="#F7E8CF"/>
+    <g fill="none" stroke="#475A6E" stroke-width="2.2" stroke-dasharray="5 4">
+      <path d="M62 91 Q68 160 108 169 Q153 172 174 91"/>
+      <path d="M272 74 Q275 133 296 145 Q323 145 330 74"/>
+    </g>
+    <g font-size="20" font-weight="700" text-anchor="middle">
+      <text x="116" y="128">102</text>
+      <text x="300" y="108">105</text>
+      <text x="205" y="60">103</text>
+      <text x="215" y="182">100</text>
+      <text x="49" y="174">101</text>
+      <text x="356" y="145">104</text>
+    </g>
+    <g fill="none" stroke="#475A6E" stroke-width="1.6">
+      <path d="M206 64V73"/><path d="M56 158L79 146"/><path d="M340 135L318 127"/>
+    </g>
+    <text x="22" y="234" font-size="18">Dashed lines mark the cut interfaces.</text>
+    <text x="21" y="276" font-size="22" font-weight="700">B. Harris matrix</text>
+    <text x="21" y="302" font-size="18" fill="#475A6E">Latest at top</text>
+    <g fill="none" stroke="#475A6E" stroke-width="2">
+      <path d="M210 348V369 M210 405V426 M210 462V483 M210 519V540 M210 576V597"/>
+    </g>
+    <g stroke="#475A6E">
+      <rect x="80" y="312" width="260" height="36" rx="5" fill="#F7E8CF"/>
+      <rect x="80" y="369" width="260" height="36" rx="5" fill="#FAF9F5" stroke-dasharray="5 4"/>
+      <rect x="80" y="426" width="260" height="36" rx="5" fill="#E8F0FA"/>
+      <rect x="80" y="483" width="260" height="36" rx="5" fill="#DFEFEB"/>
+      <rect x="80" y="540" width="260" height="36" rx="5" fill="#FAF9F5" stroke-dasharray="5 4"/>
+      <rect x="80" y="597" width="260" height="36" rx="5" fill="#E6D8BC"/>
+    </g>
+    <g text-anchor="middle" font-size="20">
+      <text x="210" y="337">105 · Posthole fill</text>
+      <text x="210" y="394">104 · Posthole cut</text>
+      <text x="210" y="451">103 · Sealing floor</text>
+      <text x="210" y="508">102 · Pit fill</text>
+      <text x="210" y="565">101 · Pit cut</text>
+      <text x="210" y="622">100 · Natural soil</text>
+    </g>
+    <text x="21" y="654" font-size="18" fill="#475A6E">Earliest at bottom</text>
+  </g>
+</svg>

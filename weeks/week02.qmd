@@ -2,883 +2,315 @@
 title: "Week 2 — Archaeological Evidence"
 toc: true
 toc-depth: 3
+back-to-top-navigation: false
 ---
 
-# Week 2 Overview
-
-Week 1 established that archaeological remains do not interpret
-themselves. Week 2 asks a more concrete question:
-
-> **What exactly is archaeological evidence, how did it become what
-> survives today, and how do archaeologists turn physical remains into
-> evidence about past human life?**
-
-The lecture begins with Martin Carver's deliberately plain term **"the
-stuff"**: broken pottery, stone tools, animal bones, seeds, walls, pits,
-soils, collapsed buildings, refuse, and countless other physical traces.
-Archaeology starts with these material remains, but the remains
-encountered today are not intact copies of past life. They are the
-products of human action, abandonment, decay, burial, disturbance,
-preservation, excavation, classification, and interpretation.
-
-**past life ≠ archaeological record**
-
-The archaeological record is what survives after a long history of
-transformations.
-
-Week 2 therefore moves through three connected problems:
-
-1.  **What survives?** --- kinds and scales of archaeological evidence.
-2.  **How did it survive?** --- context, formation processes, taphonomy,
-    preservation, stratigraphy, and time averaging.
-3.  **How does it become evidence?** --- conceptual scaffolding that
-    makes physical traces relevant to claims about the past.
-
-The required readings approach these problems from complementary
-directions. Carver emphasizes physical "stuff" and its continuous
-itinerary of decay. Renfrew and Bahn provide the vocabulary of
-artifacts, ecofacts, features, context, association, and formation
-processes. Lucas asks what kind of entity the archaeological record is
-and stresses formation, temporality, assemblages, and archaeological
-practice. Taylor and May show that stratigraphic recording is itself
-part of knowledge production. Wylie explains why evidence is constructed
-through conceptual and technical scaffolding yet can still surprise us
-and "bite back."
-
-# Questions for This Week
-
-1.  What is the archaeological record?
-2.  Why is archaeological evidence more than a collection of objects?
-3.  What does Carver mean by archaeological "stuff"?
-4.  How do spatial and temporal scales change what archaeologists can
-    infer?
-5.  Why is context essential?
-6.  What are matrix, provenience, and association?
-7.  What is the difference between systemic and archaeological context?
-8.  How do artifacts, ecofacts, features, activity areas, assemblages,
-    components, sites, regions, and landscapes relate?
-9.  What are cultural and natural formation processes?
-10. What is taphonomy?
-11. Why is preservation systematically biased?
-12. What is wrong with treating deposits as frozen moments?
-13. What are stratigraphy, superposition, time averaging, and
-    palimpsests?
-14. What does a Harris matrix represent?
-15. What does Wylie mean by conceptual scaffolding and evidence that
-    "bites back"?
-16. Why are recording and archiving part of knowledge production?
-
-# Learning Objectives
-
-By the end of Week 2, you should be able to explain why the
-archaeological record is a transformed material residue rather than a
-direct copy of the past; distinguish spatial and temporal scales; define
-context as matrix, provenience, and association; distinguish primary and
-secondary context and systemic and archaeological context; identify the
-major scales and categories of evidence; explain cultural and natural
-formation processes and taphonomy; critique the "Pompeii premise";
-explain stratigraphy, superposition, time averaging, palimpsests, and
-Harris matrices; and explain how conceptual scaffolding allows
-theory-laden evidence to constrain interpretation.
+<style>
+.week02-feedback {
+  border: 1px solid #9aaaba;
+  border-radius: .35rem;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+}
+.week02-feedback > summary {
+  color: #153a60;
+  cursor: pointer;
+  font-weight: 600;
+}
+.week02-feedback > summary:focus-visible {
+  outline: 2px solid #245aa0;
+  outline-offset: .2rem;
+}
+.week02-feedback > p {
+  margin: .6rem 0 .25rem;
+}
+</style>
 
-# 1. Archaeology Begins with "The Stuff"
-
-Carver begins from a simple physical fact: archaeology encounters
-material things in states of survival, decay, fragmentation, and
-displacement.
-
-A standing temple may become a heap of stone. A timber building may
-collapse, rot, and survive only as discolorations in soil. A temporary
-shelter may leave little more than a patch of ash. A body may survive as
-bone, preserved flesh, a stain, or a void depending on burial
-conditions.
+## Overview
 
-This is **the stuff** of archaeology.
+In [Week 1](week01.qmd), charcoal above a floor left open two questions: whether the building itself burned and what might have caused the fire. This week begins one step earlier. Suppose you uncover a charcoal-rich patch with scattered stone flakes and animal bone nearby. How did that pattern form, and what can it tell you about the activities that produced it?
 
-The phrase prevents us from beginning with an already reconstructed
-past. Archaeologists do not excavate "a household economy," "a political
-hierarchy," or "a ritual system." They excavate material traces from
-which such interpretations may eventually be developed.
+### Central archaeological question
 
-Carver's central question is:
+**How do material traces become evidence for a claim about past activity?**
 
-> **Why do we have what we have?**
+### Learning objectives
 
-A useful model is:
+- Identify how matrix, provenience and association affect the questions a find can answer.
+- Distinguish what you observe in a deposit from what you infer about use, discard and disturbance.
+- Compare explanations for accumulation, preservation and recovery.
+- Use cuts, fills and seals to establish relative order and distinguish that order from an interpreted phase.
+- Explain how new methods and questions can make archived observations bear on a different claim.
 
-**human action → material consequences → deposition → transformation →
-survival → discovery → recording → evidence → interpretation**
+## Part I. From surviving material to evidence
 
-Every arrow matters.
+### Archaeology begins with “the stuff”
 
-# 2. Evidence Exists at Multiple Scales
+Carver and Hummler (2024:3–10, figs. 1.1, 1.8) begin with what survives: limestone blocks at Selinunte and bodily traces that range from surviving bone or tissue to shapes left in soil. The same kind of past activity can leave different traces in different conditions. Different activities can also leave similar traces. A stain might mark decayed wood, a fill rich in organics or a later disturbance. Identifying the material is an important start. Interpreting it requires a question and a case for how it formed.
 
-The lecture stresses that evidence operates simultaneously at many
-spatial and temporal scales.
+![Temple G at Selinunte. Compare the standing column drums with the displaced blocks in the foreground. Which architectural elements survive, and what evidence would help determine when or how the blocks moved? Photograph by Jos Dielis, 2013, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Temple_ruins_Selinunte,_Sicily.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), unmodified. Compare Carver and Hummler (2024:3, fig. 1.1).](figures/week02-selinunte.jpg){fig-alt="Two upright stone column remnants stand among large blocks and architectural fragments at Temple G, Selinunte."}
 
-## Spatial scales
+**Hypothetical case.** In a small trench, an excavator records a circular charcoal-rich patch with burned stones. Flakes and animal bones cluster nearby in plan. Their composition and mapped positions are observations. Calling the patch a hearth proposes that a fire burned in place. Saying that people cooked and made tools there during one gathering adds claims about activities and their timing. The map supplies a reason to investigate those claims while leaving open whether the materials accumulated together.
 
-**microscopic attribute → artifact/ecofact → feature → activity area →
-assemblage → component → site → region → landscape**
+### Match the scale of the claim to the evidence
 
-A microscopic residue may reveal what a vessel contained. Its position
-beside a hearth may help define an activity area. Repeated activity
-areas may reveal household organization. Household patterns across a
-settlement may reveal neighborhood structure. Settlement distributions
-across a valley may illuminate regional organization.
+A microscopic residue can help identify what was inside one vessel. A cluster of hearths and debris can help investigate how space was used within a building. Changing settlement distributions can bear on regional organization. These claims require different observations and different sampling. A single burned seed can establish the presence of a plant in a sampled deposit. It gives little basis for estimating the plant’s importance across a region.
 
-Different questions require different scales.
+Time has a scale too. A flake can be struck in an instant. A scatter may combine debris from several episodes. Before treating the hypothetical cluster as one meal and one toolmaking event, establish the time represented by the surface and the deposits you are comparing.
 
-## Temporal scales
+## Part II. Context, categories and association
 
-A stone flake may have been struck in less than a second. A hearth may
-represent hours or days. A house may accumulate deposits over decades. A
-tell may contain thousands of years.
+### Locate the objects and their relationships
 
-Lucas emphasizes **time averaging**: materials deposited at different
-moments can become combined into one archaeological unit or assemblage.
-Archaeologists must ask whether a pattern represents one event, repeated
-behavior, or long-term accumulation.
+Renfrew and Bahn (2020:50) distinguish three parts of a find’s context.
 
-> **Scale is not just size. Scale determines what kind of historical
-> claim the evidence can support.**
+| Part of context | What to record | Application to the hearth and scatter |
+|---|---|---|
+| Matrix | The material enclosing the find | Was a flake embedded in compact floor material or recovered from loose fill? |
+| Provenience | Its horizontal and vertical position | Does the flake rest on the same surface as the charcoal patch or above it? |
+| Association | Relationships to finds and features | Do bones and flakes share a bounded deposit, or do their points only overlap on the plan? |
 
-# 3. The Primacy of Context
+![Follow the A–A′ line from plan to section. F1 looks close to the charcoal patch in plan, but it lies in later fill. F2 is farther away in plan and lies on the earlier surface. The section lets you evaluate which flake shares the patch’s context before arguing that the activities occurred together.](figures/week02-hearth-plan-section.svg){fig-alt="Hypothetical plan and aligned section. Flake F1 is closer to the charcoal patch horizontally but lies in later fill. Flake F2 rests at the earlier use surface beside the patch."}
 
-Renfrew and Bahn define archaeological context through three dimensions:
+**Primary context** concerns material still at its original place of deposition. Even material deposited there can have been brought from another activity location before deposition. In **secondary context**, later movement has changed a find’s position. A flake in a redeposited fill can still preserve evidence of knapping technique while giving little leverage on where the knapping occurred. Precise recording lets us evaluate associations. Once those relationships are lost through unrecorded removal, an object’s shape alone can rarely recover them.
 
-  -----------------------------------------------------------------------
-  Element                 Meaning                 Question
-  ----------------------- ----------------------- -----------------------
-  **Matrix**              Physical material       What was it embedded
-                          surrounding a find      in?
+### Follow material through use and discard
 
-  **Provenience**         Precise horizontal and  Exactly where was it?
-                          vertical location       
+Schiffer’s distinction between **systemic context** and **archaeological context**, discussed by Carver and Hummler (2024:10–11) and Lucas (2012:99–102), connects a material’s role in ongoing practices with its position in a surviving record. A quern can be made, used, repaired, moved and reused as masonry before entering a collapse deposit. Its position in the collapse may bear on construction, while grinding wear reflects a separate episode in its life. Deposition can occur at different points along such a biography. Reuse, disturbance and excavation can change the recovered relationships afterward.
 
-  **Association**         Relationship with other What was found with it?
-                          finds/features          
-  -----------------------------------------------------------------------
+### Build categories that answer the question
 
-A ceramic vessel by itself may reveal clay, manufacture, shape,
-decoration, and date. If it is found inside a grave beside a skeleton,
-with food remains, beneath a sealed layer, and with ornaments, its
-evidential possibilities expand because it is embedded in a relational
-network.
+An **attribute** is an observable or measurable property, such as the edge angle of a flake. An **artifact** is an object made, modified or used by people. An **ecofact** is a biological or environmental remain that bears on a question, such as charcoal that can inform a fuel study. A **feature** is a non-portable trace, such as a hearth, and can include several distinct contexts. These categories organize observations. Calling a set of finds an **activity area** takes a further argument connecting a distribution to a task.
 
-Looting therefore destroys more than objects' locations. It destroys
-relationships that often cannot be reconstructed.
+A **depositional assemblage** is grouped by context. A **typological assemblage** is grouped by selected similarities, potentially across many deposits (Lucas 2012:194–196). Neither label establishes contemporaneity. Likewise, a **component** groups evidence assigned to a particular occupation or phase. It may span multiple layers and should be open to revision as the relationships are reassessed. Beyond the site, distinguish residential and specialized areas where the evidence allows, and check how survey coverage and visibility affect interpretations of the wider landscape.
 
-> **Archaeologists excavate relationships, not simply things.**
+## Part III. Formation, decay and preservation
 
-# 4. Primary and Secondary Context
+### Trace a formation history
 
-An object is in **primary context** when it remains where it was
-originally deposited or discarded. It is in **secondary context** when
-later processes have moved it.
+Carver and Hummler (2024:10–11, figs. 1.9–1.10) describe an ongoing history of decay and dispersal. **Cultural formation processes** include cooking, cleaning, construction, demolition and excavation. **Natural formation processes** include erosion, sedimentation, chemical decay and animal burrowing. They can act together. People can dump debris in a hollow, where rainfall later sorts it, while roots cut across the deposits. Even after survival, recovery depends on what excavators sample and how they process it.
 
-River transport, ploughing, animal burrowing, later construction,
-erosion, looting, and redeposition can all create secondary contexts.
+![In a hypothetical hearth deposit, firing produces ash, sweeping moves debris, burrowing mixes layers, burial affects what survives, and sampling affects what is found.](figures/week02-formation.svg){fig-alt="A formation sequence connects hearth use, swept discard, burrow disturbance, selective preservation and selective recovery. Each stage can change the evidence available for a claim."}
 
-Secondary context does not make an object useless. It changes the
-questions that can safely be asked. A transported stone tool may still
-reveal technology or raw material, but its present location may not
-identify where it was used.
+Return to the scatter. If its surface is intact and the soil under the patch is heat-altered, burning in place gains support. If ash and debris are in a loose fill with no corresponding alteration beneath, dumping becomes more plausible, particularly if the deposit has a sharp boundary unrelated to the floor. Truncation or later resurfacing could also remove traces of heating. Record those alternatives instead of treating a single observation as decisive.
 
-# 5. Systemic Context and Archaeological Context
+### Ask which agents produced the pattern
 
-Michael Schiffer's distinction is central.
+**Taphonomy** investigates how organic remains entered a deposit and changed before recovery. At Swartkrans, South Africa, Renfrew and Bahn (2020:56, figs. 2.10–2.11) describe a comparison between holes in an incomplete hominin skull and the spacing of a leopard’s lower canines. The fit supports carnivore involvement in that specimen’s history. It does not assign every remain in the cave to a leopard. Our hypothetical bone scatter likewise requires comparisons of cut marks, tooth marks, burning and sedimentary context. Different agents may have contributed to one deposit.
 
-**Systemic context** refers to material while participating in a living
-behavioral system:
+### Ask why we have what we have
 
-**acquisition → manufacture → use → maintenance → reuse/recycling →
-discard**
+The same activity can leave very different records in different soils. At Ozette, wet mud helped preserve Makah wooden objects and basketry that commonly decay on other sites (Renfrew and Bahn 2020:60–61). Dry and frozen settings can also preserve material that would otherwise be lost. At two similarly used hearths, one may yield identifiable seeds because they charred under suitable conditions and were recovered with flotation. Before treating their absence at the other hearth as evidence of a different diet, compare sampling, exposure to fire and preservation.
 
-Objects may also be stored, exchanged, curated, lost, scavenged, cached,
-or reclaimed.
+Even rapid burial cannot make an entire site a snapshot. The debate over the **Pompeii premise** asks whether the material record can be treated as a preserved moment of living activity (Lucas 2012:102–105). A sealed room can preserve one moment of burial while containing objects left, removed or reused over a long period beforehand. A buried hearth may preserve its last firing especially well while containing residues of earlier firings. Sweeping can remove debris from its original position and create a new concentration that is itself evidence of cleaning (Lucas 2012:102–103).
 
-**Archaeological context** refers to material after deposition and
-subsequent transformations, as encountered archaeologically.
+Experiments can help connect a process with consequences. Carver and Hummler (2024:16, fig. 1.15) describe an experimental mound at Sutton Hoo that stabilized after vegetation grew. Little material moved into its ditch. Comparing it with ancient ditch fills weakened simple mound erosion as the explanation and supported considering construction and later ploughing. Such **middle-range reasoning** tests how a process could produce a trace under known conditions. The further inference depends on how closely those conditions match the archaeological case.
 
-Archaeologists observe material relationships in the present but want to
-understand dynamic activities in the past. Formation theory and
-middle-range reasoning help bridge that gap.
+![Compare the sediment that would have to accumulate in the ditch if erosion explained its fills with the limited movement reported for the stabilized experimental mound. Carver and Hummler interpreted the lower ancient fill as material deposited during construction and the upper fill as material from later ploughing. Their [fig. 1.15](https://doi.org/10.4324/9781003185147-2) shows an ancient stone roll in section and a pebble apron at the foot of the freshly built experimental mound. That early apron is distinct from the later observation that vegetation stabilized the mound. Use the experiment and fill order together to evaluate the erosion account.](figures/week02-sutton-hoo-test.svg){fig-alt="Original Sutton Hoo schematic contrasting predicted downhill sediment buildup with limited sediment movement from the stabilized experimental mound. The reported interpretations assign the lower ancient fill to construction and the upper fill to later ploughing."}
 
-The archaeological record is not the living system after somebody
-pressed "pause."
+## Part IV. Stratigraphy and archaeological time
 
-# 6. Artifact Biography
+### Read cuts and seals
 
-An artifact may pass through many stages: raw-material selection,
-manufacture, use, repair, recycling, breakage, discard,
-post-depositional movement, and recovery.
+**Stratigraphy** works out the order of deposits, structures and interfaces. **Superposition** places a deposit below an overlying one earlier where deposition was undisturbed. A later cut can reach much deeper than an earlier floor. The boundary, rather than the depth of an object in the cut’s fill, establishes that the cut is later than what it truncates.
 
-A broken projectile point in a settlement does not automatically mean
-projectile use occurred where it was excavated. It could represent
-manufacture waste, repair, reuse, collection from elsewhere, or
-redeposited refuse.
+![Hypothetical section and Harris matrix. Pit cut 101 cuts natural soil 100, fill 102 occupies the pit, and floor 103 seals the fill. Later posthole cut 104 truncates the floor and contains fill 105. The matrix places newer units at the top.](figures/week02-harris.svg){fig-alt="The profile shows the pit beneath a sealing floor and a later posthole cutting the floor. The matrix orders fill 105, cut 104, floor 103, fill 102, cut 101 and natural soil 100 from latest to earliest."}
 
-Renfrew and Bahn similarly emphasize acquisition, manufacture, use, and
-discard. Remains can enter the record at any stage.
+Read the model from the bottom for the event sequence. Unit 100 existed before cut 101. Deposit 102 filled that cut before floor 103 was laid. Cut 104 truncated that floor, and deposit 105 filled the posthole. The dashed boundaries in the profile mark the cuts, and each is a separate unit in the matrix. A cut is an interface made by removing material. The material filling it is a later deposit. The matrix shows relative order and omits links already implied by the chain. Calendar dates and durations require other evidence.
 
-> **Which stage of an object's life is represented by this find?**
+### Distinguish an event from a phase
 
-# 7. Intellectual Context
+If the hypothetical hearth contains several ash lenses with intact surfaces between them, a single episode becomes harder to defend. The lenses record repeated deposition. To infer repeated firing **at this hearth**, check for in-place burning rather than assuming each ash deposit formed there. Later cuts or burrows can bring earlier material into a later layer. Overlapping traces form a **palimpsest**, and **time averaging** can combine different episodes into one analytical unit. The combined sample may help characterize a long-term pattern while obscuring changes between episodes (Lucas 2012:106–109, fig. 6).
 
-Archaeological context is also intellectual: research questions,
-theoretical concepts, categories, and disciplinary traditions shape what
-archaeologists recognize and record.
+Taylor and May (2024:807–810, figs. 2–3) distinguish recording unit relationships and building a matrix from the further work of grouping units into phases and periods. If two features lie below the same seal, both predate that seal. They need another link to show they were used together. Retain contact observations, context IDs, drawings, photographs and the logic of phase assignments so later researchers can retrace those decisions. That supports the findability, accessibility, interoperability and reusability of the records (Taylor and May 2024:805–806).
 
-Culture-history, processualism, postprocessual approaches, and
-material-engagement approaches can direct attention toward different
-properties and relationships.
+![Follow the numbered unit from the drawn boundary into the stratigraphic record, then find where units are correlated and grouped by phase or period. Our profile and matrix model the recording steps. The later grouping supplies a further interpretation. James Stuart Taylor and Keith May (2024:807, fig. 2), [Antiquity](https://doi.org/10.15184/aqy.2024.60), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figure extracted without cropping its content. [Open full-size figure](figures/week02-taylor-may-fig2.png).](figures/week02-taylor-may-fig2.png){fig-alt="Taylor and May’s five-step workflow: number the unit, draw its boundaries, compile the stratigraphic record, correlate and group units by phase and period, then analyse finds and write the report."}
 
-Legacy datasets therefore require historical understanding. Earlier
-excavations may have been recorded according to questions and categories
-that no longer dominate archaeology. Later researchers need to
-reconstruct those assumptions before reusing the evidence.
+## Part V. Scaffolding, reuse and revision
 
-# 8. A Taxonomy of Physical Evidence
+### How old observations become new evidence
 
-## Attributes
+Wylie (2017:205–208) calls the concepts, technical methods and background knowledge that make data useful as evidence **scaffolding**. We rely on experiments and comparative marks to identify possible butchery, and on field conventions to map the bones’ contexts. These practices make the argument possible, but they can also hide material that does not fit established categories.
 
-**Attributes** are observable or measurable properties: shape,
-dimensions, color, raw material, decoration, manufacturing traces, wear,
-chemistry, and residues.
+In one example, Wylie (2017:209–210) describes work at the Roman Lankhills cemetery in Winchester that used oxygen and strontium measurements on tooth enamel to investigate origins and mobility. The project extracted new data from existing material. Assumptions about geographic baseline values and how isotope signatures relate to movement still mattered. Results did not consistently match earlier groupings into local and incoming individuals based partly on burial treatment. The material thus challenged the use of burial style as a direct marker of origin.
 
-Attributes matter because of research questions. Measurement alone does
-not create archaeological significance.
+![Follow each route before comparing them. Burial treatment records funerary choices and helped shape earlier groupings. Enamel measurements compared with reference values constrain some accounts of origins and mobility. The mismatch tests the link between burial treatment and origin while leaving exact origins and identities uncertain. Based on Wylie (2017:209–210).](figures/week02-lankhills.svg){fig-alt="Two evidence paths at Lankhills contrast earlier groupings based partly on burial treatment with enamel isotope interpretations based on reference values. Their incomplete agreement weakens the use of burial treatment as a proxy for origin without settling identity."}
 
-## Artifacts
+Wylie (2017:212–214) also describes how comparison with houses that did not fit a typology based on Karanis, in Roman Egypt, exposed the limits of that typology. Recontextualizing old descriptions can matter as much as applying a new instrument. A third strategy uses new models to examine whether candidate processes would generate old patterns. In each case, identify what the original project recorded, why it grouped the observations as it did, and what an independent comparison can test.
 
-**Artifacts** are portable objects made, modified, or used by humans.
-They may provide evidence about technology, craft, exchange,
-consumption, and identity, but must be interpreted through attributes,
-biographies, and contexts.
+### Reassess the hearth and scatter
 
-## Ecofacts
+| Candidate account | Observation that would raise its support | What it would leave open |
+|---|---|---|
+| One episode of use around an in-place hearth | An intact use surface with heat alteration below the patch, tightly associated bones and flakes, and refits within the scatter | A shared surface can accumulate over time. Refits link a reduction sequence, and further evidence is needed to link it to cooking. |
+| Repeated use or cleaning | Successive thin ash deposits separated by surfaces or cleaning breaks | The sequence may record repeated firing or repeated deposition of ash brought from elsewhere. |
+| Redeposited or mixed debris | Refits between the floor and a later fill, artifacts extending along a burrow, or deposits that cross an earlier surface | Movement of some pieces does not establish that every find moved or identify the original activity area. |
 
-**Ecofacts** are biological or environmental remains of archaeological
-significance: animal bones, shells, seeds, charcoal, pollen, phytoliths,
-soils, and sediments.
+If an old excavation grouped all finds as “hearth debris,” recheck the section drawings, sample depths and original bag labels. A sealed surface between ash and some of the flakes would change what the association can support. Preserve the distinction between the recorded positions, the inferred formation history and the qualified activity claim. That is how Week 1’s move from traces to claims becomes a testable argument about archaeological evidence.
 
-They may reveal diet, agriculture, animal management, climate,
-vegetation, fuel use, and environmental modification.
+Use the [Week 2 lecture materials](../lecture-notes/index.qmd#week-2-archaeological-evidence) and [reading schedule](../syllabus.qmd#week-2-archaeological-evidence) for the source materials. For the Week 2 reflection, follow the official instructions on the [Assignments page](../assignments/index.qmd). Outline the claim, its archaeological context, and what could count against it before consulting AI or comparing scholarship.
 
-## Features
+## Critical reading and interpretation practice
 
-**Features** are non-portable archaeological traces or modifications:
-hearths, postholes, pits, ditches, walls, floors, kilns, and graves.
 
-A feature may contain several contexts---for example, a pit cut plus
-multiple fills and later disturbances.
+### 1. Audit a find’s context
 
-# 9. Activity Areas
+**Hypothetical case.** A bronze pin is recovered from dumped soil beside a building. What can you describe from the pin, and what would you need to connect it with the building’s occupation?
 
-An **activity area** is a spatial concentration of traces associated
-with a task or set of tasks: knapping, butchery, cooking, bead
-production, pottery firing, and so on.
+<details class="week02-feedback">
+<summary>Example response for question 1 — Audit a find’s context</summary>
 
-Activity areas emerge from distributions and associations rather than
-one diagnostic object. Ethnoarchaeology can help explain patterning, but
-cleaning, trampling, later occupation, animals, and erosion may alter
-it.
+I can describe the pin’s form and condition. I would need records tracing the dumped soil and the pin to a deposit securely linked to the building’s occupation. I would also check whether older material had already been mixed into that deposit.
 
-# 10. Assemblages
+</details>
 
-An **assemblage** is a related set of archaeological materials, but
-"related" requires clarification.
+<details class="week02-feedback">
+<summary>Explanation for question 1 — Audit a find’s context</summary>
 
-Lucas distinguishes a **depositional assemblage**, consisting of things
-physically recovered together, from a **typological assemblage**, an
-analytical grouping created because objects share selected
-characteristics.
+The dump gives the pin a recorded findspot. Even identifying the source of the soil does not connect the pin to the building’s use unless the source deposit is securely associated with that occupation and the pin is unlikely to be residual.
 
-Objects excavated together may have different histories; objects grouped
-typologically may never have existed together.
+</details>
 
-> **Whenever you see "assemblage," ask: related in what sense?**
+### 2. Test a formation history
 
-# 11. Components and Occupation Phases
+**Hypothetical case.** A cave contains many animal bones and a few stone flakes. Compare human food discard with carnivore accumulation. What observation would change your confidence?
 
-A **component** refers to material associated with a particular
-occupation or temporal/cultural phase of a site.
+<details class="week02-feedback">
+<summary>Example response for question 2 — Test a formation history</summary>
 
-Multi-component sites may contain evidence from many occupations. Deep
-tell sequences result from repeated construction, demolition,
-rebuilding, refuse accumulation, and abandonment.
+I would compare cut marks and tooth marks on bones from well-defined contexts. A recurring pattern of cuts at joints would support human processing if the marks can be distinguished from trampling damage.
 
-A component is not simply "a layer." It is an analytical attempt to
-identify a coherent occupation or phase from stratigraphic and material
-relationships.
+</details>
 
-# 12. Sites, Regions, and Landscapes
+<details class="week02-feedback">
+<summary>Explanation for question 2 — Test a formation history</summary>
 
-A **site** is a place where significant traces of human activity are
-identified. It can range from an ephemeral camp to an urban settlement
-occupied for millennia.
+The flakes make human activity a candidate, but their presence alone does not assign the bones to it. A concentration of tooth marks and anatomical parts consistent with a carnivore den would shift support toward carnivore accumulation. Different agents may have contributed to the deposit.
 
-The lecture distinguishes residential sites from non-residential sites
-used for specialized extraction, production, ritual, burial, transport,
-or defense. These categories can overlap.
+</details>
 
-Regional archaeology examines distributions across larger areas.
-Landscape archaeology asks how people inhabited, modified, organized,
-and understood environments.
+### 3. Explain an absence
 
-> **Archaeological evidence is relational at every scale.**
+**Hypothetical case.** Two excavated rooms yield similar pottery, but only one yields charred seeds. Name one sampling explanation and one preservation explanation. How would you check them?
 
-# 13. The Dynamic Itinerary of Decay
+<details class="week02-feedback">
+<summary>Example response for question 3 — Explain an absence</summary>
 
-Carver argues that sites are not static snapshots waiting underground.
-They follow a **dynamic itinerary of decay**.
+I would check whether comparable sediment volumes were floated with comparable mesh sizes. To assess preservation, I would compare hearth lenses, heat alteration and the condition of other botanical remains in matched deposits. A localized burn and consistently better survival of charred remains could explain the difference without requiring different plant use.
 
-A building may be occupied, repaired, abandoned piecemeal, robbed,
-collapsed, buried, cut by later pits, disturbed by roots, mixed by
-animals, ploughed, excavated, conserved, and exposed again.
+</details>
 
-Formation can begin during occupation and continues after burial.
+<details class="week02-feedback">
+<summary>Explanation for question 3 — Explain an absence</summary>
 
-A better question than simply "What happened here?" is:
+The absence matters more when both recovery and preservation offered a reasonable chance of detecting the material. Comparable pottery counts alone do not establish either condition.
 
-> **What happened here, what traces did those activities produce, and
-> what happened to those traces afterward?**
+</details>
 
-# 14. Site Formation Processes
+### 4. Read a cut and its fill
 
-**Site formation processes** create, modify, preserve, move, or destroy
-archaeological remains.
+**Hypothetical case.** A pit cuts natural soil, its fill lies beneath a continuous floor, and a posthole cuts that floor. Order the events. Which relationship supports placing the posthole later than the pit fill?
 
-**Cultural formation processes** include manufacture, use, maintenance,
-recycling, discard, cleaning, storage, construction, demolition, burial,
-rebuilding, looting, ploughing, and excavation.
+<details class="week02-feedback">
+<summary>Example response for question 4 — Read a cut and its fill</summary>
 
-**Natural formation processes** include weathering, erosion,
-sedimentation, flooding, chemical alteration, microbial decay, roots,
-burrowing, wind, and freeze-thaw cycles.
+Natural soil came first, followed by cutting the pit, filling it, laying the floor, and cutting the posthole. The posthole cuts a floor that seals the pit fill.
 
-Actual deposits usually result from interactions among several
-processes.
+</details>
 
-> **The archaeological record is produced, not merely preserved.**
+<details class="week02-feedback">
+<summary>Explanation for question 4 — Read a cut and its fill</summary>
 
-# 15. Taphonomy: Hunters or Hunted?
+The order follows from cutting and sealing relationships. Physical depth alone could mislead because a later cut can extend below much earlier deposits.
 
-**Taphonomy** studies the transitions affecting organic remains from
-death to discovery. It asks who or what accumulated remains, whether
-carcasses were hunted or scavenged, whether bones moved, and whether
-marks came from tools, teeth, trampling, roots, or weathering.
+</details>
 
-The lecture's "Hunters or Hunted?" example shows why this matters.
-Associations among early hominin remains, animal bones, and stone tools
-once encouraged simple hunting narratives. Detailed analysis of
-carnivore behavior and bone modification showed that some assemblages
-had very different formation histories.
+### 5. Distinguish an event from an accumulation
 
-Renfrew and Bahn discuss Swartkrans, where damage to a juvenile hominin
-cranium could be related to a leopard's lower canines. The larger lesson
-is methodological:
+**Hypothetical case.** A hearth deposit contains ash, bone and flakes. Compare a single cooking and toolmaking episode with recurrent use separated by cleaning. What result would shift support?
 
-> **Association is not automatically causation. Before reconstructing
-> behavior, determine how the association formed.**
+<details class="week02-feedback">
+<summary>Example response for question 5 — Distinguish an event from an accumulation</summary>
 
-# 16. Anomalies of Preservation
+Several ash lenses separated by intact surfaces or cleaning breaks would favour repeated deposition. Heating or scorching in place on more than one of those interfaces would also raise support for repeated firing there, compared with ash dumped from elsewhere.
 
-Preservation is selective. Stone and fired ceramics usually survive more
-readily than wood, textiles, basketry, food, and leather. But unusual
-environments can reverse the normal pattern.
+</details>
 
-Waterlogging and anaerobic deposits can slow microbial decay; aridity
-can desiccate organics; freezing can preserve tissues; charring can
-preserve plants. Soil chemistry may preserve one material while
-destroying another.
+<details class="week02-feedback">
+<summary>Explanation for question 5 — Distinguish an event from an accumulation</summary>
 
-Carver's examples make this vivid: bone may survive in alkaline
-conditions but disappear in acidic sand; bogs may preserve flesh while
-dissolving mineral bone.
+The sequence orders ash deposits. Evidence of heating on distinct surfaces gives a separate reason to infer repeated firing in place. Even that leaves open who used the hearth, what they did at each firing, and whether every bone and flake belongs to one of those episodes.
 
-Exceptional deposits expose the **missing organic majority** of ordinary
-sites.
+</details>
 
-> **What survives most often is not necessarily what mattered most in
-> past life.**
+### 6. Use Carver’s formation question
 
-# 17. Deconstructing the "Pompeii Premise"
+Using the discussion of decay and recovery in Part III, choose one process that could make a formerly common object rare in a recovered assemblage. Identify a trace or record that would help you test that explanation.
 
-Pompeii is compelling because rapid catastrophic burial produced unusual
-preservation. This can encourage a misleading model of sites as frozen
-moments.
+<details class="week02-feedback">
+<summary>Example response for question 6 — Use Carver’s formation question</summary>
 
-Most sites are nothing like Pompeii. People clean, remove valuables,
-repair structures, recycle materials, move refuse, abandon spaces
-gradually, and return later. Natural and cultural processes continue
-after abandonment.
+Repeated cleaning could remove most objects from a working floor. I would compare material in floor cracks with nearby refuse deposits of the same phase. A depleted working surface alongside matching debris in the dump would favour cleaning if sampling and preservation were comparable. Different activities in the two locations could also produce a contrast.
 
-Even Pompeii requires formation analysis: inhabitants fled with
-possessions, and earlier cleaning and remodeling had already shaped what
-was present.
+</details>
 
-> **An excavated floor is not automatically a photograph of everyday
-> life.**
+<details class="week02-feedback">
+<summary>Explanation for question 6 — Use Carver’s formation question</summary>
 
-# 18. Experimental Formation Research
+Apparent rarity can arise between use and recovery. The comparison tests a specific transformation and keeps alternative explanations open.
 
-One way to study formation is **experimental archaeology**.
+</details>
 
-Renfrew and Bahn discuss the Overton Down earthwork experiment, in which
-a modern bank and ditch and buried materials were monitored through
-time. Carver describes Sutton Hoo experiments testing decomposition and
-mound erosion. Some expected processes failed to produce the excavated
-patterns, forcing reinterpretation.
+### 7. Put an old record to a new use
 
-This is **middle-range research**:
+A researcher wants to use old excavation records to test a claim that two activities took place together. Drawing on Part V and Wylie’s reading, identify an original record you would look for and explain what could make it challenge the claim.
 
-**observable present processes ↔ material consequences ↔ archaeological
-patterns**
+<details class="week02-feedback">
+<summary>Example response for question 7 — Put an old record to a new use</summary>
 
-Experiments do not recreate the past exactly. They test whether a
-proposed process can plausibly produce an observed effect.
+I would look for section drawings and context sheets that preserve the original stratigraphic boundaries. If one set lay in an intact deposit below a floor and the other in a deposit formed while that floor was in use, the contexts would favour separate episodes of deposition. To compare the activities themselves, I would also check for residual material or later mixing.
 
-# 19. Stratigraphy: Putting Deposits into Order
+</details>
 
-**Stratigraphy** studies sequences and relationships among deposits,
-surfaces, cuts, structures, and other units.
+<details class="week02-feedback">
+<summary>Explanation for question 7 — Put an old record to a new use</summary>
 
-The principle of **superposition** states that, in an undisturbed
-sequence, lower deposits were laid down before deposits above them.
+The new question makes old observations relevant in a different way. Good records let later researchers check whether an association was observed in the field or created when finds were grouped.
 
-Real stratigraphy is rarely a neat layer cake. People dig pits into
-older layers, walls cut deposits, floors are resurfaced, graves cut
-graves, erosion removes material, and later fills contain older
-artifacts.
+</details>
 
-Archaeologists therefore record relationships: above/below, cuts/is cut
-by, fills/is filled by, seals/is sealed by, and contemporaneity where
-justified.
+## Self-check
 
-Stratigraphy provides **relative chronology**: order, not automatically
-calendar dates.
+Choose one claim in the hearth example. Identify the observation, one formation process that could mimic it, and the observation that could help tell them apart.
 
-# 20. The Palimpsest
+<details class="week02-feedback">
+<summary>Example response for the hearth self-check</summary>
 
-A **palimpsest** is a record in which traces from multiple events or
-periods overlap.
+Flakes clustered around a hearth could reflect toolmaking in place or refuse swept there later. A tight group of refitting flakes on an intact use surface would strengthen the case for activity in place. A refit between a flake on the floor and one in a later dump, together with a clear boundary between those deposits, would instead support movement for at least part of the scatter.
 
-A surface scatter may combine many occupations. A ploughed soil may
-contain vertically moved artifacts. A room fill may combine rubbish from
-several sources. A landscape may preserve monuments from many periods
-visible together.
+</details>
 
-A palimpsest is not simply bad evidence. It may be excellent for
-long-term patterns while poor for reconstructing a single event.
+<details class="week02-feedback">
+<summary>Explanation for the hearth self-check</summary>
 
-# 21. Time Averaging
+The proposed check combines technological relationships with context. Refitting can link pieces from the same reduction sequence, while their positions help assess whether they stayed where they fell. Even refitting pieces can be swept together, so the context is still doing inferential work.
 
-**Time averaging** occurs when materials produced at different times
-become combined in one analytical unit.
+</details>
 
-If a deposit accumulated over 200 years, treating its pottery, bones,
-seeds, and tools as one household at one moment would mislead. Yet the
-same deposit may be valuable for long-term consumption or environmental
-patterns.
 
-> **The temporal resolution of the claim should not exceed the temporal
-> resolution of the evidence.**
+## References
 
-# 22. Harris Matrices: Relationships Rather Than Depth
+**Required**
 
-A **Harris matrix** is a diagram of stratigraphic relationships among
-contexts. It models relative sequence rather than merely physical depth.
+- Carver, Martin, and Madeleine Hummler. 2024. The Stuff. In *Archaeological Investigation*, 2nd ed., pp. 3–27. Routledge. [Chapter DOI](https://doi.org/10.4324/9781003185147-2).
+- Wylie, Alison. 2017. How Archaeological Evidence Bites Back: Strategies for Putting Old Data to Work in New Ways. *Science, Technology, & Human Values* 42(2):203–225. [Publisher DOI](https://doi.org/10.1177/0162243916671200).
 
-A simple sequence might be:
+**Optional**
 
-**natural subsoil → pit cut → pit fill → occupation surface → later wall
-→ demolition deposit**
+- Lucas, Gavin. 2012. *Understanding the Archaeological Record*. Cambridge University Press, Cambridge.
+- Renfrew, Colin, and Paul Bahn. 2020. What Is Left? The Variety of the Evidence. In *Archaeology: Theories, Methods, and Practice*, 8th ed., pp. 48–73. Thames & Hudson, London.
+- Taylor, James Stuart, and Keith May. 2024. Resurrecting, Reinterpreting and Reusing Stratigraphy: An Afterlife for Archaeological Data. *Antiquity* 98(399):805–820. [Publisher DOI](https://doi.org/10.15184/aqy.2024.60).
 
-Taylor and May emphasize that the matrix is part of archaeological
-knowledge creation. Archaeologists define units, record relationships,
-construct and revise matrices, group contexts, establish phases,
-integrate finds and dates, and build site narratives.
+## Takeaway
 
-The distinction between objective field recording and later subjective
-interpretation is therefore too simple. Interpretation already occurs
-"at the trowel's edge."
-
-# 23. From Contexts to Phases
-
-Archaeologists often move through:
-
-**stratigraphic units → recorded relationships → matrix → groups →
-phases → periods → site narrative**
-
-Separate postholes may be grouped into a building. Building episodes may
-form a settlement phase. Multiple phases may become a broader period.
-
-Each step adds interpretation. Taylor and May stress documenting these
-transformations so later researchers can understand how observations
-became published narratives.
-
-# 24. Stratigraphic Data Have an Afterlife
-
-Excavation is destructive. Once a context is removed, future researchers
-depend on archives: context records, plans, sections, photographs,
-matrices, databases, samples, phasing, specialist analyses, and spatial
-data.
-
-Taylor and May argue that stratigraphic data should be **FAIR**:
-Findable, Accessible, Interoperable, and Reusable.
-
-This is epistemological, not merely technical. If relationships
-underlying an interpretation cannot be reconstructed, later scholars
-cannot effectively test or revise it.
-
-> **Good archaeological recording preserves the possibility of future
-> disagreement.**
-
-# 25. Conceptual Scaffolding
-
-Wylie's key contribution is **scaffolding**.
-
-Physical traces do not become evidence by themselves. Archaeologists use
-background knowledge, methods, concepts, and practices to make
-observations relevant to claims.
-
-Scaffolding can include stratigraphy, association, formation theory,
-taphonomy, experiments, dating, typologies, chemical sourcing, analogy,
-comparative collections, statistics, recording conventions, and
-specialist expertise.
-
-For example, cut marks on bone become evidence of butchery only through
-knowledge of tool marks, carnivore damage, carcass processing,
-weathering, and genuine association.
-
-The inference depends on scaffolding.
-
-# 26. Scaffolding Can Hide Evidence
-
-Scaffolding is necessary but can become restrictive.
-
-Typologies, recording systems, chronologies, and field conventions were
-often designed for particular questions. Once standardized, they can
-persist after those questions are forgotten. A classification may make
-some patterns visible and others difficult to recognize.
-
-The goal is not to eliminate scaffolding. It is to make it **visible,
-revisable, and accountable**.
-
-# 27. How Evidence "Bites Back"
-
-If evidence is theory-laden, why is archaeology not circular?
-
-Wylie's answer is that material evidence can turn out differently than
-expected. New observations may contradict chronology, reveal
-non-contemporaneity, expose unexpected formation histories, undermine a
-behavioral interpretation, or force a typology to change.
-
-> **Conceptually mediated evidence can still resist the expectations
-> that helped produce it.**
-
-This is especially powerful when partly independent lines of evidence
-converge or new methods reveal properties earlier researchers could not
-observe.
-
-# 28. Reusing Old Evidence
-
-Old collections and archives are not necessarily exhausted. New
-questions and methods can make overlooked properties evidentially
-relevant.
-
-Ceramics may be reexamined with petrography, residue analysis, XRF, new
-typologies, network analysis, or improved chronology. Legacy excavation
-records may reveal new relationships when reconstructed digitally.
-
-But reuse requires understanding original scaffolding: what was
-collected, discarded, categorized, sampled, and recorded---and what was
-never recorded.
-
-# 29. Bringing the Week Together
-
-**THE STUFF**\
-↓\
-uneven material survival\
-↓\
-**CONTEXT** --- matrix + provenience + association\
-↓\
-**FORMATION** --- cultural + natural transformations\
-↓\
-**STRATIGRAPHY / TAPHONOMY** --- reconstruct how relationships formed\
-↓\
-**SCAFFOLDING** --- background knowledge makes traces evidentially
-relevant\
-↓\
-**EVIDENTIAL CLAIMS** --- interpretations of past events and processes\
-↓\
-**CRITICAL TESTING** --- anomalies, independent evidence, new methods\
-↓\
-**THE RECORD BITES BACK**
-
-No stage can simply be skipped.
-
-# 30. Worked Example: A Hearth and Scatter
-
-Imagine excavating a circular patch of charcoal surrounded by stone
-flakes and animal bone.
-
-A quick interpretation might be: "People sat around a hearth making
-tools and eating meat."
-
-Apply Week 2 reasoning.
-
-**Describe:** charcoal-rich deposit, burned stones, flakes, bone,
-spatial clustering.
-
-**Establish context:** Are the materials in the same matrix? What are
-their precise positions? Is the hearth cut by later features?
-
-**Examine formation:** Are bones burned? Could water, trampling,
-animals, or cleaning have moved materials?
-
-**Establish temporal resolution:** One event, repeated hearth use, or
-decades of accumulation?
-
-**Apply middle-range scaffolding:** hearth experiments, lithic
-refitting, taphonomy, ethnoarchaeological drop/toss models.
-
-**Compare alternatives:** one domestic episode; repeated occupations;
-secondary refuse around an old hearth; mixed post-abandonment deposits.
-
-The "obvious" interpretation becomes an argument that must earn support.
-
-# 31. Guided Practice
-
-## Exercise A: Context audit
-
-Choose an artifact from the lecture. Record what can be learned from the
-object alone, what requires matrix, what requires provenience, what
-requires association, and what becomes unknowable if it was looted.
-
-## Exercise B: Formation biography
-
-Take an ordinary object and trace:
-
-**manufacture → use → maintenance → reuse → discard/loss → burial →
-natural transformation → later disturbance → excavation**
-
-Which stages leave traces? Which disappear?
-
-## Exercise C: Pompeii premise
-
-You find a room containing five pots, a grinding stone, animal bones,
-and ash. Produce one interpretation assuming a frozen activity moment
-and another assuming gradual accumulation, cleaning, reuse, and
-abandonment. What evidence would distinguish them?
-
-## Exercise D: Harris matrix
-
-Imagine natural soil; a pit cut into it; pit fill; a floor over the
-filled pit; a later posthole cutting the floor; and posthole fill. Put
-the units into relative order. Which relationships are observations, and
-which later groupings are interpretations?
-
-# 32. Reading Guide
-
-## Alison Wylie, "How Archaeological Evidence Bites Back"
-
-Focus on data and evidence as constructed rather than simply given;
-background knowledge and conceptual scaffolding; established categories
-and conventions; empirical resistance; and the possibility of putting
-old evidence to new uses.
-
-**Question:** How can evidence be constructed through archaeological
-practice and still constrain archaeological claims?
-
-## Martin Carver, Chapter 1, "The Stuff"
-
-Focus on material survival, decay, dispersal, preservation, "why do we
-have what we have?", systemic and archaeological context, formation
-processes, ethnoarchaeology, experiment, and microscopic approaches.
-
-**Question:** What processes transformed living places into the traces
-archaeologists encounter?
-
-## Gavin Lucas, *Understanding the Archaeological Record*
-
-Focus on competing meanings of "archaeological record"; remains versus
-archaeologist-produced archive; formation theory; systemic and
-archaeological context; time averaging; assemblages; and archaeological
-intervention.
-
-**Question:** Is the archaeological record something surviving from the
-past, something archaeologists construct, or both?
-
-## Renfrew and Bahn, Chapter 2, "What Is Left?"
-
-Focus on artifacts, ecofacts, features, sites, and regions; matrix,
-provenience, and association; primary/secondary context;
-cultural/natural formation; artifact life cycles; preservation;
-experiments; and superposition.
-
-**Question:** Why must archaeologists reconstruct the history of a find
-before using it as evidence for behavior?
-
-## Taylor and May, "Resurrecting, Reinterpreting and Reusing Stratigraphy"
-
-Focus on stratigraphic units and Harris matrices; recording versus
-interpretation; grouping and phasing; digital archives; FAIR data; and
-reuse.
-
-**Question:** What must be preserved so future researchers can
-reconstruct and challenge today's interpretations?
-
-# 33. Core Concepts to Know
-
-  -----------------------------------------------------------------------
-  Concept                             Working definition
-  ----------------------------------- -----------------------------------
-  **Archaeological record**           Surviving material traces, their
-                                      relationships, and the records
-                                      through which archaeologists
-                                      document them
-
-  **Context**                         Relational setting of a find:
-                                      especially matrix, provenience,
-                                      association
-
-  **Matrix**                          Physical material surrounding a
-                                      find
-
-  **Provenience**                     Precise spatial location
-
-  **Association**                     Relationship/co-occurrence among
-                                      remains
-
-  **Primary context**                 Original place of
-                                      deposition/discard
-
-  **Secondary context**               Location after post-depositional
-                                      movement
-
-  **Systemic context**                Material participating in an active
-                                      cultural system
-
-  **Archaeological context**          Material after entering the
-                                      archaeological record
-
-  **Attribute**                       Observable/measurable property
-
-  **Artifact**                        Portable object made, modified, or
-                                      used by humans
-
-  **Ecofact**                         Biological/environmental remain
-                                      significant archaeologically
-
-  **Feature**                         Non-portable archaeological
-                                      modification or trace
-
-  **Activity area**                   Spatial cluster associated with a
-                                      task
-
-  **Assemblage**                      Related set of archaeological
-                                      materials
-
-  **Component**                       Material associated with an
-                                      occupation/phase
-
-  **Formation process**               Process creating, modifying,
-                                      preserving, moving, or destroying
-                                      remains
-
-  **Taphonomy**                       Study of transformations affecting
-                                      organic remains from death to
-                                      discovery
-
-  **Stratigraphy**                    Study of sequential relationships
-                                      among archaeological units
-
-  **Superposition**                   In an undisturbed sequence, lower
-                                      deposits precede overlying ones
-
-  **Palimpsest**                      Overlapping traces of multiple
-                                      events or periods
-
-  **Time averaging**                  Combination of materials produced
-                                      at different times
-
-  **Harris matrix**                   Diagram of relative stratigraphic
-                                      relationships
-
-  **Conceptual scaffolding**          Background knowledge, methods, and
-                                      concepts that make traces usable as
-                                      evidence
-
-  **FAIR data**                       Findable, Accessible,
-                                      Interoperable, Reusable data
-  -----------------------------------------------------------------------
-
-# 34. Week 2 Checklist
-
-Before moving on, can you explain why archaeological evidence is more
-than an object; define matrix, provenience, and association; distinguish
-primary/secondary and systemic/archaeological contexts; identify
-attributes through landscapes; explain cultural and natural formation;
-give a taphonomic example; explain preservation bias and the Pompeii
-premise; distinguish stratigraphy, superposition, time averaging, and
-palimpsest; read the logic of a simple Harris matrix; explain conceptual
-scaffolding; and explain how evidence can "bite back"?
-
-# 35. Key Takeaways
-
-1.  **Archaeology begins with material "stuff," not ready-made
-    history.**
-2.  **The archaeological record is transformed residue, not a direct
-    copy of past life.**
-3.  **Context is relational.** Matrix, provenience, and association turn
-    isolated finds into stronger evidence.
-4.  **Evidence operates at multiple spatial and temporal scales.**
-5.  **Systemic context and archaeological context are not the same.**
-    Formation theory connects them.
-6.  **Artifacts have biographies.** Manufacture, use, reuse, discard,
-    and post-depositional movement matter.
-7.  **Preservation is biased.** Durable materials and exceptional
-    environments distort what is visible.
-8.  **Most sites are not Pompeii.** Deposits commonly combine repeated
-    activities and later transformations.
-9.  **Taphonomy and formation analysis protect against false behavioral
-    inference.**
-10. **Stratigraphy is relational chronology.** Archaeologists
-    reconstruct sequences from deposits, cuts, fills, and structures.
-11. **Palimpsests and time averaging limit temporal resolution but can
-    preserve long-term patterns.**
-12. **Harris matrices are models of evidential relationships and part of
-    knowledge creation.**
-13. **Archaeological archives matter because excavation is
-    destructive.**
-14. **Conceptual scaffolding is unavoidable.** It makes evidence
-    possible but can also hide alternatives.
-15. **Theory-laden evidence can still bite back.** Unexpected material
-    relationships can force archaeologists to revise assumptions.
-
-# References
-
-Carver, Martin. 2024. "The Stuff." In *Archaeological Investigation*.
-
-Lucas, Gavin. 2012. *Understanding the Archaeological Record*. Cambridge
-University Press.
-
-Renfrew, Colin, and Paul Bahn. 2020. "What Is Left? The Variety of the
-Evidence." In *Archaeology: Theories, Methods and Practice*.
-
-Taylor, James Stuart, and Keith May. 2024. "Resurrecting, Reinterpreting
-and Reusing Stratigraphy: An Afterlife for Archaeological Data."
-*Antiquity* 98(399): 805--820.
-
-Wylie, Alison. 2017. "How Archaeological Evidence Bites Back."
-
-## One-Sentence Summary
-
-**Archaeological evidence is not simply what survives from the past but
-what archaeologists can responsibly infer from material traces after
-reconstructing their context, formation, temporal relationships,
-preservation histories, and the conceptual scaffolding through which
-those traces become relevant to claims about human history.**
+Start with the relationships you can record. Compare the processes that could have produced them, and ask which additional observations would give one account more support than another. A claim about past activity is strongest when its context, formation history and remaining uncertainty are clear.

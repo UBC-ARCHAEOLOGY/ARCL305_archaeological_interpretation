@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 593" width="420" height="593" role="img" aria-labelledby="title desc">
+  <title id="title">Testing a ditch-fill explanation at Sutton Hoo</title>
+  <desc id="desc">If mound erosion built up the ditch fill, sediment should move downhill into the ditch. The experimental mound stabilized after plants established, with little sediment reaching its ditch. The excavators interpreted the lower ancient fill as construction material and the upper fill as later ploughing.</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#854600"/></marker></defs>
+  <rect width="420" height="593" rx="9" fill="#FAF9F5"/>
+  <g font-family="Arial,sans-serif" font-size="19" fill="#15263B">
+    <text x="23" y="34" font-size="23" font-weight="700">1. Erosion prediction</text>
+    <path d="M22 160Q100 102 148 120Q173 128 226 160H273Q301 225 334 160H396V224H22Z" fill="#E8D9BD" stroke="#475A6E"/>
+    <path d="M282 181Q305 190 326 176Q304 214 282 181Z" fill="#D7A972"/>
+    <path d="M150 118Q217 133 294 180" fill="none" stroke="#854600" stroke-width="2.4" marker-end="url(#arrow)"/>
+    <text x="25" y="71">Mound sediment moves downhill</text>
+    <text x="25" y="94">and accumulates in the ditch.</text>
+    <text x="42" y="195">Mound</text><text x="326" y="208">Ditch</text>
+    <text x="23" y="261" font-size="23" font-weight="700">2. Experimental comparison</text>
+    <text x="25" y="297">Vegetation stabilized the mound.</text>
+    <text x="25" y="320">Little sediment reached the ditch.</text>
+    <path d="M22 376Q100 318 148 336Q173 344 226 376H273Q301 441 334 376H396V437H22Z" fill="#E8D9BD" stroke="#475A6E"/>
+    <path d="M38 364Q100 322 148 336Q177 345 226 376" fill="none" stroke="#006A66" stroke-width="4"/>
+    <text x="23" y="476" font-size="23" font-weight="700">3. Interpreting the ancient fills</text>
+    <text x="25" y="513">Lower fill: deposition during building.</text>
+    <text x="25" y="538">Upper fill: material from later ploughing.</text>
+    <text x="25" y="575" font-size="17" fill="#475A6E">Explanatory schematic, not to scale.</text>
+  </g>
+</svg>
