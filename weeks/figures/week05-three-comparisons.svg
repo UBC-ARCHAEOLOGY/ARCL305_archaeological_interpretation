@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 530" width="440" height="530">
+<title>Three comparisons using one compound</title>
+<g font-family="Arial,sans-serif" fill="#162a40">
+<rect x="8" y="8" width="424" height="100" rx="9" fill="#e9f1fa" stroke="#6d8194"/>
+<text x="22" y="39" font-size="23" font-weight="700">Observed compound</text>
+<text x="22" y="66" font-size="20">Storage jars, courtyard resurfacing,</text>
+<text x="22" y="92" font-size="20">and a doorway narrowed in a later phase.</text>
+<rect x="8" y="118" width="424" height="126" rx="9" fill="#deefeb" stroke="#6d8194"/>
+<text x="22" y="149" font-size="23" font-weight="700">Complementary</text>
+<text x="22" y="176" font-size="20">Capacity and access answer different</text>
+<text x="22" y="202" font-size="20">questions. Check that they concern</text>
+<text x="22" y="228" font-size="20">the same phase before linking them.</text>
+<rect x="8" y="254" width="424" height="126" rx="9" fill="#fff2d9" stroke="#6d8194"/>
+<text x="22" y="285" font-size="23" font-weight="700">Competing</text>
+<text x="22" y="312" font-size="20">Household stores or pooled collection?</text>
+<text x="22" y="338" font-size="20">Check for repeated deliveries and</text>
+<text x="22" y="364" font-size="20">transfers beyond the compound.</text>
+<rect x="8" y="390" width="424" height="126" rx="9" fill="#ecedf8" stroke="#6d8194"/>
+<text x="22" y="421" font-size="23" font-weight="700">Premise-level disagreement</text>
+<text x="22" y="448" font-size="20">Count households by walls or by work?</text>
+<text x="22" y="474" font-size="20">Check whether people shared work</text>
+<text x="22" y="500" font-size="20">across compound boundaries.</text>
+</g>
+</svg>

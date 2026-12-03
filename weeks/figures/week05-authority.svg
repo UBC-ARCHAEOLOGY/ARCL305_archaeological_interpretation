@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 368" width="440" height="368">
+<title>Authority throughout an archaeological project</title>
+<g font-family="Arial,sans-serif" fill="#162a40">
+<rect x="8" y="8" width="424" height="100" rx="9" fill="#e9f1fa" stroke="#6d8194"/>
+<text x="22" y="39" font-size="23" font-weight="700">Set questions</text>
+<text x="22" y="66" font-size="20">Who defines the research problem?</text>
+<text x="22" y="92" font-size="20">Which places can be studied?</text>
+<rect x="8" y="118" width="424" height="100" rx="9" fill="#deefeb" stroke="#6d8194"/>
+<text x="22" y="149" font-size="23" font-weight="700">Guide interpretation</text>
+<text x="22" y="176" font-size="20">Who decides which knowledge is</text>
+<text x="22" y="202" font-size="20">relevant and how it can be used?</text>
+<rect x="8" y="228" width="424" height="126" rx="9" fill="#fff2d9" stroke="#6d8194"/>
+<text x="22" y="259" font-size="23" font-weight="700">Decide what can be shared</text>
+<text x="22" y="286" font-size="20">Who can authorize recording, access,</text>
+<text x="22" y="312" font-size="20">and publication? Which locations</text>
+<text x="22" y="338" font-size="20">can an approved public map show?</text>
+</g>
+</svg>

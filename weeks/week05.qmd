@@ -1,28 +1,248 @@
 ---
 title: "Week 5 — Theoretical Pluralism"
 toc: true
+toc-depth: 3
+back-to-top-navigation: false
 ---
+
+<style>
+.week05-feedback {
+  border: 1px solid #9aaaba;
+  border-radius: .35rem;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+}
+.week05-feedback > summary {
+  color: #153a60;
+  cursor: pointer;
+  font-weight: 600;
+}
+.week05-feedback > summary:focus-visible {
+  outline: 2px solid #245aa0;
+  outline-offset: .2rem;
+}
+.week05-feedback > p {
+  margin: .6rem 0 .25rem;
+}
+</style>
 
 ## Overview
 
-Study guide forthcoming.
+Imagine an excavated compound with cooking vessels, rooms containing concentrations of storage jars, and a courtyard with successive resurfacing layers. A doorway narrows in a later phase. These are observations in a **hypothetical case**. They leave open what the jars held, who used the rooms, and whether the compound housed one group or several.
 
-## Key Questions
+### Central archaeological question
 
-Content forthcoming.
+**When do different theoretical perspectives help us explain the same archaeological evidence, and when do they change the question itself?**
 
-## Key Concepts
+### Learning objectives
 
-Content forthcoming.
+- Distinguish an observation, a research question, and an explanatory claim.
+- Decide when accounts complement one another, compete, or disagree about a premise.
+- Explain how agency links actions to social arrangements and how its meaning changes across approaches.
+- Identify how relational and epistemic pluralism can change the unit of study and the authority to interpret and share knowledge.
+- Specify evidence that could change an assessment and state a qualified conclusion.
 
-## Required Readings
+## Part I. Let the question guide the comparison
 
-See the [course syllabus](../syllabus.qmd).
+In [Week 4](week04.qmd), the same pottery distribution could fit migration, exchange, learning, or innovation. Those explanations competed when they addressed the same change. Week 5 adds another possibility. A different theoretical perspective may change what we investigate in the first place.
 
-## Lecture Materials
+A storage study could ask how much food the compound could hold. Measure room area and vessel volume, then check that the vessels and rooms were in use together. A study of authority could ask who was able to store or withdraw food. Capacity is relevant to that question, but it takes evidence about access and transfers to connect volume to control. A study of work could ask who maintained the storage spaces and how their responsibilities changed as the doorway narrowed.
 
-Lecture materials forthcoming.
+The lecture calls this **disciplined openness** (22-slide export, slides 2–7). Start with a question and a scale. Explain what a perspective makes visible, what it takes for granted, and what would make its interpretation less plausible. The same room measurements may enter several arguments, with a different link between the evidence and each claim.
 
-## Weekly Reflection
+## Part II. Use agency as a bridge concept
 
-See [Assignments](../assignments/index.qmd).
+Hegmon (2003:213, 216–217) describes **processual-plus** as a development in North American archaeology. Empirical inquiry and the testing of explanations continued as researchers pursued questions about gender, agency, symbolism, and other issues that crossed established theoretical divisions. Treat this as a description of research at a particular time and place. The lecture asks whose concerns are treated as additions when one tradition supplies the starting assumptions (22-slide export, slides 11–19). For example, a study that assigns labour to a self-contained household at the outset may miss how the division of labour itself produced household boundaries.
+
+![Compare the slide’s emphasis on systems with its emphasis on actors and practice. In the compound, ask how an existing doorway constrained movement and how residents’ repeated repairs or changes could remake that constraint. ARCL305 Week 5 lecture, 22-slide PDF, slide 14. [Open full-size figure](figures/week05-lecture-agency.png).](figures/week05-lecture-agency.png){fig-alt="The lecture contrasts attention to systems with attention to actors and meanings. Practice theory connects them by asking how action takes place within existing arrangements and can reproduce or change them."}
+
+**Agency** concerns the capacity to act and make a difference in a particular setting. Hegmon (2003:219–221) warns against reducing it to individual intention and emphasizes its relation to practice and structure. One study might ask how residents could mobilize labour to resurface the courtyard. A practice account might ask how repeated maintenance sustained obligations among the groups sharing it. Another could ask whether some residents changed who could enter by organizing a doorway alteration. Each has to specify who could act, what conditions shaped their options, and what the action could change.
+
+Hegmon (2003:220) illustrates the shift with Pauketat’s work on Mississippian societies. His earlier account emphasized elite control of ideology. His later work also considered how actions by commoners and emerging elites produced mounds and hierarchies that not everyone intended. In the compound, a similar distinction matters. People might repair the courtyard to keep it usable while their repeated actions reinforce who owes work to whom.
+
+Repeated resurfacing supports an inference of recurrent maintenance. It leaves the organization of work open. Shared repair materials and coordinated resurfacing across adjoining compounds could support cooperation, provided the episodes were contemporary. One crew working under central direction could also leave similar surfaces. A central crew and cooperating residents could both have contributed. Compare access, the timing of repairs, and how standardized the work was before inferring how work was organized.
+
+## Part III. Decide how accounts relate
+
+![Start at the same observed compound, then read down the three comparisons. Identify where accounts answer different questions, where they make rival claims about the jars, and where they count different units. Original diagram based on the longer Week 5 deck, slide 29.](figures/week05-three-comparisons.svg){fig-alt="Storage jars, resurfacing and a changed doorway support three comparisons. Capacity and access can complement each other. Household storage and pooled collection compete as accounts of one jar concentration. Counting by walls and counting by shared work require checking how the units correspond."}
+
+**Complementary accounts** can answer different questions about the same evidence. A capacity estimate and a study of access can jointly ask how much food could be held and who was in a position to reach it. Before linking them, establish that the vessels and the access routes belong to the same phase.
+
+**Competing accounts** make different claims about the same pattern at the same scale. A concentration of jars could reflect food stored by the residents of one compound or recurrent collection from several producers for redistribution. Both accounts expect jars. They differ in who supplied them, how deliveries were organized, and where the contents went.
+
+**Premise-level disagreements** concern what an account assumes. If one survey counts households by enclosure walls and another by recurrent cooperation, their counts could refer to different units. Repair sequences across several compounds or shared access paths could test whether those units correspond in this case. If the evidence leaves the relationship unresolved, keep both definitions visible and explain what each count measures.
+
+Combining perspectives takes a linking argument. State how one result bears on the other, or why the contrast should stay open. The longer Week 5 deck (slides 20, 29–31, 35) uses this distinction to move from assembling perspectives to comparing claims.
+
+## Part IV. Follow relations and ask who has authority
+
+Crellin and colleagues present dialogue as a way to expose differences and uncertainties (2021:185–187, 202). A **relational** inquiry can ask how a household was made and sustained through doing work together, moving between spaces, and maintaining obligations. That changes the unit of study. In the compound, map routes between courtyards and compare repair episodes across walls. The changed doorway might have redirected movement and helped sustain a new arrangement. This claim needs evidence about routes and timing. The authors distinguish several uses of relations (pp. 186–189). Modeling connections across rooms changes the unit of analysis. An ontological disagreement goes further and asks what kinds of entities and relations exist, for instance whether a household is a stable entity with ties to others or emerges through those ties.
+
+**Epistemic pluralism** asks how different ways of knowing shape an inquiry and whose judgments carry authority. Crellin and colleagues discuss Indigenous paradigms, distinct contexts of knowledge, and changes in power and authority (2021:190–191, 194–196). Applying the lesson to a project means working with the relevant Nation or community through its own protocols to establish who can set questions, guide interpretations, and decide what may be recorded or released. Different communities and knowledge holders may have different responsibilities and positions.
+
+![Follow the decisions from question-setting to interpretation and sharing. In a project about a place, identify who could redirect a question or limit what goes on a public map. Original diagram informed by the longer Week 5 deck, slides 24–25, and Crellin and colleagues (2021:190–191, 194–196).](figures/week05-authority.svg){fig-alt="The diagram follows three project decisions: who sets questions, who guides evidence and interpretation, and who decides what information may be recorded or shared. Early decisions can change later work."}
+
+For example, researchers may propose publishing a map of movement routes. Knowledge holders with responsibility for the place may guide which relationships are appropriate to study, how the map should be interpreted, and whether sensitive locations can be included. A project could use an approved generalized map or restrict sharing under the agreed protocol. The protocol governs what the project can do. To defend a claim about the ancient doorway, explain which evidence is appropriate to that claim and how it supports it.
+
+## Part V. Compare explanations and show what would change your mind
+
+Return to the jars. If similar storage clusters, cooking residues, and access arrangements recur across compounds from the same phase, the pattern would support ordinary household provisioning. If one restricted room shows repeated deliveries tied independently to several producers, and dated deposits elsewhere show recurrent outward transfers, coordinated redistribution becomes more plausible. Fabric analysis and sourcing can link jars to a production region. Identifying particular producers, the origins of the contents, and any onward transfers takes independent evidence. Restricted access could also reflect safe storage.
+
+A qualified interpretation might say that the jars establish a storage concentration and that the phased doorway evidence suggests some control over access. The same observations leave open who supplied the stores and where goods went. Coordination and household provisioning could have operated together or at different times. Track the claims separately and explain what a new observation would change.
+
+This is the move into [Week 6](week06.qmd). State the observation and claim, give the reasoning that connects them, identify a rival that fits, and specify what evidence would distinguish the accounts. If the disagreement concerns the question, unit of study, or authority to share, state that directly so students can see what the comparison can resolve.
+
+Use the [syllabus](../syllabus.qmd#week-5-theoretical-pluralism) for reading assignments, the [Week 5 lecture index](../lecture-notes/index.qmd#week-5-theoretical-pluralism) for availability, and the [Assignments page](../assignments/index.qmd) for discussion preparation.
+
+## Critical reading and interpretation practice
+
+### 1. Match a perspective to a question
+
+Which evidence would help investigate storage capacity, and what extra evidence would be needed to investigate control?
+
+<details class="week05-feedback">
+<summary>Example response for question 1 — Match a perspective to a question</summary>
+
+Room and container measurements can constrain capacity. Access routes, lockable entrances, and evidence of recurrent transfers are relevant to control.
+
+</details>
+
+<details class="week05-feedback">
+<summary>Explanation for question 1 — Match a perspective to a question</summary>
+
+A measure of capacity does not settle who could use the stores or make decisions.
+
+</details>
+
+### 2. Name a bridge concept
+
+Two authors use agency to discuss courtyard repairs. One emphasizes initiative and the other emphasizes obligations. How would you compare their claims?
+
+<details class="week05-feedback">
+<summary>Example response for question 2 — Name a bridge concept</summary>
+
+The initiative account would look for a change in repair or access practices that some residents could organize. The obligations account would look for recurrent, coordinated maintenance across spaces used by several groups. Compare dated repair episodes before deciding whether the accounts can work together.
+
+</details>
+
+<details class="week05-feedback">
+<summary>Explanation for question 2 — Name a bridge concept</summary>
+
+A shared term can help begin a comparison. Its meaning and evidential role need to be explicit in each argument.
+
+</details>
+
+### 3. Recognize complementary accounts
+
+One explanation addresses how vessels were fired. A second asks how finished pots moved among households. Can both be supported?
+
+<details class="week05-feedback">
+<summary>Example response for question 3 — Recognize complementary accounts</summary>
+
+Yes. Firing traces and production contexts bear on manufacture, while sourcing and find context at destinations bear on distribution.
+
+</details>
+
+<details class="week05-feedback">
+<summary>Explanation for question 3 — Recognize complementary accounts</summary>
+
+The accounts address different questions. Connecting them requires evidence that the objects at the destinations came from the production sequence under study.
+
+</details>
+
+### 4. Find a discriminating observation
+
+Household storage and institutional redistribution could both create concentrations of jars. What evidence would shift your confidence?
+
+<details class="week05-feedback">
+<summary>Example response for question 4 — Find a discriminating observation</summary>
+
+Contemporary deposits showing repeated deliveries to one restricted room and recurrent transfers out of it would strengthen a redistribution claim. Comparable storage and cooking residues spread across several compounds would strengthen the household provisioning account.
+
+</details>
+
+<details class="week05-feedback">
+<summary>Explanation for question 4 — Find a discriminating observation</summary>
+
+Both accounts predict concentrated jars. Repeated inflow and outflow are especially relevant to redistribution, while a locked room alone could reflect ordinary safeguarding. Establish contemporaneity before treating the deposits as one pattern.
+
+</details>
+
+### 5. Examine a premise
+
+One study defines households by building walls. Another defines them through shared work. What would you examine before combining their counts?
+
+<details class="week05-feedback">
+<summary>Example response for question 5 — Examine a premise</summary>
+
+Check whether evidence of shared work crosses building boundaries and whether one building could contain several work groups.
+
+</details>
+
+<details class="week05-feedback">
+<summary>Explanation for question 5 — Examine a premise</summary>
+
+The two counts may refer to different units. The relationship between those units needs evidence before they can be compared.
+
+</details>
+
+### 6. Put the required readings in dialogue
+
+Use Hegmon and Crellin and colleagues to frame one question about cooperation across perspectives and one about how disagreement can improve an interpretation.
+
+<details class="week05-feedback">
+<summary>Example response for question 6 — Put the required readings in dialogue</summary>
+
+Following Hegmon, ask whether agency helps researchers studying storage capacity and maintenance compare how residents could mobilize labour. Following Crellin and colleagues (pp. 185–187, 202), ask whether their definitions of household obscure different obligations or relations that deserve attention in their own right.
+
+</details>
+
+<details class="week05-feedback">
+<summary>Explanation for question 6 — Put the required readings in dialogue</summary>
+
+Hegmon organizes the review around shared research issues. Crellin and colleagues show how dialogue can keep disagreements about categories and commitments visible. Bringing both readings to the compound allows cooperation while making the comparison of household units explicit.
+
+</details>
+
+### 7. Translate an authority claim into a decision
+
+A project proposes to incorporate knowledge about a place. What concrete decision would show that the knowledge holders shape the research?
+
+<details class="week05-feedback">
+<summary>Example response for question 7 — Translate an authority claim into a decision</summary>
+
+Before survey, the project and the Nation agree under the Nation’s protocols that its designated reviewers can require sensitive locations to be removed from any public map before release.
+
+</details>
+
+<details class="week05-feedback">
+<summary>Explanation for question 7 — Translate an authority claim into a decision</summary>
+
+Inclusion in a report is only one stage. Authority also concerns the power to decide what is asked, recorded and circulated.
+
+</details>
+
+## Self-check
+
+Name two perspectives relevant to one archaeological question. State whether their claims compete, complement one another, or disagree in a premise. Identify one observation that would matter.
+
+<details class="week05-feedback">
+<summary>Example response for the Week 5 self-check</summary>
+
+Household provisioning and institutional redistribution compete if both explain the same jar concentration. Repeated deliveries to a restricted storeroom and recurring, independently documented transfers outward would raise support for redistribution.
+
+</details>
+
+<details class="week05-feedback">
+<summary>Explanation for the Week 5 self-check</summary>
+
+The comparison names one pattern and specifies evidence that could change the relative support. It leaves room for both processes where contexts or phases differ.
+
+</details>
+
+## Reading guide
+
+The first two readings are required. The syllabus lists two optional chapters. Gaydarska and colleagues (2024:1–15) ask why gender remains marginalized in archaeological research and debate. Renfrew and Bahn (2020:476–503) compare ways of explaining change. Read them after the two required selections.
+
+- Hegmon, Michelle. 2003. Setting Theoretical Egos Aside: Issues and Theory in North American Archaeology. *American Antiquity* 68(2):213–243.
+- Crellin, Rachel J., Craig N. Cipolla, Lindsay M. Montgomery, Oliver J. T. Harris, and Sophie V. Moore. 2021. Conclusion: Continuing Dialogues. In *Archaeological Theory in Dialogue*, pp. 185–202.
