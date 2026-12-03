@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 368" width="440" height="368">
+<title>Affordances of a grinding stone in a hypothetical compound</title>
+<g font-family="Arial,sans-serif" fill="#162a40">
+<rect x="8" y="8" width="424" height="74" rx="9" fill="#e9f1fa" stroke="#6d8194"/>
+<text x="22" y="39" font-size="23" font-weight="700">Same stone in both tasks</text>
+<text x="22" y="66" font-size="20">Heavy, broad, with an abrasive face.</text>
+<rect x="8" y="92" width="424" height="126" rx="9" fill="#deefeb" stroke="#6d8194"/>
+<text x="22" y="123" font-size="23" font-weight="700">Task 1 · Grind</text>
+<text x="22" y="150" font-size="20">A level base supports the stone.</text>
+<text x="22" y="176" font-size="20">Posture and practiced motion matter.</text>
+<text x="22" y="202" font-size="20">Check working wear and base traces.</text>
+<rect x="8" y="228" width="424" height="126" rx="9" fill="#fff2d9" stroke="#6d8194"/>
+<text x="22" y="259" font-size="23" font-weight="700">Task 2 · Move</text>
+<text x="22" y="286" font-size="20">A narrow door limits clearance.</text>
+<text x="22" y="312" font-size="20">A sling and help can change the task.</text>
+<text x="22" y="338" font-size="20">Compare stone and doorway widths.</text>
+</g>
+</svg>
