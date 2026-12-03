@@ -52,7 +52,7 @@ def main():
     output = Path('docs')
     index = output / 'search.json'
     entries = json.loads(index.read_text())
-    for week, expected_panels in ((1, 16), (2, 16), (3, 16), (6, 16)):
+    for week, expected_panels in ((1, 16), (2, 16), (3, 16), (4, 16), (6, 16)):
         filter_guide(output, entries, week, expected_panels)
     index.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n')
 

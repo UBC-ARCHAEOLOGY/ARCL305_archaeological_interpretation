@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="433" viewBox="0 0 430 433" role="img" aria-labelledby="title desc">
+<title id="title">Overlapping trait distributions</title><desc id="desc">A rim style is recorded A through C, clay recipe B through D and stone source C through E.</desc>
+<rect x="0" y="0" width="430" height="433" rx="6" fill="#FAF9F5" stroke="none"/>
+<g font-family="Arial,sans-serif" fill="#15263B">
+<text x="19" y="37" font-size="23" font-weight="700" text-anchor="start">Same sites, different limits</text>
+<text x="19" y="65" font-size="18" font-weight="400" text-anchor="start">Hypothetical sites from west to east</text>
+<text x="72" y="102" font-size="22" font-weight="700" text-anchor="middle">A</text>
+<text x="143" y="102" font-size="22" font-weight="700" text-anchor="middle">B</text>
+<text x="214" y="102" font-size="22" font-weight="700" text-anchor="middle">C</text>
+<text x="285" y="102" font-size="22" font-weight="700" text-anchor="middle">D</text>
+<text x="356" y="102" font-size="22" font-weight="700" text-anchor="middle">E</text>
+<text x="21" y="134" font-size="20" font-weight="700" text-anchor="start">Rim style</text>
+<path d="M72 163H356" stroke="#BAC6CE" stroke-width="2"/>
+<circle cx="72" cy="163" r="10" fill="#245AA0" stroke="#245AA0" stroke-width="2"/>
+<circle cx="143" cy="163" r="10" fill="#245AA0" stroke="#245AA0" stroke-width="2"/>
+<circle cx="214" cy="163" r="10" fill="#245AA0" stroke="#245AA0" stroke-width="2"/>
+<circle cx="285" cy="163" r="10" fill="#FAF9F5" stroke="#245AA0" stroke-width="2"/>
+<circle cx="356" cy="163" r="10" fill="#FAF9F5" stroke="#245AA0" stroke-width="2"/>
+<text x="21" y="222" font-size="20" font-weight="700" text-anchor="start">Clay recipe</text>
+<path d="M72 251H356" stroke="#BAC6CE" stroke-width="2"/>
+<circle cx="72" cy="251" r="10" fill="#FAF9F5" stroke="#854600" stroke-width="2"/>
+<circle cx="143" cy="251" r="10" fill="#854600" stroke="#854600" stroke-width="2"/>
+<circle cx="214" cy="251" r="10" fill="#854600" stroke="#854600" stroke-width="2"/>
+<circle cx="285" cy="251" r="10" fill="#854600" stroke="#854600" stroke-width="2"/>
+<circle cx="356" cy="251" r="10" fill="#FAF9F5" stroke="#854600" stroke-width="2"/>
+<text x="21" y="310" font-size="20" font-weight="700" text-anchor="start">Stone source</text>
+<path d="M72 339H356" stroke="#BAC6CE" stroke-width="2"/>
+<circle cx="72" cy="339" r="10" fill="#FAF9F5" stroke="#006A66" stroke-width="2"/>
+<circle cx="143" cy="339" r="10" fill="#FAF9F5" stroke="#006A66" stroke-width="2"/>
+<circle cx="214" cy="339" r="10" fill="#006A66" stroke="#006A66" stroke-width="2"/>
+<circle cx="285" cy="339" r="10" fill="#006A66" stroke="#006A66" stroke-width="2"/>
+<circle cx="356" cy="339" r="10" fill="#006A66" stroke="#006A66" stroke-width="2"/>
+<text x="21" y="386" font-size="18" font-weight="400" text-anchor="start">Filled = recorded; open = not recorded</text>
+<text x="21" y="414" font-size="17" font-weight="400" text-anchor="start">Check sampling before treating gaps as absences.</text>
+</g></svg>

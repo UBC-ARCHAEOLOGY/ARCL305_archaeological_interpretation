@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="525" viewBox="0 0 430 525" role="img" aria-labelledby="title desc">
+<title id="title">A worked frequency seriation</title><desc id="desc">Types in three hypothetical assemblages are sorted into A, C, B. Independent superposition places A before B.</desc>
+<rect x="0" y="0" width="430" height="525" rx="6" fill="#FAF9F5" stroke="none"/>
+<g font-family="Arial,sans-serif" fill="#15263B">
+<text x="18" y="38" font-size="23" font-weight="700" text-anchor="start">1. Unordered assemblages</text>
+<text x="111" y="69" font-size="19" font-weight="700" text-anchor="middle">Red</text>
+<text x="227" y="69" font-size="19" font-weight="700" text-anchor="middle">Painted</text>
+<text x="343" y="69" font-size="19" font-weight="700" text-anchor="middle">Plain</text>
+<text x="25" y="99" font-size="20" font-weight="700" text-anchor="start">A</text>
+<rect x="64" y="86" width="63.0" height="12" rx="6" fill="#854600" stroke="none"/>
+<text x="132.0" y="98" font-size="16" font-weight="400" text-anchor="start">70%</text>
+<rect x="180" y="86" width="18.0" height="12" rx="6" fill="#245AA0" stroke="none"/>
+<text x="203.0" y="98" font-size="16" font-weight="400" text-anchor="start">20%</text>
+<rect x="296" y="86" width="9.0" height="12" rx="6" fill="#006A66" stroke="none"/>
+<text x="310.0" y="98" font-size="16" font-weight="400" text-anchor="start">10%</text>
+<text x="25" y="130" font-size="20" font-weight="700" text-anchor="start">B</text>
+<rect x="64" y="117" width="9.0" height="12" rx="6" fill="#854600" stroke="none"/>
+<text x="78.0" y="129" font-size="16" font-weight="400" text-anchor="start">10%</text>
+<rect x="180" y="117" width="18.0" height="12" rx="6" fill="#245AA0" stroke="none"/>
+<text x="203.0" y="129" font-size="16" font-weight="400" text-anchor="start">20%</text>
+<rect x="296" y="117" width="63.0" height="12" rx="6" fill="#006A66" stroke="none"/>
+<text x="364.0" y="129" font-size="16" font-weight="400" text-anchor="start">70%</text>
+<text x="25" y="161" font-size="20" font-weight="700" text-anchor="start">C</text>
+<rect x="64" y="148" width="27.0" height="12" rx="6" fill="#854600" stroke="none"/>
+<text x="96.0" y="160" font-size="16" font-weight="400" text-anchor="start">30%</text>
+<rect x="180" y="148" width="45.0" height="12" rx="6" fill="#245AA0" stroke="none"/>
+<text x="230.0" y="160" font-size="16" font-weight="400" text-anchor="start">50%</text>
+<rect x="296" y="148" width="18.0" height="12" rx="6" fill="#006A66" stroke="none"/>
+<text x="319.0" y="160" font-size="16" font-weight="400" text-anchor="start">20%</text>
+<text x="18" y="221" font-size="23" font-weight="700" text-anchor="start">2. A candidate order</text>
+<text x="111" y="252" font-size="19" font-weight="700" text-anchor="middle">Red</text>
+<text x="227" y="252" font-size="19" font-weight="700" text-anchor="middle">Painted</text>
+<text x="343" y="252" font-size="19" font-weight="700" text-anchor="middle">Plain</text>
+<text x="25" y="282" font-size="20" font-weight="700" text-anchor="start">A</text>
+<rect x="64" y="269" width="63.0" height="12" rx="6" fill="#854600" stroke="none"/>
+<text x="132.0" y="281" font-size="16" font-weight="400" text-anchor="start">70%</text>
+<rect x="180" y="269" width="18.0" height="12" rx="6" fill="#245AA0" stroke="none"/>
+<text x="203.0" y="281" font-size="16" font-weight="400" text-anchor="start">20%</text>
+<rect x="296" y="269" width="9.0" height="12" rx="6" fill="#006A66" stroke="none"/>
+<text x="310.0" y="281" font-size="16" font-weight="400" text-anchor="start">10%</text>
+<text x="25" y="313" font-size="20" font-weight="700" text-anchor="start">C</text>
+<rect x="64" y="300" width="27.0" height="12" rx="6" fill="#854600" stroke="none"/>
+<text x="96.0" y="312" font-size="16" font-weight="400" text-anchor="start">30%</text>
+<rect x="180" y="300" width="45.0" height="12" rx="6" fill="#245AA0" stroke="none"/>
+<text x="230.0" y="312" font-size="16" font-weight="400" text-anchor="start">50%</text>
+<rect x="296" y="300" width="18.0" height="12" rx="6" fill="#006A66" stroke="none"/>
+<text x="319.0" y="312" font-size="16" font-weight="400" text-anchor="start">20%</text>
+<text x="25" y="344" font-size="20" font-weight="700" text-anchor="start">B</text>
+<rect x="64" y="331" width="9.0" height="12" rx="6" fill="#854600" stroke="none"/>
+<text x="78.0" y="343" font-size="16" font-weight="400" text-anchor="start">10%</text>
+<rect x="180" y="331" width="18.0" height="12" rx="6" fill="#245AA0" stroke="none"/>
+<text x="203.0" y="343" font-size="16" font-weight="400" text-anchor="start">20%</text>
+<rect x="296" y="331" width="63.0" height="12" rx="6" fill="#006A66" stroke="none"/>
+<text x="364.0" y="343" font-size="16" font-weight="400" text-anchor="start">70%</text>
+<rect x="15" y="380" width="400" height="128" rx="6" fill="#DFEFEB" stroke="#006A66"/>
+<text x="28" y="408" font-size="22" font-weight="700" text-anchor="start">3. Check direction independently</text>
+<text x="28" y="438" font-size="20" font-weight="400" text-anchor="start">B lies above A in intact deposits.</text>
+<text x="28" y="466" font-size="20" font-weight="400" text-anchor="start">That supports A before B.</text>
+<text x="28" y="492" font-size="18" font-weight="400" text-anchor="start">Test C separately before dating it.</text>
+</g></svg>

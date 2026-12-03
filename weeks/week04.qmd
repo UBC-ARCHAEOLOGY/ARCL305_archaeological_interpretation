@@ -2,957 +2,289 @@
 title: "Week 4 — Culture History"
 toc: true
 toc-depth: 3
+back-to-top-navigation: false
 ---
 
+<style>
+.week04-feedback {
+  border: 1px solid #9aaaba;
+  border-radius: .35rem;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+}
+.week04-feedback > summary {
+  color: #153a60;
+  cursor: pointer;
+  font-weight: 600;
+}
+.week04-feedback > summary:focus-visible {
+  outline: 2px solid #245aa0;
+  outline-offset: .2rem;
+}
+.week04-feedback > p {
+  margin: .6rem 0 .25rem;
+}
+</style>
 
-## Central Question
 
-**How did archaeologists make prehistory legible, and what happened when useful archaeological classifications came to be treated as real, bounded human groups?**
+## Overview
 
-Culture history solved one of archaeology's first great problems. Archaeologists confronted enormous collections of artifacts, sites, architectural forms, burials, and styles that did not arrive with historical labels attached. Before archaeologists could explain why societies changed, they first had to establish **what happened, to whom, when, and where**.
+In [Week 3](week03.qmd), a recurring concentration of pottery waste established a pattern to explain. Establishing when it occurred, where it recurred, and how the deposits came to be comparable took its own work. Culture history gave archaeologists tools for that work. This week asks what those tools can tell us about the past and when a new claim needs a different kind of evidence.
 
-Culture history supplied a powerful answer. It classified artifacts into recurring types, arranged them chronologically, mapped their geographic distributions, and combined those patterns into named archaeological cultures and regional sequences.
+### Central archaeological question
 
-Its achievement was foundational:
+**What can archaeologists infer from recurring material patterns, and what requires additional evidence?**
 
-```text
-MATERIAL REMAINS → TRAITS → TYPES → ASSEMBLAGES / COMPONENTS
-        → PHASES → ARCHAEOLOGICAL CULTURES → HISTORICAL NARRATIVE
-```
+### Learning objectives
 
-But the same system encouraged a major inferential shortcut:
+- Explain what typology, stratigraphy and seriation contribute to ordering assemblages.
+- Use an independent chronological observation to test a proposed order.
+- Compare migration, exchange, learning and local innovation as accounts of material change.
+- Distinguish material distributions and ancestry evidence from claims about collective identity.
 
-```text
-recurring artifact pattern → shared cultural norms → bounded group → "a people"
-```
+## Part I. Culture history and the ordering problem
 
-The Week 4 lecture therefore makes two arguments at once. **Culture history was a major methodological achievement**, and archaeology still depends on classification, chronology, stratigraphy, typology, seriation, and spatial comparison. But **the categories created by those methods should not automatically be treated as homogeneous peoples, ethnic groups, biological populations, or fixed historical actors**.
+### Make the record comparable
 
-The central lesson is:
+Discoveries of deeper human antiquity gave archaeology a problem that existing historical accounts could rarely solve. The material record extended beyond written chronologies. Archaeologists had to establish which remains belonged together in space and time before they could explain their variation (lecture slides 2–4; Urban and Schortman 2019:41–43). **Culture history** developed ways to classify finds, compare assemblages and build local and regional sequences. These descriptive tools made pattern, continuity and change easier to investigate.
 
-> **Keep the chronology. Question the culture.**
+The lecture contrasts nineteenth-century unilinear evolutionism with Boasian historical particularism. The former ranked societies along a supposedly universal sequence. Boas rejected that ranking, stressed particular histories, and distinguished learned traditions from biological inheritance. Some subsequent approaches nonetheless treated cultures as internally uniform sets of shared norms, with distinctive traits marking bounded groups (slides 5–6; Urban and Schortman 2019:43–48). Murray (2017:187–197) asks why culture-historical concepts and comparisons were persuasive at particular moments in the discipline. Their history helps explain why the categories became routine and why their assumptions deserve scrutiny.
 
-# 1. The Ordering Problem
+![Compare the overlapping bars for culture history and processualism. Where does the figure show that later approaches emerged while earlier ones remained in use? Urban and Schortman (2019:45, fig. 3.1). [Open full-size figure](figures/week04-urban-timeline.png).](figures/week04-urban-timeline.png){fig-alt="Timeline of overlapping intellectual movements from about 1750 onward, including Romanticism, culture history, modernism, Marxist approaches, processualism, postmodernism, and interpretivism."}
 
-Imagine entering a museum storeroom containing thousands of pottery fragments, stone tools, ornaments, bones, excavation records, and architectural plans. Nothing is naturally labelled "800 BCE," "this ethnic group," or "this historical phase."
+### Describe the pattern before naming a people
 
-Culture history concentrated on four questions: **What? When? Where? Whom?**
+Consider a **hypothetical pottery case** that runs through this guide. A painted bowl rim recurs at several excavated sites, but at different frequencies. Define and record the rim and its decoration before deciding whether its distribution marks a phase, a trade route, shared instruction in potting, or an identity. A **trait** is a recorded attribute, a **type** groups recurring combinations, and an **assemblage** is a set of finds grouped for analysis. A component brings evidence attributed to an occupation at one site into relationship with a broader phase. The use of those labels depends on the contexts and comparative evidence.
 
-The first three can often be investigated directly through archaeological patterning. The fourth is much harder. A cluster of pottery styles is an **archaeological observation**. Calling that cluster a distinct people is an **interpretation** requiring additional evidence.
+A recurring package of traits can be described as an **archaeological culture**. Treat that designation as a claim about material patterns within a specified area and time. The assumption that a bounded material distribution is a bounded people adds an inference about behaviour and identity. A vessel can travel without its maker; a design can be learned without moving vessels; people can move and adopt local practices. A rim form cannot choose among those histories on its own (Urban and Schortman 2019:48–51; Feinman and Neitzel 2020:1–4).
 
-# 2. Why Deep Time Mattered
+## Part II. Build a chronology from material variation
 
-Culture history emerged after archaeology had undergone a profound intellectual transformation: recognition of **deep human antiquity**.
+### Form, space and time serve different purposes
 
-Nineteenth-century discoveries in geology, paleontology, and archaeology increasingly challenged short and static histories. Extinct animals, ancient artifacts, stratified deposits, and evolutionary theory expanded the imaginable scale of human history far beyond written records.
+**Typology** classifies artifacts by selected attributes so collections can be compared. Compare painted motifs, rim outlines and fabrics separately before combining them into a type. A type captures a central tendency; exceptions may be evidence of learning, multiple uses, or an unsuitable classification. Map its spatial distribution at a specified time. A shape common near one river might reflect a production source, the contexts sampled there, or both.
 
-This created two urgent problems: **chronology**—how can remains be placed in temporal order?—and **classification**—which similarities and differences are historically significant?
+![Compare the slide’s three dimensions: where traits occur, how components and phases order them in time, and which forms define a type. Which observations establish that a change in the distribution happened through time? ARCL305 Week 4 lecture, supplementary course-materials export, slide 8. [Open full-size figure](figures/week04-lecture-space-time.png).](figures/week04-lecture-space-time.png){fig-alt="Lecture slide places spatial trait distributions, chronological components and phases, and artifact typologies and styles alongside the concept of archaeological culture."}
 
-Archaeology needed methods for constructing history from material evidence itself.
+**Stratigraphy** orders deposits using their relationships. In intact superposition a lower deposit precedes the one laid above it. Later cuts, residual sherds and mixed fills can break a simple equation of artifact depth and artifact age. [Week 2](week02.qmd) showed how a cut can reach below older contexts. The published section below lets you examine how a ceramic sequence gets tied to physical deposits.
 
-# 3. Evolutionism and Particularism
+![In this section from Pecos Pueblo, New Mexico, trace the contacts from the black-on-white refuse near the base toward the Glaze 5 floor above it. Where do walls or cuts interrupt the sequence? Compare the physical contacts with ceramic labels used to distinguish phases. Urban and Schortman (2019:51, fig. 3.2), drawn after Trigger (2006:281, fig. 6.6), who credits Kidder (1924). [Open full-size figure](figures/week04-urban-section.png).](figures/week04-urban-section.png){fig-alt="Section at Pecos Pueblo with black-on-white refuse near the base and a higher Glaze 5 floor interrupted by walls. The labelled deposits and structures tie physical relationships to ceramic phases."}
 
-Culture history developed partly through reaction against nineteenth-century **unilineal cultural evolutionism**.
+### Work a seriation and test its direction
 
-Classical evolutionists proposed that societies passed through a common progressive sequence from simple to complex. The framework often treated European society as the highest stage and converted cultural difference into developmental inequality.
+**Presence seriation** uses the occurrence of styles in comparable groups. **Frequency seriation** uses their proportions. Under a model in which styles rise and decline, try orders that give each style a single peak or a monotonic change across the observed interval. An orderly pattern alone may leave both the direction and the chronological interpretation open (Urban and Schortman 2019:51–52; lecture slide 11).
 
-Franz Boas challenged this. In **historical particularism**, each culture had a distinctive historical trajectory; cultural practices were learned rather than biologically inherited; and cultures should be understood in their particular historical settings.
+![Start with unordered hypothetical assemblages A, B and C. Compare the widths for each type in the proposed order. Each type rises and falls once or changes in one direction through the observed interval. Reverse the rows and the profiles still fit. The last panel adds an independent stratigraphic check for direction.](figures/week04-seriation.svg){fig-alt="Hypothetical frequencies in A, B and C. Sorted A, C, B, red declines from 70 to 30 to 10 percent, painted rises and falls from 20 to 50 to 20, and plain rises from 10 to 20 to 70. An intact deposit matching A beneath one matching B supports that direction."}
 
-This was an important challenge to racial and evolutionary ranking. But culture history inherited a strong version of another idea: a culture as a coherent body of learned norms shared by a group.
+In this hypothetical example each assemblage contains 100 classified rims. A has 70 red, 20 painted and 10 plain; B has 10 red, 20 painted and 70 plain; C has 30 red, 50 painted and 20 plain. The candidate order **A–C–B** lets painted rims peak in the middle; **B–C–A** fits equally well. If secure, comparable deposits like A underlie deposits like B, independent superposition supports the first direction. Such a check does not date C precisely. An independently dated, intact context for C would test the middle placement. If C were later than both, consider whether household activity, geographical variation or mixed deposits explain the pattern before treating it as a time sequence.
 
-# 4. The Normative Concept of Culture
+![Compare the placement of the same named Hohokam phase across different researchers’ chronologies. Use the key to distinguish definite from provisional boundaries. How would moving a phase boundary affect your claim about which sites were occupied at the same time? Feinman and Neitzel (2020:5, table 2), adapted from Dean (1991:fig. 3.6). [Open full-size figure](figures/week04-feinman-hohokam.png).](figures/week04-feinman-hohokam.png){fig-alt="Comparative Hohokam chronology chart with alternative dated phase boundaries in parallel columns and a legend distinguishing definite, provisional, and indefinite boundaries."}
 
-The **normative concept of culture** directs attention toward the shared pattern or norm.
+## Part III. Explain change and test inherited expectations
 
-```text
-SHARED IDEAS / NORMS → RULES FOR BEHAVIOR → WAYS OF MAKING THINGS
-                                      ↓
-                           RECURRING MATERIAL PATTERNS
-```
+### Ask which process could produce the pottery change
 
-If people learn proper ways to decorate pottery, construct houses, bury the dead, or manufacture tools, recurring artifact styles might appear to reveal cultural norms.
+| Candidate | What would shift support toward it? | What remains open? |
+|---|---|---|
+| Migration of potters or households | A dated arrival of a new manufacturing sequence together with independent evidence of mobility, such as well-contextualized isotopic results compared with local baselines. | Migrants can use local clay; mobility at the level of individuals leaves the scale and social meaning of movement open. |
+| Exchange of finished vessels | The bowls match the fabric and production waste of a workshop elsewhere, with compatible dates. | Objects could have moved through trade, gifts or travellers. This alone does not identify the transfer mechanism. |
+| Learning or transmission | Local wasters bear the new motif and share a distinctive manufacturing sequence with plausible teaching partners. | The makers could have learned through contact, travel or the arrival of experienced potters. |
+| Local innovation | A secure local sequence shows experiments and intermediate forms before the new style is documented in plausible external sources. | Uneven sampling can make the earliest observed occurrence misleading. |
 
-This reasoning made material culture historically powerful. But it also encouraged the assumption that people sharing material styles belonged to the same culture—the foundation of the shorthand **"pots = people."**
+These mechanisms can combine. The order of deposits helps test timing, while sourcing, manufacture and mobility evidence evaluate different steps. The historically frequent preference for migration or diffusion over local invention was a feature of the approach rather than a finding from every case (Urban and Schortman 2019:52–55; lecture slide 12). Trigger (2006, ch. 6) describes changing uses of culture history across regions and schools. Childe helped consolidate comparative archaeological cultures in European prehistory; the category also acquired political force when mapped onto claims of ancestral territory. How an author uses a category matters.
 
-# 5. What Is an Archaeological Culture?
+### La Sierra. One resemblance does not explain the whole pattern
 
-V. Gordon Childe's classic formulation defined an **archaeological culture** through recurring associations of artifact types, ornaments, burial practices, house forms, and other traits.
+Urban and Schortman describe how the Naco Valley came to be investigated as a supposed margin of the Maya lowlands. That framing made some resemblances particularly salient. At La Sierra a ballcourt broadly resembled the arrangement at Copán. The project also recorded relatively few imported painted vessels, some obsidian and no examples of several expected features of lowland Maya capitals in the areas investigated. The chapter reports the uneven coverage and distinguishes site-core work from wider survey and excavation (2019:60–70; lecture slides 13–16).
 
-```text
-TRAIT A + TRAIT B + TRAIT C + TRAIT D
-                  ↓
-       recurring assemblage
-                  ↓
-      archaeological culture
-                  ↓
-             "a people"
-```
+![Compare one architectural resemblance with the separate evidence for goods and for expected features of capitals. The observations support investigating contact. Which results would be harder to explain if change depended mainly on broad adoption of a package from Copán? Original argument diagram based on Urban and Schortman (2019:67–70) and lecture slides 14–16.](figures/week04-naco-test.svg){fig-alt="Three evidence strands at La Sierra: a ballcourt resembles Copán's; imported vessels are scarce but obsidian was recovered; several expected features of Maya capitals were not found in sampled areas. The comparison supports testing specific connections rather than assuming a whole cultural package."}
 
-This gave prehistoric archaeologists a practical way to write history without texts. But two claims must be separated:
+The ballcourt can motivate a hypothesis about architectural borrowing. Neither it nor imported obsidian establishes broad adoption or replacement. The authors note that the imported polychrome containers they discuss did not come directly from Copán. Check the chronology of architectural changes, source the goods independently and ask which contexts had a reasonable chance of preserving expected traces. This lets you retain evidence for connections while comparing selective borrowing and local developments with a more sweeping explanation.
 
-**Claim 1:** These traits repeatedly occur together in a particular time and region.
+## Part IV. Test the assumptions behind cultural labels
 
-**Claim 2:** These traits identify one socially homogeneous and bounded people.
+Feinman and Neitzel (2020:1–6) argue that culture history outlasted the rise of processual approaches in the routine charts and labels archaeologists used to orient their research. They identify five problematic assumptions. A biological grouping is treated as a cultural group; variation within groups is minimized; boundaries are assumed to be discrete; identities are treated as primordial; and change is expected to occur in synchronized packages. These premises can decide the explanation before the evidence is compared. A recurring material pattern is a starting point for identifying the relationships that produced it.
 
-Claim 1 is an archaeological pattern. Claim 2 is a social interpretation. The first does not automatically prove the second.
+![Read this as a historical classification of archaeological materials. Choose one drawn boundary, then compare it with the overlapping distributions in the next figure. What observations would support drawing a single boundary there? Feinman and Neitzel (2020:3, fig. 1), adapted from Holmes (1914:414–415, plate XXXII). [Open full-size figure](figures/week04-feinman-culture-areas.png).](figures/week04-feinman-culture-areas.png){fig-alt="Historical map with seventeen numbered North American and adjacent culture areas bounded by dashed lines, with the original key below. The boundaries show a scholarly classification."}
 
-# 6. "Pots = People" Is an Inferential Shortcut
+![Compare rim style, clay recipe and stone supply across the same hypothetical sites. Check whether their transitions align before drawing one boundary. The contrast illustrates how different practices may follow different networks, following Feinman and Neitzel (2020:3–5, 7–9).](figures/week04-overlap.svg){fig-alt="Three trait distributions across sites A to E. A rim style occurs at A to C, a clay recipe at B to D, and one stone source at C to E. Their limits are offset and overlap at C."}
 
-"Pots = people" describes an inferential structure:
+**Ancestry, mobility and identity** answer different questions. Crellin and Harris (2020:37–56) ask archaeologists to move beyond simple oppositions between migration and local continuity and to consider how biological and social histories intersect. In the hypothetical case, ancestry estimates might indicate changing relationships among sampled burials, while pottery production continues. Before extending the result to the region, check the sample, chronology, and how the burials relate to household contexts. A demographic change can coexist with continuity in practices. The cultural name people used or attributed to others requires its own evidence.
 
-```text
-pottery similarity → shared norms → shared culture → shared identity → one people
-```
+## Part V. From cultural packages to historical processes
 
-Every arrow contains an assumption.
+### Follow particular traits through time
 
-People can trade pottery, imitate neighboring styles, marry across communities, migrate individually, participate in several networks, use different styles in different contexts, change identities, maintain shared practices despite different ancestry, or share ancestry while using different material styles.
+Feinman and Neitzel (2020:7–9) propose tracing overlapping social relationships and their changing scales instead of treating a named culture as the explanation. People can share a source of stone while learning craft practices in different communities. Formal institutions, household decisions and interaction networks can produce similarities at different rates. The material categories remain useful for describing these changes, provided they stay open to revision when a distribution or chronology fails to fit.
 
-The question is therefore not whether material culture carries social information. It can. The question is:
+![Compare the diagram’s emphasis on specific traits and networks with its call for absolute chronologies and explanations grounded in social mechanisms. For the painted rims, choose a relationship to trace and identify the evidence that would support it. ARCL305 Week 4 lecture, supplementary course-materials export, slide 25. [Open full-size figure](figures/week04-lecture-space-time-reform.png).](figures/week04-lecture-space-time-reform.png){fig-alt="Lecture slide pairs specific traits and networks with dynamic social fields, absolute chronologies, collective action, and social mechanisms."}
 
-> **What kind of social information does a particular material pattern justify us in inferring?**
+Return to the painted rims. If comparable deposits establish a new distribution and fabric analysis suggests local manufacture, the interpretation can shift from imported finished pots toward local production. A sequence of wasters from secure workshop contexts could make that change more convincing. Distinguishing learned styles from local innovation would still require independently dated comparisons of production sequences and working practices. Plausible movement of people requires separate evidence, and neither object nor person movement identifies how people understood belonging. State each inference at the scale and confidence earned by its own evidence.
 
-# 7. Space-Time Systematics
+Use the [Week 4 lecture materials](../lecture-notes/index.qmd#week-4-culture-history), [reading schedule](../syllabus.qmd#week-4-culture-history) and [reflection instructions](../assignments/weekly-reflections/week04.qmd) to prepare for discussion. Identify which part of an argument orders the evidence and which part explains the observed change.
 
-Culture history's great methodological contribution was **space-time systematics**: before explaining change, establish where things occur and when.
+## Critical reading and interpretation practice
 
-```text
-SPACE (trait distributions)
-                     → ARCHAEOLOGICAL CULTURE
-          /
-TIME (phases) —— FORM (types / styles)
-```
 
-**Space** concerns geographic distribution. **Time** concerns chronological position. **Form** concerns observable characteristics and recurring artifact types.
+### 1. Separate a pattern from an identity claim
 
-The intersection of these dimensions allowed archaeologists to construct regional histories from material evidence.
+**Hypothetical case.** A particular rim form recurs at six sites. What can you report directly, and what further claim would require independent evidence?
 
-# 8. Trait, Type, Assemblage, Component, Phase, and Culture Area
+<details class="week04-feedback">
+<summary>Example response for question 1 — Separate a pattern from an identity claim</summary>
 
-A **trait** is a selected characteristic of material culture or practice: a rim shape, decorative technique, burial posture, house form, or manufacturing procedure.
+I can report the rim form and its distribution in the sampled contexts. A claim that the potters shared an identity needs more evidence about production, transmission and how material forms were used to mark group membership.
 
-A **type** groups artifacts sharing selected attributes. Types are analytical tools; archaeologists decide which attributes matter.
+</details>
 
-An **assemblage** is a collection of artifacts or other remains associated in a particular context.
+<details class="week04-feedback">
+<summary>Explanation for question 1 — Separate a pattern from an identity claim</summary>
 
-A **component** is the manifestation of a particular archaeological phase at a specific site.
+A material classification establishes a pattern at the scale sampled. The social meaning of that pattern requires a linking argument.
 
-A **phase** groups similar remains restricted to a particular temporal and spatial range.
+</details>
 
-A **culture area** is a broader geographic region in which archaeological cultures or traits were thought to share significant similarities.
+### 2. Use seriation with an independent check
 
-These units operate at different analytical scales. Problems arise when an analytical unit is treated as if it automatically identifies a social reality.
+**Hypothetical case.** In the guide’s worked seriation, an intact deposit matching A underlies one matching B. A securely dated context for C now appears later than B. Which part of A–C–B would you keep and which would you reconsider?
 
-# 9. Typology: Simplifying Variation
+<details class="week04-feedback">
+<summary>Example response for question 2 — Use seriation with an independent check</summary>
 
-A **typology** classifies artifacts according to selected recurring characteristics. For pottery, these might include vessel form, rim shape, paste, temper, surface treatment, colour, decorative technique, and motif.
+I would keep the relative order of A and B if the stratigraphic evidence is intact. The later date for C challenges its middle placement. I would reconsider whether C is comparable in place, use or depositional history before treating its higher painted-rim frequency as a chronological peak.
 
-Culture historians often emphasized **style**, especially decoration, because it appeared less constrained by practical function and therefore especially sensitive to learned preferences.
+</details>
 
-Typology made enormous collections manageable. But classification always simplifies. A continuous range of vessel forms may be divided into Type A and Type B. The boundary can be analytically useful without being a natural boundary in the original population.
+<details class="week04-feedback">
+<summary>Explanation for question 2 — Use seriation with an independent check</summary>
 
-> **A type is a simplification with a purpose.**
+Seriation proposes an order under assumptions about change and comparability. Independent chronology helps test the order and whether the frequency shift reflects time.
 
-The question is: **What analytical purpose does this type serve, and what variation does it hide?**
+</details>
 
-# 10. Central Tendency and Variation
+### 3. Compare mobility with exchange
 
-The normative approach often emphasized **central tendency**. If most objects cluster around a recurring pattern, that pattern can define a type.
+**Hypothetical case.** A new bowl form appears across two valleys. What finding could support exchange of finished vessels, and what would that leave open about mobility?
 
-But unusual artifacts can represent apprentices, immigrants, household traditions, experimentation, intermarriage, trade, imitation, status distinction, ritual use, or chronological change.
+<details class="week04-feedback">
+<summary>Example response for question 3 — Compare mobility with exchange</summary>
 
-If variation is automatically treated as noise, precisely the evidence needed to understand social interaction can disappear.
+If vessels in both valleys match a clay source and workshop in one valley, that would support movement of finished bowls. I would check whether the matching workshop waste is securely dated. The evidence leaves open both how the bowls moved and whether some people also moved.
 
-# 11. Stratigraphy: Ordering Deposits
+</details>
 
-**Stratigraphy** establishes temporal relationships among deposits. The principle of superposition states that, in an undisturbed sequence, a lower layer was deposited before the layer above it.
+<details class="week04-feedback">
+<summary>Explanation for question 3 — Compare mobility with exchange</summary>
 
-```text
-YOUNGER
-──────── Layer 1
-──────── Layer 2
-──────── Layer 3
-──────── Layer 4
-OLDER
-```
+The production location of a vessel constrains object movement. The movement of potters or consumers requires further evidence.
 
-Real sites are complicated by pits, rebuilding, erosion, burrowing, and redeposition. Nevertheless, stratigraphy gave culture historians an empirical way to establish relative chronological order.
+</details>
 
-This remains a fundamental archaeological method.
+### 4. Test a cultural boundary
 
-# 12. Seriation: Ordering Assemblages
+**Hypothetical case.** Pottery forms change abruptly across a river, while stone-tool materials are shared on both sides. How would you tell whether the river marked a broad social boundary?
 
-**Seriation** arranges assemblages into a relative sequence according to patterned changes in artifact styles.
+<details class="week04-feedback">
+<summary>Example response for question 4 — Test a cultural boundary</summary>
 
-**Presence seriation** tracks when types appear and disappear.
+Map each trait separately, check that the contexts are contemporary, and compare other activities such as storage practices or access to raw materials. The river might mark a pottery distribution without organizing all other practices.
 
-**Frequency seriation** examines how common a type is. A simplified model assumes that a style appears, increases, peaks, declines, and disappears, producing a classic **battleship curve**.
+</details>
 
-```text
-        █
-       ███
-      █████
-     ███████
-      █████
-       ███
-        █
-```
+<details class="week04-feedback">
+<summary>Explanation for question 4 — Test a cultural boundary</summary>
 
-Seriation was especially important before absolute dating became widely available. It remains a relative method and works best when tested against independent chronological evidence.
+Boundaries are claims about selected relationships at particular scales. A sharp break in one trait leaves others open to inquiry.
 
-# 13. Absolute Dating Did Not Make Classification Obsolete
+</details>
 
-Radiocarbon dating, dendrochronology, and other absolute dating techniques transformed archaeology. They reduced dependence on culture-historical phases as the only chronological framework.
+### 5. Look for change at different rates
 
-But absolute dates do not eliminate classification. Archaeologists still decide what was sampled, what event the sample dates, whether it is associated with the target activity, which traits are being compared, and what chronological resolution matters.
+**Hypothetical case.** A new cooking vessel appears in one phase. House plans and burial practices change later. What does that sequence suggest about a single replacement event?
 
-High-resolution dating also makes it possible to test an old culture-historical assumption: that all traits assigned to one phase changed together. Often they did not.
+<details class="week04-feedback">
+<summary>Example response for question 5 — Look for change at different rates</summary>
 
-# 14. Migration, Diffusion, and Independent Invention
+Different timings weaken an explanation that predicts a synchronized replacement across practices, provided the chronological resolution can distinguish those changes.
 
-Culture historians commonly used three mechanisms to explain change.
+</details>
 
-**Migration** means movement of people, potentially carrying practices, technologies, styles, languages, and social relationships.
+<details class="week04-feedback">
+<summary>Explanation for question 5 — Look for change at different rates</summary>
 
-**Diffusion** means spread of practices, ideas, technologies, or styles through interaction without requiring wholesale population replacement.
+Dating uncertainty or uneven preservation could create apparent offsets. If the sequence holds, compare processes that can change particular practices on different schedules.
 
-**Independent invention** occurs when people develop a practice locally rather than acquiring it elsewhere.
+</details>
 
-Culture historians often privileged migration and diffusion because many assumed cultures were internally conservative.
+### 6. Read Urban and Schortman alongside Feinman and Neitzel
 
-```text
-OBSERVATION: new pottery style appears
-             ≠
-EXPLANATION: new people arrived
-```
+What is one job a culture-historical classification can still do, and what later inference needs its own evidence?
 
-Migration, diffusion, and independent invention are all real processes. The archaeological task is to determine which mechanism—or combination—best explains a particular case.
+<details class="week04-feedback">
+<summary>Example response for question 6 — Read Urban and Schortman alongside Feinman and Neitzel</summary>
 
-# 15. Why Change Was Often Explained from Outside
+A classification can help order and compare assemblages. A claim that a change in the assemblage represents an entire population arriving requires separate evidence about the scale, timing and process of change.
 
-If a culture is imagined as internally homogeneous and stable, substantial internal change becomes difficult to explain. Change therefore tends to arrive **from outside**.
+</details>
 
-This can obscure innovation, disagreement, household decisions, changing institutions, generational differences, gendered practices, craft learning, political negotiation, and unintended consequences.
+<details class="week04-feedback">
+<summary>Explanation for question 6 — Read Urban and Schortman alongside Feinman and Neitzel</summary>
 
-The critique is therefore not merely about labels. It concerns what kinds of **causal processes** archaeologists are prepared to see.
+Urban and Schortman show how stratigraphy can check a ceramic order. Feinman and Neitzel explain why that order cannot establish population replacement. Independently dated mobility evidence could bear on that second inference while still leaving the scale of movement open.
 
-# 16. Murray: Why Did Culture History Seem Plausible?
+</details>
 
-Tim Murray asks: **What makes an archaeological interpretation seem plausible?**
+### 7. Compare ancestry and archaeological context
 
-Culture history did not become dominant simply because archaeologists made a methodological mistake. Its categories made sense within nineteenth- and early twentieth-century intellectual and social worlds shaped by nation-states, debates about race and ethnicity, linguistic classification, biological taxonomy, nationalism, expanding museums, growing collections, and professionalization.
+**Hypothetical case.** A burial sample indicates a change in ancestry, while nearby household pottery shows continuity. Give one conclusion that fits both observations and identify a limit.
 
-Murray's deeper lesson is epistemological:
+<details class="week04-feedback">
+<summary>Example response for question 7 — Compare ancestry and archaeological context</summary>
 
-> **Disciplinary traditions shape which questions, categories, methods, and explanations initially appear reasonable.**
+The sampled burials are consistent with a demographic change alongside continuity in household pottery use. The inference about a wider population depends on how the burials were selected and how securely the two records overlap in time.
 
-Archaeologists should therefore examine both the evidence supporting an interpretation and the historical assumptions that made it seem natural.
+</details>
 
-# 17. Nationalism and the Archaeological Culture
+<details class="week04-feedback">
+<summary>Explanation for question 7 — Compare ancestry and archaeological context</summary>
 
-Trigger emphasizes the historical relationship between culture-historical archaeology and nationalism in Europe. Archaeology could provide nations with deep histories.
+Ancestry estimates and household practices measure different things. Their different trajectories can help investigate how mobility and local continuity occurred together.
 
-```text
-ARTIFACT DISTRIBUTION → ARCHAEOLOGICAL CULTURE → ANCIENT PEOPLE
-                   → ANCESTRAL TERRITORY → MODERN NATIONAL HISTORY
-```
+</details>
 
-A model equating material distributions with bounded ancestral peoples can be readily recruited into nationalist narratives.
+## Self-check
 
-This is why contemporary archaeology must distinguish carefully among archaeological similarity, social affiliation, ethnicity, language, ancestry, and political territory. They are not interchangeable variables.
+Describe a material change without naming its cause. Give two possible explanations and specify an observation that would help tell them apart.
 
-# 18. Diffusionism and Migrationism in Historical Context
+<details class="week04-feedback">
+<summary>Example response for the Week 4 self-check</summary>
 
-Trigger shows why diffusion and migration became attractive explanations in late nineteenth-century archaeology. As confidence in universal progress declined, many scholars increasingly imagined human groups as conservative. Similarities between regions therefore seemed likely to result from borrowing, movement, conquest, or replacement.
+A painted bowl form appears in later deposits at three sites. It could have arrived through trade or been copied by local potters. Clay sourcing and matching production waste could distinguish imported bowls from local production.
 
-At their extreme, **hyperdiffusionist** models proposed that major inventions originated in one civilization and spread across enormous distances.
+</details>
 
-Modern archaeology does not need to deny diffusion or migration to reject hyperdiffusionism.
+<details class="week04-feedback">
+<summary>Explanation for the Week 4 self-check</summary>
 
-> **Similarity establishes a pattern requiring explanation; it does not identify the mechanism that produced the similarity.**
+Evidence for local production would strengthen copying as a candidate. It would still leave open how potters acquired the design and whether knowledge, objects or people moved.
 
-# 19. Childe's Importance
+</details>
 
-V. Gordon Childe transformed archaeological classification into a historical geography of prehistoric Europe. His culture maps and chronological syntheses organized enormous bodies of evidence.
 
-His work illustrates both sides of Week 4.
 
-**Achievement:** scattered artifact collections became comparative regional histories.
+## References
 
-**Problem:** archaeological cultures could be interpreted as material expressions of peoples.
+**Required**
 
-Culture history should therefore not simply be dismissed as "bad archaeology." Its methods solved genuine problems; its inferential assumptions created new ones.
+- Urban, Patricia A., and Edward M. Schortman. 2019. Culture History. In *Archaeological Theory in Practice*, pp. 41–72. Routledge, Abingdon.
+- Feinman, Gary M., and Jill E. Neitzel. 2020. Excising Culture History from Contemporary Archaeology. *Journal of Anthropological Archaeology* 60:101230. [Publisher DOI](https://doi.org/10.1016/j.jaa.2020.101230).
 
-# 20. Culture History in Practice: The Naco Valley
+**Optional**
 
-Urban and Schortman's Naco Valley research provides the lecture's key case study.
+- Crellin, Rachel J., and Oliver J. T. Harris. 2020. Beyond Binaries: Interrogating Ancient DNA. *Archaeological Dialogues* 27(1):37–56. [Publisher DOI](https://doi.org/10.1017/S1380203820000082).
+- Murray, Tim. 2017. The Origins of Culture History in Prehistoric Archaeology: Rethinking Plausibility and Disciplinary Tradition. *World Archaeology* 49(2):187–197. [Publisher DOI](https://doi.org/10.1080/00438243.2016.1258325).
+- Trigger, Bruce G. 2006. Culture-Historical Archaeology. In *A History of Archaeological Thought*, 2nd ed., pp. 211–313. Cambridge University Press, New York.
 
-The Naco Valley in northwestern Honduras had often been conceptualized relative to the Maya lowlands. Once researchers mapped traits considered diagnostic of Maya culture, Southeast Mesoamerica could be described as a **boundary, border, frontier, or periphery**.
+## Takeaway
 
-Those words seem geographic. They are theoretical.
-
-Calling a region a **periphery** presupposes a **core**. Calling it a **boundary** presupposes meaningful entities on either side. Such terms shape what researchers expect to find.
-
-# 21. Theory Defined the Naco Valley as a Margin
-
-If the Maya lowlands are treated as the creative centre, similarities in the Naco Valley are easily explained as influence moving outward. Local innovation becomes less visible. Theory affects where archaeologists work, which comparisons they make, what they expect, what counts as surprising, and which explanations seem plausible.
-
-A region becomes "marginal" only in relation to a framework that has already decided where the centre is.
-
-# 22. 46,401 Artifacts: More Data Do Not Remove Theory
-
-The Naco Valley project surveyed about half of the valley floor, recorded 135 sites, excavated 19, and analyzed **46,401 artifacts**.
-
-The number matters because a large dataset can still be interpreted through a strong theoretical frame. Data do not classify themselves. Researchers decide where to survey, how to sample, how to define types, which variables to record, which chronology to use, and which comparisons matter.
-
-> **Evidence can constrain theory, but evidence is always encountered through methods, concepts, and expectations.**
-
-# 23. Expected Maya Influence Was Hard to Find
-
-The researchers expected strong Maya influence, especially during the Late Classic. La Sierra's ballcourt seemed consistent with this expectation. But much expected evidence was weak or absent: imported pottery was scarce; obsidian did not demonstrate the expected intensity of elite connections; distinctive lowland Maya caches, rich tombs, carved monuments, hieroglyphic inscriptions, and expected monumental arrangements were absent.
-
-A few observations fitting a model can receive disproportionate attention while absences are explained away.
-
-> **What evidence should make us revise the model?**
-
-This returns to Week 3's emphasis on testability.
-
-# 24. From Culture History to Processualism
-
-By the mid-twentieth century, critics asked whether building chronologies and cultural sequences was enough.
-
-| Culture History | Processual Archaeology |
-|---|---|
-| Culture = shared norms | Culture = adaptive system |
-| Description and space-time order | Explanation and hypothesis testing |
-| Historical particularism | Search for processes and regularities |
-| Migration and diffusion prominent | Function, ecology, systems, adaptation prominent |
-| Artifact style as cultural marker | Artifact variation may reflect function and behavior |
-
-This was a major shift in archaeological aims, but it did not erase every inherited assumption.
-
-# 25. Culture History Survived as Infrastructure
-
-Feinman and Neitzel's most important argument is that culture history did not simply disappear. It became **infrastructure**.
-
-Researchers might adopt processual, postprocessual, evolutionary, scientific, or network approaches while still beginning with inherited culture labels, period names, type sites, regional culture maps, and phase boundaries.
-
-Those categories determine which sites are grouped together and what counts as a transition. A rejected paradigm can survive as an invisible starting point.
-
-# 26. Five Discredited Assumptions
-
-The contemporary critique focuses on five assumptions:
-
-```text
-CULTURE HISTORY
-      ├── biological group = cultural group
-      ├── intragroup homogeneity
-      ├── discrete spatial boundaries
-      ├── primordialism
-      └── sudden / sequential / holistic change
-```
-
-# 27. Assumption 1: Biological Group = Cultural Group
-
-Cultural, biological, ethnic, linguistic, and material distributions do not necessarily coincide.
-
-A genetic cluster is not automatically an archaeological culture, ethnic identity, language community, or political unit. Likewise, a pottery style does not automatically identify ancestry.
-
-# 28. Assumption 2: Intragroup Homogeneity
-
-Ethnographic and archaeological research shows substantial internal variation according to age, gender, knowledge, occupation, wealth, status, power, household, personal history, and social network.
-
-The analytical question changes from "What did this culture believe?" to:
-
-> **Which people participated in which practices, under what circumstances, and with what degree of variation?**
-
-# 29. Assumption 3: Discrete Spatial Boundaries
-
-Different traits rarely produce identical maps.
-
-```text
-POTTERY STYLE     ███████████
-HOUSE FORM            ███████████
-BURIAL PRACTICE   ███████
-```
-
-A community may share pottery styles with one region, marriage networks with another, ritual practices with a third, and exchange connections across all three. A single culture boundary can erase these non-congruent relations.
-
-# 30. Assumption 4: Primordialism
-
-**Primordialism** treats identities as ancient, natural, enduring, and deeply rooted. In archaeology, a modern ethnic or national group may be projected backward as a stable historical entity.
-
-But identities can be constructed, situational, negotiated, overlapping, and historically changing. Continuity must be demonstrated rather than assumed.
-
-# 31. Assumption 5: Sudden, Sequential, Holistic Change
-
-Culture-historical charts divide time into boxes:
-
-```text
-PHASE A | PHASE B | PHASE C
-```
-
-This encourages the idea that traits remain stable inside each box and change together at boundaries. Fine-grained evidence often shows asynchronous change:
-
-```text
-pottery style      ───────╲________
-house form         ───────────╲____
-burial practice    ───╲____________
-exchange pattern   ─────────────╲__
-```
-
-Change can be continuous, reversible, asynchronous, and multiscalar.
-
-# 32. Why These Assumptions Matter
-
-These assumptions can minimize internal variation, diminish agency, privilege migration and replacement, hide overlapping networks, turn period boundaries into assumed historical ruptures, impede interdisciplinary comparison, and encourage genetic clusters to be mapped too easily onto cultural labels.
-
-> **Categories shape the historical processes we are able to recognize.**
-
-# 33. Ancient DNA: Powerful Evidence, Not a Neutral Arbiter
-
-Crellin and Harris use ancient DNA to expose the persistence of culture-historical reasoning.
-
-aDNA can contribute evidence about biological relatedness, ancestry, population movement, biological sex, kinship, and health. Their critique is not that aDNA is undesirable. It is that **genetic evidence also requires theory**.
-
-A genetic cluster is produced through sampling, statistical modeling, comparison, and analytical decisions. It does not arrive already labelled as a prehistoric people.
-
-# 34. From "Pots = People" to "Genes = People"
-
-Culture history risked:
-
-```text
-MATERIAL CLUSTER = CULTURAL GROUP
-```
-
-Some archaeogenetic interpretations risk:
-
-```text
-GENETIC CLUSTER = CULTURAL GROUP
-```
-
-Crellin and Harris identify three recurring tendencies in some large-scale narratives: identity treated as fixed; identities treated as mutually exclusive; and major change explained mainly through migration or diffusion.
-
-```text
-GENETIC CHANGE ≠ CULTURAL REPLACEMENT ≠ EXPLANATION OF HISTORICAL CHANGE
-```
-
-Migration itself is a historical process requiring explanation.
-
-# 35. Identity Is Multiple
-
-A person may simultaneously participate in identities and relationships involving kinship, residence, language, occupation, gender, age, ritual, political affiliation, ancestry, craft community, and local or regional networks.
-
-These dimensions need not coincide. A person does not have to fit neatly into one archaeological box.
-
-# 36. Beyond the Nature/Culture Binary
-
-Crellin and Harris criticize a hierarchy that treats DNA as nature and objective science while material culture is treated as culture and interpretation.
-
-Both DNA and artifacts require sampling, classification, measurement, modeling, contextualization, and interpretation. One form of evidence should not automatically become the neutral standard against which all others are judged.
-
-# 37. Contradictory Evidence Can Be Productive
-
-Suppose genetic evidence suggests substantial mobility, pottery traditions show strong local continuity, burial practices change rapidly, and settlement patterns remain stable.
-
-Instead of asking which evidence identifies the "real" group, ask:
-
-> **What historical processes could produce this non-congruence?**
-
-Contradiction can reveal that different social and biological processes operated at different scales.
-
-# 38. From Type Sites to Social Fields
-
-The lecture contrasts two analytical frames.
-
-| Older categorical frame | Relational/process frame |
-|---|---|
-| type site | specific observations |
-| type person | individuals and households |
-| bounded culture | overlapping networks |
-| homogeneous people | internal variability |
-| period boxes | variable tempos |
-| fixed identity | changing affiliations |
-| external replacement | multiple social mechanisms |
-
-The point is not to abandon all categories. It is to prevent categories from doing explanatory work they have not earned.
-
-# 39. Networks as an Alternative
-
-Feinman and Neitzel propose **network logic** as one alternative to bounded culture units.
-
-Different ties—exchange, kinship, craft learning, ritual, migration, political alliance, information, marriage—can connect different people. Networks can be overlapping, nested, permeable, unequal, temporary, and multiscalar.
-
-This often represents social life better than a map divided into discrete culture blocks.
-
-# 40. Dynamic Social Fields
-
-A **dynamic social field** emphasizes interaction rather than a bounded cultural container.
-
-Instead of asking "Where does Culture A end and Culture B begin?", ask:
-
-- Where is a pottery style most frequent?
-- Which households use it?
-- Which other practices coincide with it?
-- Which networks connect those households?
-- Does its distribution change through time?
-- Which institutions sustain the pattern?
-- Which people cross the apparent boundary?
-
-This preserves spatial analysis without assuming that every distribution maps a people.
-
-# 41. Specific Traits Instead of Total Cultures
-
-Rather than saying "Culture A expanded," ask whether a pottery style expanded, architectural forms spread at the same time, burial practices changed, raw-material networks shifted, biological ancestry changed, or settlement organization changed.
-
-Breaking a "culture" into separate dimensions allows archaeological evidence to reveal non-congruent histories.
-
-# 42. Fine-Grained Chronology
-
-A phase boundary may compress decades or centuries of uneven change into one line.
-
-Fine-grained dating allows archaeologists to examine tempo, sequence, overlap, persistence, interruption, and reversal.
-
-The question becomes not simply "When did Phase B begin?" but:
-
-> **Which variables changed first, which changed later, and what relationships among those changes can be demonstrated?**
-
-# 43. Agency, Collective Action, and Social Mechanisms
-
-Past people were not passive carriers of cultures. They made decisions about whom to interact with, marry, imitate, reject, where to move, what institutions to support, how to cooperate, and which identities to emphasize.
-
-This connects Week 4 back to Week 3. Instead of using a culture label as an explanation, archaeologists should identify **social mechanisms** capable of generating the observed pattern.
-
-# 44. Feinman: From Categories to Variation and Process
-
-Feinman's later work extends the critique to **categorical thinking** more generally: dividing complex historical variation into fixed boxes and then treating the boxes as causes.
-
-A process-oriented approach emphasizes variation, relational mechanisms, multiscalar comparison, networks, contingent pathways, and variable outcomes.
-
-The goal is not less analytical structure. It is **better structure**.
-
-# 45. Shennan: Do Not Throw Away Historical Transmission
-
-A supplementary perspective from Stephen Shennan warns against swinging too far in the opposite direction. Culture history raised a legitimate question: **How are practices transmitted through time?**
-
-Transmission can be:
-
-- **vertical** — parent to child;
-- **horizontal** — peer to peer;
-- **oblique** — older non-parental individual to younger learner;
-- one-to-one;
-- one-to-many.
-
-Historical continuity matters. The mistake of classical culture history was not recognizing transmission; it was reducing change largely to simple migration and diffusion among coherent peoples.
-
-# 46. Population Movement Can Matter Without Culture-Historical Replacement
-
-Population dynamics genuinely affect cultural history. People move, expand, contract, intermarry, and sometimes disappear. Practices can spread or decline with them.
-
-But this does not justify:
-
-```text
-new artifact style = new people
-```
-
-A richer model is:
-
-```text
-population dynamics + cultural transmission + selection / drift
-+ interaction networks + local innovation
-                    ↓
-             material patterning
-```
-
-Migration should be treated as a process to investigate, not a default explanation.
-
-# 47. Brinkmann and Arponen: Why Does "Archaeological Culture" Persist?
-
-A useful supplementary reading asks why the archaeological culture concept survives decades of criticism.
-
-Brinkmann and Arponen identify three "pillars":
-
-1. **ethnocentric, romanticist, and nationalist**;
-2. **cultural evolutionary**;
-3. **epistemological / culturalist**.
-
-They also identify persistent intuitions concerning location, groups, transfer, belief and meaning, and material culture.
-
-Their contribution explains why rejecting nationalism does not automatically eliminate the culture concept. Some intuitions supporting it remain useful. Assumptions therefore need to be examined **module by module**.
-
-# 48. What Should We Keep?
-
-Week 4 does **not** argue that archaeology should abandon classification, typology, stratigraphy, seriation, chronology, spatial analysis, historical transmission, migration, diffusion, or carefully used archaeological labels.
-
-What should be rejected is the automatic equation:
-
-```text
-ANALYTICAL CATEGORY = SOCIAL ENTITY
-```
-
-A classification can organize evidence without being a literal map of past identity.
-
-# 49. Ten Questions to Ask of Any Archaeological Culture
-
-1. How was the category constructed?
-2. Which traits define it?
-3. Do those traits have the same spatial distribution?
-4. Do they change at the same time?
-5. How much internal variation exists?
-6. What social identity is being inferred?
-7. Is biological ancestry being equated with culture?
-8. Are migration and replacement assumed or demonstrated?
-9. What evidence falls outside the category?
-10. Would a network or trait-based analysis reveal something different?
-
-# 50. Worked Example: A New Pottery Style Appears
-
-Imagine a new decorated pottery style appears around 1200 BCE.
-
-A culture-historical interpretation might be: **a new people entered the region**.
-
-But several hypotheses are possible.
-
-### A. Migration
-People carrying the pottery tradition moved into the region.
-
-**Expectation:** mobility evidence, changing ancestry, new settlement patterns, or imported manufacturing traditions.
-
-### B. Diffusion
-Local potters adopted a neighboring style.
-
-**Expectation:** continuity in local production technology alongside changing decoration.
-
-### C. Exchange
-The vessels were imported.
-
-**Expectation:** compositional evidence identifying non-local clay or temper.
-
-### D. Local innovation
-Local potters developed the style.
-
-**Expectation:** gradual experimentation within local production sequences.
-
-### E. Social signaling
-A subset of households adopted the style to mark affiliation or status.
-
-**Expectation:** patterned distribution by household, burial, activity, or social context.
-
-The appearance of the style is the **observation**. Migration is only one possible **explanation**.
-
-# 51. Worked Example: Culture Boundary or Overlapping Networks?
-
-Imagine Region X and Region Y.
-
-Pottery style A is common in X but also appears in western Y. Burial practice B occurs across both. House form C stops sharply at the border. Obsidian exchange crosses the entire region.
-
-A culture map might draw one boundary.
-
-A network approach asks why each practice has a different distribution.
-
-The non-congruence may reveal different mechanisms: craft learning, marriage, ritual affiliation, political jurisdiction, and exchange.
-
-> **Different material distributions may map different relationships.**
-
-# 52. Guided Practice
-
-## Exercise A: Observation or interpretation?
-
-For each statement, identify whether it is primarily an observation or interpretation.
-
-1. Painted pottery increases from 12% to 48% between two dated intervals.
-2. A new ethnic group entered the valley.
-3. House form A occurs mostly east of the river.
-4. The river marked a cultural boundary.
-5. Genetic ancestry changes substantially after 2500 BCE.
-
-Then identify what additional evidence would be needed for the interpretive claims.
-
-## Exercise B: Decompose the culture
-
-Choose one named archaeological culture. Instead of treating it as one entity, list separately:
-
-- ceramics;
-- architecture;
-- burial practices;
-- settlement patterns;
-- raw materials;
-- subsistence;
-- biological ancestry;
-- mobility.
-
-Do their spatial and temporal patterns actually coincide?
-
-## Exercise C: Find the hidden assumption
-
-Consider: "The sudden appearance of Style B demonstrates the arrival of the B people."
-
-Which of Feinman and Neitzel's five assumptions are present?
-
-## Exercise D: Reframe a boundary
-
-Take a culture map with a sharp boundary. Rewrite the research question using network language rather than culture-area language.
-
-# 53. Reading Guide: Urban and Schortman
-
-Focus on:
-
-- what culture history was designed to accomplish;
-- the normative concept of culture;
-- archaeological cultures and culture areas;
-- traits and types;
-- space-time systematics;
-- typology;
-- stratigraphy;
-- presence and frequency seriation;
-- migration, diffusion, and independent invention;
-- the Naco Valley case;
-- how expectations shaped the interpretation of Maya influence.
-
-**Question:** How can the same theoretical framework help archaeologists organize evidence while also limiting what they are prepared to see?
-
-# 54. Reading Guide: Feinman and Neitzel (2020)
-
-This reading provides the main contemporary critique.
-
-Focus on:
-
-- why culture history survived after its formal rejection;
-- the five assumptions: biological-cultural equivalence, homogeneity, boundedness, primordialism, and sudden collective change;
-- empirical evidence against those assumptions;
-- the consequences of treating culture-historical units as real groups;
-- alternatives based on specific traits, agency, networks, and finer chronologies.
-
-**Question:** What exactly should be "excised" from culture history, and what archaeological work still needs to be preserved?
-
-# 55. Reading Guide: Crellin and Harris (2020)
-
-Focus on:
-
-- the power and limitations of ancient DNA;
-- culture-historical assumptions in some large-scale aDNA narratives;
-- fixed and exclusionary identity;
-- migration as an event requiring explanation;
-- nature/culture binaries;
-- assemblage thinking and post-humanism;
-- the value of allowing different forms of evidence to remain non-congruent.
-
-**Question:** Why does more technically powerful evidence not eliminate the need for archaeological theory?
-
-# 56. Reading Guide: Murray (2017)
-
-Focus on:
-
-- **plausibility**;
-- disciplinary tradition;
-- context of discovery versus context of justification;
-- nineteenth-century conditions that made culture-historical arguments convincing;
-- Montelius and Boyd Dawkins;
-- how inherited concepts can persist because they seem intuitively natural.
-
-**Question:** Why should archaeologists study the history of their own concepts rather than judging older theories only by current standards?
-
-# 57. Reading Guide: Trigger (2006)
-
-Focus on:
-
-- nationalism and ethnicity;
-- growing awareness of geographic variation;
-- diffusionism and migrationism;
-- Ratzel and Boas;
-- Kossinna;
-- Childe;
-- archaeological cultures;
-- the historical relationship between material distributions and ideas about peoples.
-
-**Question:** How did wider social and political circumstances help make archaeological culture a persuasive explanatory concept?
-
-# 58. Reading Guide: Feinman and Neitzel (2025)
-
-Use this reading primarily for its continuation of the Week 4 conceptual argument.
-
-Focus on:
-
-- the interpretive disconnect between increasingly sophisticated data and inherited categorical frameworks;
-- persistence of homogeneity, boundedness, and stepwise change;
-- question-driven comparison;
-- network perspectives;
-- fine-grained temporal analysis;
-- recurrent processes rather than rigid cultural boxes.
-
-**Question:** Why do better technologies require equally sophisticated conceptual frameworks?
-
-# 59. Core Concepts
-
-| Concept | Working definition |
-|---|---|
-| **Culture history** | Archaeological approach emphasizing classification and ordering of material remains in space and time |
-| **Historical particularism** | View that cultures have distinctive histories rather than positions on one universal developmental ladder |
-| **Normative culture** | Model of culture as shared learned norms guiding behavior |
-| **Archaeological culture** | Recurring material-trait complex defined in a particular spatial and temporal range |
-| **Trait** | Selected characteristic of an artifact, practice, or material pattern |
-| **Type** | Analytical category grouping artifacts sharing selected attributes |
-| **Typology** | System for classifying artifacts into types |
-| **Assemblage** | Associated collection of archaeological materials |
-| **Component** | Local site manifestation of a phase |
-| **Phase** | Archaeological unit restricted in space and time |
-| **Culture area** | Broad region defined by recurring cultural/material similarities |
-| **Space-time systematics** | Organization of archaeological evidence by spatial and chronological patterning |
-| **Stratigraphy** | Analysis of depositional relationships to establish sequence |
-| **Superposition** | Principle that undisturbed lower layers are generally earlier than layers above |
-| **Seriation** | Relative dating by ordering patterned artifact variation |
-| **Presence seriation** | Ordering based on appearance/disappearance of types |
-| **Frequency seriation** | Ordering based on changing proportions of types |
-| **Migration** | Movement of people |
-| **Diffusion** | Spread of ideas, practices, technologies, or objects through interaction |
-| **Independent invention** | Local development of a practice without borrowing it |
-| **Pots = people** | Shorthand for treating material clusters as direct proxies for human groups |
-| **Primordialism** | Treating social identities as natural, ancient, fixed, and enduring |
-| **Intragroup homogeneity** | Assumption that members of a group share largely uniform culture |
-| **Discrete boundaries** | Assumption that social/cultural groups have sharp spatial limits |
-| **Theory-ladenness** | Recognition that observation and classification are shaped by concepts and expectations |
-| **Social network** | Pattern of relationships linking individuals, households, institutions, or communities |
-| **Dynamic social field** | Relational social space with overlapping and changing interactions rather than fixed boundaries |
-| **aDNA** | Ancient DNA recovered from past biological remains |
-| **Non-congruence** | Situation in which different evidence types have different spatial or temporal distributions |
-| **Cultural transmission** | Processes through which practices or information are learned and passed among people |
-
-# 60. Week 4 Checklist
-
-Before moving on, can you explain:
-
-- why culture history became necessary as archaeology confronted deep time?
-- the difference between cultural evolutionism and historical particularism?
-- what a normative concept of culture is?
-- what Childe meant by an archaeological culture?
-- why "pots = people" is an inferential shortcut?
-- what space-time systematics does?
-- the differences among trait, type, assemblage, component, phase, and culture area?
-- why typology is a purposeful simplification?
-- stratigraphy and superposition?
-- presence and frequency seriation?
-- migration, diffusion, and independent invention?
-- why material change does not identify its own cause?
-- Murray's concept of plausibility and disciplinary tradition?
-- Trigger's account of nationalism, diffusionism, and culture history?
-- how the Naco Valley case demonstrates theory-ladenness?
-- why large datasets do not remove theoretical framing?
-- how processual archaeology challenged culture history?
-- why culture history nevertheless survived as infrastructure?
-- Feinman and Neitzel's five discredited assumptions?
-- why different material traits may have non-congruent distributions?
-- what primordialism means?
-- why period boxes can distort temporal process?
-- why aDNA does not automatically identify cultural groups?
-- Crellin and Harris's critique of the nature/culture binary?
-- why contradictory evidence can be productive?
-- how networks and dynamic social fields differ from bounded culture units?
-- why specific traits and fine-grained chronology can reveal processes hidden by culture labels?
-- why cultural transmission and migration remain legitimate research topics?
-- why rejecting classical culture history does not require rejecting all classification?
-
-# 61. Key Takeaways
-
-1. **Culture history made prehistory legible.** It transformed dispersed material remains into chronological and geographic sequences.
-2. **Its methodological achievements remain fundamental.** Typology, stratigraphy, seriation, classification, and spatial comparison are not obsolete.
-3. **The normative concept of culture linked shared ideas to recurring material forms.**
-4. **An archaeological culture is first an analytical pattern, not automatically a people.**
-5. **"Pots = people" compresses several inferential steps into one shortcut.**
-6. **Space, time, and form provide archaeological order but do not by themselves establish social identity.**
-7. **Types simplify variation for a purpose.**
-8. **Variation can be evidence rather than noise.**
-9. **Migration, diffusion, and independent invention are hypotheses about mechanisms, not automatic readings of artifact change.**
-10. **Culture history often externalized change because it imagined cultures as internally stable.**
-11. **Murray shows that disciplinary traditions shape what explanations appear plausible.**
-12. **Trigger shows that culture history developed within historical contexts of nationalism, ethnicity, and changing ideas about human creativity.**
-13. **The Naco Valley case demonstrates that theory shapes research expectations as well as interpretations.**
-14. **More data do not make archaeological analysis theory-free.**
-15. **Processual archaeology changed archaeology's explanatory ambitions but did not eliminate all inherited culture-historical assumptions.**
-16. **Culture history survived as disciplinary infrastructure.**
-17. **Feinman and Neitzel identify five persistent assumptions: biological-cultural equivalence, homogeneity, boundedness, primordialism, and sudden sequential change.**
-18. **Different traits often have different spatial boundaries and temporal histories.**
-19. **Ancient DNA is powerful evidence but not a neutral label-maker for prehistoric peoples.**
-20. **Genetic ancestry, archaeological culture, ethnicity, language, and political identity are analytically distinct.**
-21. **Identity can be multiple, overlapping, situational, and changing.**
-22. **Contradictory evidence can reveal historical complexity rather than analytical failure.**
-23. **Networks and social fields model relations without requiring fixed cultural containers.**
-24. **Fine-grained chronology allows archaeologists to study variable tempos instead of assuming holistic phase transitions.**
-25. **Specific trait histories can be more informative than totalizing culture labels.**
-26. **Agency, collective action, and social mechanisms redirect explanation toward processes involving real people and institutions.**
-27. **Cultural transmission remains important without requiring bounded cultures.**
-28. **Migration remains important without requiring wholesale culture replacement.**
-29. **The goal is not to abandon analytical structure but to build better structures whose assumptions are empirically defensible.**
-30. **Keep the chronology. Question the culture.**
-
-# 62. Bringing the Week Together
-
-The intellectual architecture of Week 4 can be represented as a transformation:
-
-```text
-                    CULTURE HISTORY
-                         │
-                         ▼
-            CLASSIFY MATERIAL VARIATION
-                         │
-                         ▼
-             BUILD SPACE-TIME ORDER
-                         │
-                         ▼
-           DEFINE ARCHAEOLOGICAL CULTURES
-                         │
-              ┌──────────┴──────────┐
-              ▼                     ▼
-      METHOD REMAINS USEFUL   SOCIAL EQUATION QUESTIONED
-              │                     │
-              ▼                     ▼
- chronology / typology       homogeneity / boundedness /
- stratigraphy / seriation    primordialism / replacement
-              │                     │
-              └──────────┬──────────┘
-                         ▼
-             CONTEMPORARY REFRAMING
-                         │
-                         ▼
-      traits + precise dates + variation + networks
-         + agency + social mechanisms + comparison
-```
-
-Culture history should therefore neither be celebrated uncritically nor dismissed as an embarrassing intellectual relic.
-
-It gave archaeology much of the methodological infrastructure needed to transform material remains into history. But the very success of that infrastructure allowed some assumptions to become difficult to see.
-
-The contemporary task is to separate the **ordering work** from the **categorical fiction**.
-
-Archaeologists still need chronology. They still need classifications. They still need to map distributions and identify recurring patterns. But the categories used to organize evidence should remain hypotheses and analytical tools rather than automatically becoming peoples, identities, or causal explanations.
-
-The deepest lesson is methodological:
-
-> **A category is useful when it helps us see a pattern. It becomes dangerous when we forget that we made it.**
-
-# References
-
-Crellin, R. J., & Harris, O. J. T. (2020). Beyond binaries: Interrogating ancient DNA. *Archaeological Dialogues, 27*, 37–56.
-
-Feinman, G. M. (2023). Reconceptualizing archaeological perspectives on long-term political change. *Annual Review of Anthropology, 52*, 347–364.
-
-Feinman, G. M., & Neitzel, J. E. (2020). Excising culture history from contemporary archaeology. *Journal of Anthropological Archaeology, 60*, 101230.
-
-Feinman, G. M., & Neitzel, J. E. (2023). The social dynamics of settling down. *Journal of Anthropological Archaeology, 69*, 101468.
-
-Feinman, G. M., & Neitzel, J. E. (2025). The future of humanity's past: U.S. archaeology confronts a research hinge point.
-
-Murray, T. (2017). The origins of culture history in prehistoric archaeology: Rethinking plausibility and disciplinary tradition. *World Archaeology, 49*(2), 187–197.
-
-Shennan, S. (2000). Population, culture history, and the dynamics of culture change. *Current Anthropology, 41*(5), 811–835.
-
-Trigger, B. G. (2006). Culture-historical archaeology. In *A History of Archaeological Thought* (2nd ed.). Cambridge University Press.
-
-Urban, P., & Schortman, E. (2019). Culture history. In *Archaeological Theory in Practice*. Routledge.
-
-## Supplementary Reading
-
-Brinkmann, J., & Arponen, V. P. J. (2025). Tackling an old dilemma anew: A reflective modular approach for analysing the concept of archaeological cultures in European prehistoric archaeology. *Germania, 102*, 1–30.
-
-# One-Sentence Summary
-
-**Culture history gave archaeology the methods to order prehistory in space and time, but contemporary archaeology must preserve those methods while refusing to treat analytical categories as automatically homogeneous, bounded, biological, or primordial human groups.**
+Use classification to describe a pattern, independent chronology to test an order, and evidence specific to each mechanism to explain the change. A distribution shows where a form occurs. Sourcing and chronology can establish whether objects moved. Claims about people and identity require their own evidence.
