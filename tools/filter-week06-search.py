@@ -31,8 +31,8 @@ route = 'weeks/week06.html'
 output = Path('docs')
 parser = FeedbackText()
 parser.feed((output / route).read_text())
-if len(parser.panels) != 8 or not all(parser.panels):
-    raise SystemExit('Expected eight rendered Week 6 feedback panels')
+if len(parser.panels) != 16 or not all(parser.panels):
+    raise SystemExit('Expected sixteen rendered Week 6 feedback panels')
 index = output / 'search.json'
 entries = json.loads(index.read_text())
 week_entries = [entry for entry in entries if urlsplit(entry['href']).path == route]

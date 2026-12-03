@@ -217,6 +217,78 @@ The two checks operate at different levels. Evaluate the warrant by looking for 
 
 </details>
 
+### 4. Check whether an analogy travels
+
+**Hypothetical case.** In a documented potting community, perforated vessels are used for steaming. A similar vessel comes from an excavated house, but its clay, hole placement, and location in the house differ. Name one comparison that would strengthen the analogy and one observation that would weaken it.
+
+<details class="week06-feedback">
+<summary>Example response for the perforated-vessel analogy</summary>
+
+I would test whether a replica with the excavated vessel's hole placement and clay can sit securely over a boiling pot and let steam reach the food. The analogy would weaken if the archaeological vessel carried use traces that matched repeated cold straining and differed from those on the steaming replicas under comparable conditions.
+
+</details>
+
+<details class="week06-feedback">
+<summary>Explanation for the perforated-vessel analogy</summary>
+
+Similar form gives you a candidate use. The comparison tests whether the relevant properties carry over to the target case. Steaming and straining can both be plausible, and the same vessel could have served both functions at different times.
+
+</details>
+
+### 5. Change the foil
+
+**Hypothetical case.** A courtyard was resurfaced three times. First ask why it was resurfaced rather than left unrepaired. Then ask why it was resurfaced more often than a neighbouring courtyard. What evidence would help answer the second question that the first question alone would not require?
+
+<details class="week06-feedback">
+<summary>Example response for the courtyard foils</summary>
+
+Evidence of worn surfaces beneath repairs would help explain why people resurfaced the courtyard. To explain the difference between courtyards, I would compare traffic patterns and surface materials at both, and check that they were used for comparable periods. An intensively used entrance could explain faster wear in one courtyard if exposure to runoff and other conditions were similar.
+
+</details>
+
+<details class="week06-feedback">
+<summary>Explanation for the courtyard foils</summary>
+
+Changing the foil changes what the explanation must account for. A maintenance practice shared by both courtyards can help explain why repairs occurred. Explaining their different repair frequencies calls for evidence that bears on the difference, including whether both repair sequences survived equally well.
+
+</details>
+
+### 6. Compare a simple model with a richer one
+
+**Hypothetical case.** At sites farther from a stone source, flakes made from that stone are less common. One model explains the decline through transport and discard. A second also assumes that people preferentially carried the stone to seasonal aggregation sites. Both models fit the overall decline about equally well. What would make the additional assumption worth keeping?
+
+<details class="week06-feedback">
+<summary>Example response for comparing the stone-distribution models</summary>
+
+The richer model would gain support if sites independently identified as seasonal aggregation places contained more of the stone than comparable sites at similar distances, after accounting for access routes, occupation duration, and recovery. I would look for that pattern at sites used to evaluate the prediction rather than relying on the sites that suggested it.
+
+</details>
+
+<details class="week06-feedback">
+<summary>Explanation for comparing the stone-distribution models</summary>
+
+The overall decline gives little basis for choosing between the models. A prediction about differences among sites at similar distances makes the additional assumption testable. Even a successful prediction supports the richer account provisionally because other processes can also produce unusually high concentrations.
+
+</details>
+
+### 7. Qualify a claim without losing its point
+
+**Hypothetical case.** Excavators find the same distinctive pottery recipe at two neighbouring settlements. One report concludes that potters moved between the settlements. Rewrite the conclusion to match the evidence and propose one observation that would raise your confidence in pottery production at both places.
+
+<details class="week06-feedback">
+<summary>Example response for the shared pottery recipe</summary>
+
+The vessels document a shared pottery recipe. Exchange of finished pots, learning across settlements, and movement of potters could each help explain that pattern. Misfired vessels matching the recipe in secure workshop deposits at both sites would strengthen the case that people made the pottery in both places.
+
+</details>
+
+<details class="week06-feedback">
+<summary>Explanation for the shared pottery recipe</summary>
+
+Production waste would help distinguish local manufacture from the circulation of finished pots. Inferring that potters themselves moved would require further evidence because people can learn a recipe locally or through contact across settlements.
+
+</details>
+
 ## Weekly reflection preparation
 
 Use the [Assignments page](../assignments/index.qmd) and [syllabus](../syllabus.qmd) for official instructions. Both pathways begin by reading and framing a critical question, and end with verification, reflection and discussion.
