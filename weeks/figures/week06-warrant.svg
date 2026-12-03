@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 355" role="img" aria-labelledby="title description"><title id="title">From wear to a qualified claim</title><desc id="description">The warrant links the observation to the claim. Backing supports the warrant and a rival weakens it.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#475A6E"/></marker></defs>
+<rect width="520" height="355" rx="10" fill="#FAF9F5"/>
+<path d="M168 175 H186" fill="none" stroke="#475A6E" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M332 175 H350" fill="none" stroke="#475A6E" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M260 92 V133" fill="none" stroke="#475A6E" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M260 263 V218" fill="none" stroke="#475A6E" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="24" y="143" width="144" height="81" rx="6" fill="#E8F0FA" stroke="#245AA0"/>
+<text x="96.0" y="166" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#245AA0">Observation</text>
+<text x="96.0" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Abrasion at the</text>
+<text x="96.0" y="206" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">bowl’s inner base</text>
+<rect x="188" y="135" width="144" height="81" rx="6" fill="#DFEFEB" stroke="#006A66"/>
+<text x="260.0" y="158" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#006A66">Warrant</text>
+<text x="260.0" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Spindle contact</text>
+<text x="260.0" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">fits this wear</text>
+<rect x="352" y="135" width="144" height="81" rx="6" fill="#E8F0FA" stroke="#245AA0"/>
+<text x="424.0" y="158" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#245AA0">Qualified claim</text>
+<text x="424.0" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Possible use</text>
+<text x="424.0" y="198" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">as spindle tool</text>
+<rect x="164" y="27" width="192" height="65" rx="6" fill="#DFEFEB" stroke="#006A66"/>
+<text x="260.0" y="50" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#006A66">Backing</text>
+<text x="260.0" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Comparative wear tests</text>
+<rect x="149" y="263" width="222" height="65" rx="6" fill="#F7E8CF" stroke="#854600"/>
+<text x="260.0" y="286" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#854600">Rebuttal</text>
+<text x="260.0" y="308" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Other uses can leave wear</text>
+</svg>

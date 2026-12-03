@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 355" role="img" aria-labelledby="title description"><title id="title">One trace, two histories</title><desc id="description">Different depositional sequences would change the relative support for the two candidate explanations.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#475A6E"/></marker></defs>
+<rect width="520" height="355" rx="10" fill="#FAF9F5"/>
+<path d="M260 82 V100 H134 V118" fill="none" stroke="#475A6E" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M260 82 V100 H386 V118" fill="none" stroke="#475A6E" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M134 183 V213" fill="none" stroke="#475A6E" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M386 183 V213" fill="none" stroke="#475A6E" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M134 277 V291 H230 V300" fill="none" stroke="#475A6E" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M386 277 V291 H290 V300" fill="none" stroke="#475A6E" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="136" y="19" width="248" height="63" rx="6" fill="#DFEFEB" stroke="#006A66"/>
+<text x="260.0" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#006A66">Shared observation</text>
+<text x="260.0" y="64" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Concentration of serving vessels</text>
+<rect x="24" y="120" width="220" height="63" rx="6" fill="#E8F0FA" stroke="#245AA0"/>
+<text x="134.0" y="143" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#245AA0">Candidate A</text>
+<text x="134.0" y="165" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Episodic deposition</text>
+<rect x="276" y="120" width="220" height="63" rx="6" fill="#E8F0FA" stroke="#245AA0"/>
+<text x="386.0" y="143" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#245AA0">Candidate B</text>
+<text x="386.0" y="165" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Gradual discard</text>
+<rect x="24" y="215" width="220" height="62" rx="6" fill="#F7E8CF" stroke="#854600"/>
+<text x="134.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#854600">Look for</text>
+<text x="134.0" y="260" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Distinct event deposits</text>
+<rect x="276" y="215" width="220" height="62" rx="6" fill="#F7E8CF" stroke="#854600"/>
+<text x="386.0" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#854600">Look for</text>
+<text x="386.0" y="260" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Long sequence of refuse</text>
+<rect x="84" y="302" width="352" height="50" rx="6" fill="#DFEFEB" stroke="#006A66"/>
+<text x="260.0" y="325" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#006A66">Compare timing by phase</text>
+<text x="260.0" y="347" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#15263B">Test scale and participation separately</text>
+</svg>

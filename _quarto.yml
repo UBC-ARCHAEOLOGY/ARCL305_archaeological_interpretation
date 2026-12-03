@@ -2,6 +2,7 @@ project:
   type: website
   output-dir: docs
   execute-dir: project
+  post-render: python3 tools/filter-week06-search.py
 
   render:
     - index.qmd
