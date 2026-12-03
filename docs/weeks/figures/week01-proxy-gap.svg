@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 390" width="440" height="390" role="img" aria-labelledby="title description">
+<title id="title">What can a pottery classifier learn?</title><desc id="description">The model receives photos and labels. Variation in vessel shape or photographic background could drive its predictions. Test it on independent photos.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#475A6E"/></marker></defs>
+<rect width="440" height="390" fill="#FAF9F5" rx="9"/>
+<g fill="none" stroke="#475A6E" stroke-width="2" marker-end="url(#arrow)">
+<path d="M220 75V100"/>
+<path d="M220 164V186H112V205"/>
+<path d="M220 186H328V205"/>
+<path d="M112 269V287H183V305"/>
+<path d="M328 269V287H257V305"/>
+</g>
+<rect x="53" y="14" width="334" height="61" rx="6" fill="#E8F0FA" stroke="#245AA0"/>
+<text x="220.0" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#245AA0">Physical collection</text>
+<text x="220.0" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#15263B">Vessels have shape and surface detail</text>
+<rect x="53" y="103" width="334" height="61" rx="6" fill="#E8F0FA" stroke="#245AA0"/>
+<text x="220.0" y="127" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#245AA0">Model input</text>
+<text x="220.0" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#15263B">Photos and catalogue labels</text>
+<rect x="14" y="208" width="196" height="61" rx="6" fill="#DFEFEB" stroke="#006A66"/>
+<text x="112.0" y="232" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#006A66">Relevant cue</text>
+<text x="112.0" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#15263B">Vessel form</text>
+<rect x="230" y="208" width="196" height="61" rx="6" fill="#F7E8CF" stroke="#854600"/>
+<text x="328.0" y="232" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#854600">Incidental cue</text>
+<text x="328.0" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#15263B">Photo background</text>
+<rect x="39" y="308" width="362" height="69" rx="6" fill="#DFEFEB" stroke="#006A66"/>
+<text x="220.0" y="332" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#006A66">Test under new conditions</text>
+<text x="220.0" y="356" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#15263B">Use independently labelled photos</text>
+</svg>
