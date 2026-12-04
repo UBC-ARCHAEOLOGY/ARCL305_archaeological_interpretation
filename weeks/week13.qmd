@@ -1,28 +1,293 @@
 ---
 title: "Week 13 — Collaborative and Indigenous Archaeologies"
 toc: true
+toc-depth: 3
+back-to-top-navigation: false
 ---
+
+<style>
+.week13-feedback {
+  border: 1px solid #9aaaba;
+  border-radius: .35rem;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+}
+.week13-feedback > summary {
+  color: #153a60;
+  cursor: pointer;
+  font-weight: 600;
+}
+.week13-feedback > summary:focus-visible {
+  outline: 2px solid #245aa0;
+  outline-offset: .2rem;
+}
+.week13-feedback > p {
+  margin: .6rem 0 .25rem;
+}
+</style>
 
 ## Overview
 
-Study guide forthcoming.
+An excavation can date an occupation. A community may also ask what happened to a place, why it matters now, and who should care for the materials brought out of the ground. **How does archaeology change when Indigenous partners help decide what to ask, what counts as knowledge, and how it can be shared?**
 
-## Key Questions
+By the end, you should be able to distinguish two ways of broadening archaeological knowledge, trace who shaped decisions at each stage of a project, and explain what those decisions change about the evidence, its interpretation, and its stewardship.
 
-Content forthcoming.
+See the [lecture index](../lecture-notes/index.qmd#week-13-collaborative-and-indigenous-archaeologies) for lecture availability.
 
-## Key Concepts
+## Part I. Separate two routes to broader archaeological knowledge
 
-Content forthcoming.
+Cipolla (2025:1–4) distinguishes two movements with overlapping histories. The **collaborative-Indigenous turn** asks who sets the purposes of archaeology, participates in its work, and makes decisions over knowledge and heritage. The **ontological turn** asks whether familiar categories such as person, object, and place fit the ways people understand and live in the world. One can change a project’s governance while leaving its analytical categories largely intact. The two can also work together. Cipolla (2025:7) argues that rethinking categories cannot replace making room for new voices, and that differences may remain unresolved. If partners describe a site as a living place with obligations attached to it, their account may change both the research question and the methods used to investigate it.
 
-## Required Readings
+![Compare the two columns. Give one change in what could count as evidence and one change in who could decide how it is used. Week 13 lecture, slide 3 (text excerpt), with Cipolla (2025:1–4). [Open full-size excerpt](figures/week13-slide-3.png).](figures/week13-slide-3.png){fig-alt="Two columns distinguish ideas and categories from people and authority. Both can broaden archaeological knowledge."}
 
-See the [course syllabus](../syllabus.qmd).
+![Compare the four labels. Which would describe a public presentation after the work is finished? Which would require partners to shape decisions earlier? Week 13 lecture, slide 4 (text excerpt), with Cipolla (2025:1–3). [Open full-size excerpt](figures/week13-slide-4.png).](figures/week13-slide-4.png){fig-alt="The slide distinguishes Indigenous archaeologies, collaboration, community-based research, and outreach."}
 
-## Lecture Materials
+In Cipolla’s Mohegan example (2025:2), a Tribal research program shaped field training, research priorities, and publication review. The case gives you something concrete to look for. Find the decision that moved and identify who could make it. The presence of Indigenous participants at a dig is only one part of that evidence.
 
-Lecture materials forthcoming.
+## Part II. Take different accounts seriously and evaluate claims
 
-## Weekly Reflection
+**Methodological relativism** begins by understanding practices and statements in their own settings. **Epistemological relativism** asks how standards of knowledge and justification vary. A **moral or ethical** question asks how judgments should be grounded. Establishing whose categories you have used can change what you look for. Material contexts still constrain claims about when or how an activity occurred, and living partners can challenge a proposed interpretation or refuse to share particular knowledge (Cipolla 2025:4–7).
 
-See [Assignments](../assignments/index.qmd).
+![Pick one heading. How would your recording form change if it asked about relationships among people, places, and beings as well as about objects? Week 13 lecture, slide 6 (text excerpt), with Cipolla (2025:3–4). [Open full-size excerpt](figures/week13-slide-6.png).](figures/week13-slide-6.png){fig-alt="The slide asks how categories of persons, things, and relations affect what archaeologists investigate."}
+
+![Compare the kinds of evidence available through dialogue and through material investigation. What could each contribute to a question about the history of a place? Week 13 lecture, slide 7 (text excerpt), with Cipolla (2025:5–7). [Open full-size excerpt](figures/week13-slide-7.png).](figures/week13-slide-7.png){fig-alt="Living interlocutors can respond, decline, or correct. Material contexts provide traces that constrain historical inferences."}
+
+![Sort these questions among the three headings. How should a story be heard? What justifies a claim? Who can give permission to share it? Week 13 lecture, slide 9, with Cipolla (2025:4). [Open full-size slide](figures/week13-slide-9.png).](figures/week13-slide-9.png){fig-alt="Three columns distinguish starting with context, examining justification, and grounding ethical judgments."}
+
+Lawres, O’Connell, and Sanger (2026:64–66, §3.6.3) discuss how relatedness and circularity inform their interpretation of alignments in South Florida’s Belle Glade earthworks. If a survey recorded each earthwork separately, what relations among earthworks and celestial events could it miss? In their introduction to the oral traditions handbook, Martindale and colleagues (2025) place oral traditions within archaeological practice on their own terms. In “Oral Tradition” they compare Tsimshian oral histories that name people, places, and events pertinent to rights and title with Nuu-chah-nulth narratives that emphasize teachings. Before recording an account, ask who can tell it, how it should be interpreted, and who determines the conditions of sharing. Keep those questions tied to the particular people and protocols involved.
+
+## Part III. Follow decisions through a project
+
+![Choose one of the three columns. Name a record, such as a research agreement or a meeting decision, that would establish whether authority changed. Week 13 lecture, slide 11, with Cipolla (2025:6–7). [Open full-size slide](figures/week13-slide-11.png).](figures/week13-slide-11.png){fig-alt="Three questions concern who sets priorities, which institutions sustain obligations, and who benefits."}
+
+Follow a question into field methods, interpretation, and stewardship. At each stage ask what the decision changed. Angelbeck and Schaepe (2026:6–7, fig. 1) discuss the return of Stone T’xwelátse to the Stó:lō and describe archaeology as **grounding** in relationships with communities, heritage, and place. The account of return asks what happens when priorities arise from ongoing responsibilities to an ancestral figure. What would count as success if strengthening a continuing relationship with a place were a project goal? Anderson and Atalay (2023:675–677) describe how the Ziibiwing Center and Native Nations pressed the University of Michigan to change its repatriation procedures following a unilateral determination. What did the institution have to learn about how decisions should be made, and who directed that learning?
+
+## Part IV. Worked case · Research in Mosetén territory
+
+### An agenda takes shape
+
+Asunción de Quiquibey is a Mosetén community in the Pilón Lajas Indigenous Territory and Biosphere Reserve on the eastern bank of the Beni River in Bolivia. The authors situate the project amid histories of mission settlement, colonial expansion, and continuing pressures on Indigenous territory. Earlier archaeological visits in 2006 and 2008 left a partial record. The 2006 materials were lost after the river destroyed the shelter where they were stored, and the article identifies a later publication of the 2008 ceramics (Jaimes Betancourt et al. 2026:16–17, 26). These conditions matter when you compare what outside researchers recorded with what residents wanted the work to address.
+
+![Locate the mission period and present-day Pilón Lajas. Why would documenting an ancestral place matter to a community managing its territory today? Week 13 lecture, slide 15, with Jaimes Betancourt et al. (2026:16–17). [Open full-size slide](figures/week13-slide-15.png).](figures/week13-slide-15.png){fig-alt="A lecture timeline sets mission and colonial pressures alongside Pilón Lajas’s contemporary role in territorial defence."}
+
+Representatives from 23 Mosetén and Tsimane’ communities participated in consultations in Rurrenabaque in 2020. The Tsimane’–Mosetén Regional Council (CRTM) emphasized territorial management, protection of significant places, and the possibility of community tourism. Project approval followed in March 2022. Among the goals the partners set were to strengthen community research capacity, protect material and immaterial heritage, and communicate results subject to prior community consent. Approval to undertake research still left decisions about specific places, materials, and outputs to be made (pp. 18–20).
+
+![Find the interval between consultation and excavation. Which decisions had to be made before the team opened an excavation? Week 13 lecture, slide 14 (text excerpt), with Jaimes Betancourt et al. (2026:18–20, 26, 30). [Open full-size excerpt](figures/week13-slide-14.png).](figures/week13-slide-14.png){fig-alt="Timeline distinguishes earlier visits, territorial consultation, project approval, excavation, and completed analyses."}
+
+![Compare territorial management and communication of results. What could a team document for local purposes while leaving its public circulation subject to a separate decision? Week 13 lecture, slide 17, with Jaimes Betancourt et al. (2026:19–20). [Open full-size slide](figures/week13-slide-17.png).](figures/week13-slide-17.png){fig-alt="The shared objectives link protection, training, territorial management, and communication with prior community consent."}
+
+### Community research roles shaped fieldwork
+
+Local organizations selected researchers. Those selected requested direct agreements through the CRTM. The CRTM then managed funds and paid researchers against reports to the organization. Researchers helped choose questions and methods and worked with communities and organizations to decide what, where, when, and why to document. Selection worked through authorities and an assembly protocol. The authors also discuss the effects of literacy, Spanish-language skills, ties to authorities, and family responsibilities on access to those roles. A proposed gender balance was not achieved. Who has access to a paid research role matters when evaluating whose knowledge a project can draw on (pp. 20–23).
+
+![Inspect who paid researchers and who received their reports. What do they tell you about accountability? What additional evidence would show influence over a particular field decision? Week 13 lecture, slide 20 (text excerpt), with Jaimes Betancourt et al. (2026:20–22). [Open full-size excerpt](figures/week13-slide-20.png).](figures/week13-slide-20.png){fig-alt="The slide distinguishes the community researcher role, selection conditions, and payment through the CRTM."}
+
+![Pick a factor in one column. What change in how a project is organized might broaden access without assuming everybody has the same goals? Week 13 lecture, slide 21, with Jaimes Betancourt et al. (2026:20–23). [Open full-size slide](figures/week13-slide-21.png).](figures/week13-slide-21.png){fig-alt="Selection, language, and responsibilities of time and care affect who can take part."}
+
+![Compare the opening workshop with the later field and ethics training. Which skills needed repeated application, and where did consent become part of the method? Week 13 lecture, slide 24, with Jaimes Betancourt et al. (2026:23–25). [Open full-size slide](figures/week13-slide-24.png).](figures/week13-slide-24.png){fig-alt="The sequence runs from a June 2022 workshop through documentation, research ethics, ethnography, and 2023 field training."}
+
+Training included an opening workshop with 22 participants, later documentation and field activities, and ethics work on consent for interviews and photography. Territorial assemblies with local authorities (*corregidores*) selected sites, and community researchers coordinated what to document with communities and organizations. In 2020 the CRTM called for further excavation to protect erosion-threatened funerary contexts at Chañes Jinak (Arroyo Seco). The team intervened in 2023. It included CRTM researchers Clemente and Ogan Caimani from Asunción de Quiquibey, community researcher Franz Beyuma from OCITB, Waiwai archaeologist Jaime Xamen Waiwai, and archaeologists Carla Jaimes Betancourt, Grobert Huanca, and Lesly García (p. 26). Residents and local authorities used a printed LiDAR map in discussions about where to work and supported a prior local account of an old riverbed under the current settlement. The depiction of landforms bears on that account. It does not date when people occupied the site (pp. 23–28).
+
+![Locate the community researchers, Indigenous archaeologist, university archaeologists, and weekly work groups. Whose role helps explain the choice of where to intervene, and where would you look for the decision? Week 13 lecture, slide 26, with Jaimes Betancourt et al. (2026:26–28). [Open full-size slide](figures/week13-slide-26.png).](figures/week13-slide-26.png){fig-alt="The team included Clemente and Ogan Caimani, Franz Beyuma, Jaime Xamen Waiwai, university archaeologists, and locally selected work groups."}
+
+![Compare the need to respond to erosion with the use of LiDAR. How did each affect the decision about fieldwork? Week 13 lecture, slide 27 (text excerpt), with Jaimes Betancourt et al. (2026:26–27). [Open full-size excerpt](figures/week13-slide-27.png).](figures/week13-slide-27.png){fig-alt="Erosion and exposed contexts created urgency. LiDAR supported discussion and a local account of a former riverbed."}
+
+![Match one research question to the evidence it requires. Then identify a separate decision about what can leave the territory. Week 13 lecture, slide 28, with Jaimes Betancourt et al. (2026:27–28). [Open full-size slide](figures/week13-slide-28.png).](figures/week13-slide-28.png){fig-alt="The lecture pairs the question of when and how people lived there with conditions on temporary transfer for analyses."}
+
+![Put the two occupation dates in order. What does the gap leave open about the people whose activities created the deposits? Week 13 lecture, slide 29 (text excerpt), with Jaimes Betancourt et al. (2026:28). [Open full-size excerpt](figures/week13-slide-29.png).](figures/week13-slide-29.png){fig-alt="Text excerpt records two occupations around 100 CE and 1000 CE and lists broad classes of finds."}
+
+Residents asked about past inhabitants’ lives, origins, and health, as well as how long the place had been occupied. Some of these questions could only be answered in part. The authors report occupations around **100 CE and 1000 CE**. The chronology supports activity at two widely separated times. It cannot resolve continuity or establish the relationship between those residents and people living there now. Weekly work groups selected by the local authority shared paid opportunities and required repeated training. Daily observation and conversation produced contextual knowledge, while longer interviews were harder to fit into eight weeks of excavation (pp. 26–30).
+
+### Negotiate methods, custody, and return
+
+A water shortage made the water demands of washing ceramics and flotation a live issue. The authors describe a proposal to move these tasks to the river to avoid drawing on the spring supplying the community. Some residents associated the scarcity with excavation. The article documents their concern, along with fires and dry conditions. It does not isolate a physical cause for the shortage. The proposal shows how a community concern can change the design of archaeological work even while the cause remains uncertain (p. 30).
+
+Local discussions also addressed whether materials could leave the territory. Ogan Caimani mediated a disagreement over temporary transfer for analysis. The agreement reported by the authors limited what could be transferred, required respect for ancestral remains, and provided for reburial after analysis. The community specifically requested radiocarbon dating. Analyses in La Paz finished in 2024. The team delivered a report, returned materials, and carried out reburial. The article separately describes **Jeyes Aka** (Grandmother’s House), a museum planned to display archaeological and contemporary Mosetén materials. The authors report that the community designated land and committed labour and security. Treat the museum as a plan and the return and reburial as completed actions (pp. 28–31).
+
+![Trace the steps after analysis. Which documented actions show that the excavation carried obligations beyond producing dates? Week 13 lecture, slide 34 (text excerpt), with Jaimes Betancourt et al. (2026:30). [Open full-size excerpt](figures/week13-slide-34.png).](figures/week13-slide-34.png){fig-alt="The sequence links completed analyses, delivery of the report, return of materials, and reburial."}
+
+![Compare what the proposed museum would display with what was returned for reburial. Why would the two follow different stewardship decisions? Week 13 lecture, slide 35 (text excerpt), with Jaimes Betancourt et al. (2026:30–31). [Open full-size excerpt](figures/week13-slide-35.png).](figures/week13-slide-35.png){fig-alt="Text excerpt names Jeyes Aka as a planned museum for archaeological and contemporary Mosetén materials."}
+
+| Stage | Documented decision and participants | Effect or remaining question |
+|---|---|---|
+| Agenda (2020–22) | Representatives and CRTM raised territorial priorities. Partners agreed objectives. | Territorial protection and permission to communicate entered the design. Check permission for each later output. |
+| Staffing and training (2022–23) | Authorities selected community researchers. CRTM managed direct agreements. | A route for reporting and influence took shape. Entry to that role still depended on qualifications and availability. |
+| Fieldwork (2023) | Community researchers, authorities, residents and the team worked through site and field choices. The local authority selected weekly groups. | The project addressed erosion and local questions. Participation broadened through shifts, while time limited some interviews. |
+| Analysis and return (2023–24 and after) | Ogan Caimani helped negotiate limited transfer and reburial. The project delivered the report and returned materials. | The analysis produced a chronology under agreed conditions. A museum remained a plan. |
+
+## Part V. Explain what changes when authority and knowledge change
+
+Using Cipolla’s distinction, look first for a **change in practice**. The negotiating role of CRTM, locally selected work groups, and limits on temporary transfer made a difference to who planned, worked, and retained custody. Then look for a **change in knowledge**. LiDAR was read through a prior local account of the river landscape. A chronology answered questions about earlier occupation. The authors (p. 31) also describe sites as living spaces where residents relate past and present. These observations support several ways of knowing more about the place. The published study leaves room for differences among residents and across communities (Jaimes Betancourt et al. 2026:26–33).
+
+![Compare the roles of chronology and living relations in the slide. Which question can the reported dates answer? Which requires a different kind of evidence or dialogue? Week 13 lecture, slide 36, with Jaimes Betancourt et al. (2026:31–33). [Open full-size slide](figures/week13-slide-36.png).](figures/week13-slide-36.png){fig-alt="Living sites and relations between past and present appear alongside academic chronology, which addresses separate questions."}
+
+As a comparison from the additional packet, Gupta and colleagues (2023, section on the CARE Principles) discuss Indigenous data governance in Canadian archaeology using **Collective Benefit, Authority to Control, Responsibility, and Ethics**. Use those headings to ask who can give permission to share an image or site record. The Mosetén project’s own agreement on prior consent is the relevant evidence for this case.
+
+## Prepare for the Weekly Reflection
+
+Check the [Weekly Reflection instructions](../assignments/index.qmd). For Pathway A, read the assigned work and identify a question that remains open. Use an AI tool to explore it, then verify any claims and references against the sources, reflect on what changed in your understanding, and bring your question to discussion. Follow the assignment’s one-page, single-spaced format and include the principal prompt and note on what the tool contributed. Use a focused question in your own words. Share only material you are authorized to share.
+
+For Pathway B, begin with a question and choose two published interpretations you want to compare. Locate both original sources, identify the evidence and assumptions each relies on, and develop your own assessment of where they agree, differ, or address different questions. Bring a point you want to discuss to class. Use one topic from this guide as a starting point and make the comparison yourself.
+
+## Critical reading and interpretation practice
+
+### 1. Identify two changes in a research plan
+
+A project invites an Indigenous council to choose the research question. In discussion, members also ask the team to document relationships with a place that the original plan classified as an artifact scatter. Which change concerns authority? Which concerns categories?
+
+<details class="week13-feedback">
+<summary>Example response for question 1 — Identify two changes in a research plan</summary>
+
+The council’s role in choosing the question changes who directs the work. Documenting relationships with a place also changes what the survey treats as significant and what it records.
+
+</details>
+
+<details class="week13-feedback">
+<summary>Explanation for question 1 — Identify two changes in a research plan</summary>
+
+Collaborative and ontological changes can occur together. Look for separate evidence of a decision-making role and of a change in the categories used to study the place.
+
+</details>
+
+### 2. Distinguish outreach from shared decisions
+
+A team distributes its report in a village after completing an excavation. Compare this with one documented decision in Mosetén territory. What extra evidence would show the village shaped the first project?
+
+<details class="week13-feedback">
+<summary>Example response for question 2 — Distinguish outreach from shared decisions</summary>
+
+Report distribution shows outreach. In the Mosetén case community researchers sought direct agreements through the CRTM, which managed payment against reports. For the village project I would look for a record that local authorities or residents shaped a question, method or condition of release.
+
+</details>
+
+<details class="week13-feedback">
+<summary>Explanation for question 2 — Distinguish outreach from shared decisions</summary>
+
+Use evidence that identifies the decision and who made it. A useful report can be part of a collaborative project, and the way it was shared alone cannot establish who directed the work.
+
+</details>
+
+### 3. Evaluate the LiDAR comparison
+
+What claim did the LiDAR map support at Asunción de Quiquibey? What separate claim required excavation evidence?
+
+<details class="week13-feedback">
+<summary>Example response for question 3 — Evaluate the LiDAR comparison</summary>
+
+The mapped landforms supported residents’ account that the present settlement lay on an old riverbed. Dating earlier occupations required evidence tied to archaeological deposits.
+
+</details>
+
+<details class="week13-feedback">
+<summary>Explanation for question 3 — Evaluate the LiDAR comparison</summary>
+
+The evidence has different scales. A map can show a landform. Dated archaeological contexts support chronology, while interpreting relationships to former occupants calls for additional evidence and dialogue.
+
+</details>
+
+### 4. Trace two consequences of weekly work groups
+
+How did the weekly rotation affect who worked and how the excavation was carried out? Name one thing the account leaves unresolved.
+
+<details class="week13-feedback">
+<summary>Example response for question 4 — Trace two consequences of weekly work groups</summary>
+
+The local authority selected successive groups, distributing paid opportunities. New groups needed instruction, so training recurred during the project. The rotation alone cannot tell us whether everyone who wanted to participate could do so.
+
+</details>
+
+<details class="week13-feedback">
+<summary>Explanation for question 4 — Trace two consequences of weekly work groups</summary>
+
+Staffing decisions influence both access and field method. Evaluate who took part and what the plan required rather than treating the number of workers as a measure of control.
+
+</details>
+
+### 5. Separate a concern from a causal finding
+
+During a water shortage, residents worried that excavation was drawing down their supply. What changed or was proposed, and what would it take to determine the cause?
+
+<details class="week13-feedback">
+<summary>Example response for question 5 — Separate a concern from a causal finding</summary>
+
+The team considered using river water for washing and flotation. To evaluate the cause I would compare spring flow, rainfall, and water withdrawals before and during the shortage.
+
+</details>
+
+<details class="week13-feedback">
+<summary>Explanation for question 5 — Separate a concern from a causal finding</summary>
+
+A practical response can address the risk while evidence about causation is still incomplete. The article records the concern and proposal and does not isolate the cause.
+
+</details>
+
+### 6. Compare authority over analysis and sharing
+
+What did the temporary transfer agreement make possible in the Mosetén case? In a hypothetical follow-up, can the team treat the agreement as permission to share a digital record?
+
+<details class="week13-feedback">
+<summary>Example response for question 6 — Compare authority over analysis and sharing</summary>
+
+It allowed specific analysis followed by return and reburial under locally negotiated conditions. Sharing a digital record would require checking the separate rules for that record and asking who can authorize circulation.
+
+</details>
+
+<details class="week13-feedback">
+<summary>Explanation for question 6 — Compare authority over analysis and sharing</summary>
+
+Temporary custody for one purpose and permission to circulate records are distinct. The stated goal of prior community consent for communication is relevant to any new proposed output.
+
+</details>
+
+### 7. Assess a claim about past and present
+
+A report states that two dated occupations establish direct descent between ancient occupants and current residents. Rewrite the claim at a level that the published chronology supports. Identify another question you would pursue and with whom.
+
+<details class="week13-feedback">
+<summary>Example response for question 7 — Assess a claim about past and present</summary>
+
+The dating supports occupations at two separated times. I would ask interested local knowledge holders, under their protocols, how relationships to the place are understood today and look for dated contexts to see whether there is evidence of activity between the two occupations.
+
+</details>
+
+<details class="week13-feedback">
+<summary>Explanation for question 7 — Assess a claim about past and present</summary>
+
+Chronology describes the timing of sampled deposits. Genealogy, continuity of activity, and present responsibilities to a place are distinct claims with different evidence requirements.
+
+</details>
+
+## Self-check
+
+Choose one Mosetén project decision. Name who helped shape it, one effect on the work, and one claim the published evidence leaves open.
+
+<details class="week13-feedback">
+<summary>Example response for the Week 13 self-check — Trace a project decision</summary>
+
+Ogan Caimani helped negotiate temporary transfer. The agreement allowed specific analyses with return and reburial. The account does not establish that the arrangements authorize any later study or sharing.
+
+</details>
+
+<details class="week13-feedback">
+<summary>Explanation for the Week 13 self-check — Trace a project decision</summary>
+
+Tracing a decision connects people and authority to a concrete result. Keep the claim within the documented purpose, participants, and conditions of that decision.
+
+</details>
+
+
+## Required readings
+
+- Cipolla, Craig N. 2025. [Archaeology’s Epistemological Breadth: Collaborative-Indigenous and Ontological Turns in Historical Perspective](https://go.exlibris.link/B7HYFBRT). *Journal of Anthropological Archaeology* 79:101715.
+- Jaimes Betancourt, Carla, Patricia Ayala, and Lesly Garcia. 2026. [Collaborative Archaeology in the Indigenous Territory of the Mosetén, Beni–Bolivia](https://go.exlibris.link/NzZWPQhb). *Archaeologies* 22:13–38.
+
+## Optional readings
+
+- Anderson, Jane, and Sonya Atalay. 2023. [Repatriation as Pedagogy](https://go.exlibris.link/9BPpWKFS). *Current Anthropology* 64(6):670–691.
+- Angelbeck, Bill, and David M. Schaepe. 2026. [Archaeology as Grounding: Decentring, Detaching and Decolonizing in the Service of Communities](https://go.exlibris.link/gzbrx4Ds). *Ethnographisch-Archäologische Zeitschrift* 59(3):e1730.
+- Lawres, Nathan, Delaney O’Connell, and Matthew Sanger. 2026. [*Incorporating Native American Philosophies and Ontologies in Archaeological Practice*](https://go.exlibris.link/x8d2m6gt). Cambridge University Press.
+- Martindale, Andrew, Margaret Bruchac, Kisha Supernant, and George Nicholas. 2025. [The Speaking Past: Positioning Oral Traditions in Archaeological Practice](https://go.exlibris.link/8rlVZ3Tm). In *The Oxford Handbook of Indigenous Oral Traditions and Archaeology*. Oxford University Press.
+
+### Supplementary reading
+
+- Gupta, Neha, and colleagues. 2023. *The CARE Principles and the Reuse, Sharing, and Curation of Indigenous Data in Canadian Archaeology*. See the section on the CARE Principles.
