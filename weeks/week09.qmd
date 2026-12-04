@@ -1,28 +1,273 @@
 ---
 title: "Week 9 — Mobility, Migration, and Networks"
 toc: true
+toc-depth: 3
+back-to-top-navigation: false
 ---
+
+<style>
+.week09-feedback {
+  border: 1px solid #9aaaba;
+  border-radius: .35rem;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+}
+.week09-feedback > summary {
+  color: #153a60;
+  cursor: pointer;
+  font-weight: 600;
+}
+.week09-feedback > summary:focus-visible {
+  outline: 2px solid #245aa0;
+  outline-offset: .2rem;
+}
+.week09-feedback > p {
+  margin: .6rem 0 .25rem;
+}
+</style>
 
 ## Overview
 
-Study guide forthcoming.
+**How can archaeologists tell what moved, who moved, and how movement changed relationships?** A non-local object, a non-local childhood isotope signature, and a boundary on a network map support different claims. This week starts with exchange, moves through migration and colonial encounters, and uses a regional network study to show how the scale of analysis changes what we see.
 
-## Key Questions
+By the end, you should be able to distinguish movement from settlement, test competing explanations for a shared material pattern, and explain what a detected network community represents.
 
-Content forthcoming.
+## Part I. Follow the object through exchange
 
-## Key Concepts
+The lecture introduces reciprocity, redistribution, and market exchange as ways goods can circulate (*Culture Contact and Networks 2*, slides 5–14). Each puts a different relationship at the centre of the explanation. Reciprocal gifts can create obligations between partners. Redistribution involves collection and subsequent allocation by a centre. Market exchange involves transactions in which prices can be negotiated. A settlement can participate in several arrangements at once. To evaluate redistribution, for example, look for collection and allocation as well as a concentration of goods.
 
-Content forthcoming.
+![Follow one material from its proposed source to the Uluburun wreck. What would you need to establish where it changed hands? Renfrew and Bahn (2020:375, fig. 9.32), reproduced in both PowerPoint decks, slide 16. [Open full-size map](figures/week09-uluburun.jpg). The lines are a reconstruction.](figures/week09-uluburun.jpg){fig-alt="Eastern Mediterranean map marking the Uluburun wreck, proposed routes, and materials linked to places around and beyond the Mediterranean."}
 
-## Required Readings
+Characterization compares an artefact’s composition with reference samples. A convincing match makes a claim about a material’s origin. Between that origin and the findspot, the material could have passed through several hands, been reworked, or travelled with someone who carried it for personal use. A source assignment provides endpoints for investigating those possibilities.
 
-See the [course syllabus](../syllabus.qmd).
+![Compare the two fitted distance-decay patterns. The filled circles represent major centres and the open circles represent minor centres. Consider why their obsidian densities differ at comparable distances. Sidrys (1977), as reproduced in Renfrew and Bahn (2020:379, fig. 9.41) and in both PowerPoint decks, slide 19. [Open full-size plot](figures/week09-obsidian.jpg).](figures/week09-obsidian.jpg){fig-alt="Logarithmic plot of Maya obsidian density against distance from source. Both fitted lines slope downward, with the line for major centres higher than the line for minor centres."}
 
-## Lecture Materials
+In the lecture’s Maya obsidian example, distance accounts for part of the distribution. The difference between major and minor centres also gives us a question about access. The plotted density measures the mass of obsidian per volume of excavated soil. Preferential access is one explanation. Different activities, including blade manufacture or discard at major centres, could also raise density. Before choosing, check that the samples cover comparable periods, deposits, and kinds of activity. Then ask whether independent sourcing and workshop evidence support the same interpretation.
 
-Lecture materials forthcoming.
+![Start with the sourced material in the first box. Compare direct exchange with transfer through intermediaries. What would a dated workshop assemblage or a concentration of similar cargo at a port add to the comparison? *Culture Contact and Networks 2*, slide 20. [Open full-size slide](figures/week09-lecture2-20.png).](figures/week09-lecture2-20.png){fig-alt="Four linked boxes move from a non-local material and its spatial distribution to possible mechanisms, additional evidence, and the best-supported interpretation. The same observed distribution can fit several mechanisms."}
 
-## Weekly Reflection
+## Part II. From mobility to migration
 
-See [Assignments](../assignments/index.qmd).
+Mobility includes visits, seasonal travel, and trips to obtain materials. Migration involves a change in where people live. It can reorganize relationships at the origin as well as the destination. New alliances, teaching ties, or dependencies can also emerge through contact without a change of residence. Högberg and colleagues treat migration as movement involving settlement for some duration. They draw on southern Scandinavian research from the first half of the third millennium BCE to develop questions about who moves, what relationships persist, and how movement affects people differently. Use their Table 7 to choose the dimensions relevant to your case. For instance, a burial sample can help investigate childhood residence, while comparing households through time can address what changed after settlement. These questions require evidence at different scales.
+
+The supplementary *Culture Contact, Migration, and Networks* deck (slides 17–24) warns against two shortcuts. An **ad hoc** explanation assumes in advance that migration did or did not happen. A **post hoc** explanation attaches the label to a pattern without specifying a process. A more testable question asks whether a pattern is consistent with chain migration through earlier ties, return or onward movement, or gradual shifts over several generations. State the time interval before calling a change abrupt. A two-century comparison can compress the different experiences of several generations.
+
+| Observation | First inference to evaluate | Additional evidence for a migration claim |
+|---|---|---|
+| A vessel was made with non-local clay. | Material or a finished object moved. | Independent evidence for changed residence and the timing of its relationship to production. |
+| Childhood tooth enamel falls outside a well-characterized local strontium range. | Childhood exposure was likely different from the local baseline. | Plausible source ranges, burial context, and evidence bearing on residence and duration. |
+| Ancestry proportions differ between dated samples. | The sampled populations differ in biological ancestry under the model used. | Sampling, kinship, chronology, and evidence that separates movement by particular people from longer-term demographic change. |
+| A technique appears on locally made pottery. | Someone reproduced a sequence of skilled actions locally. | Evidence that distinguishes teaching across communities, local innovation, and the arrival of makers. |
+
+Suppose an imported vessel occurs in a burial with a non-local enamel result. This pairing makes a connection worth testing. The vessel may have circulated separately from the person, and the isotopic range may match several places. A stronger case would connect well-dated evidence of residence with repeated patterns across households or generations and make clear whose mobility was sampled.
+
+## Part III. Contact, power, and the formation of identities
+
+The lecture compares models of unequal core–periphery relations with interactions among independent polities (*Culture Contact and Networks 2*, slides 22–27), then turns to colonial encounters (deck 2, slides 30–43). Start with the homeland, an implanted settlement, and nearby Indigenous communities. Examine each relationship separately. Some settlers may depend on nearby producers even while officials seek control over land or labour. Exchange, coercion, and the negotiation of identity can coexist.
+
+![Choose one relationship and propose an archaeological observation that would help test it. For example, to test control over labour, compare where people worked, who could enter those spaces, and where goods went. Reconstructed teaching diagram based on *Culture Contact and Networks 2*, slide 31. [Open full-size diagram](figures/week09-colonial-relations.svg).](figures/week09-colonial-relations.svg){fig-alt="A triangle links the colonial homeland, an implanted settlement, and Indigenous communities. Example questions concern oversight, diplomacy, and access to land and labour."}
+
+Each corner represents people with potentially different interests. A connection between places can combine trade, alliance, and coercion, and its direction and strength can change. Stein’s comparative approach asks how much control the homeland exercised and how local communities shaped the settlement (deck 2, slides 33–37). Goldstein’s (2015) Tiwanaku comparison brings this into focus. His case for pluralism draws on multiple patterns of practice, including differences within regions linked to Tiwanaku. For an archaeological test, ask whether variation in household practices follows the same pattern as variation in public material culture.
+
+![Compare what each model requires. If an implanted settlement maintains homeland ties but makes its own decisions about land and labour, what evidence would distinguish continued ties from direct control? *Culture Contact and Networks 2*, slide 34. [Open full-size slide](figures/week09-lecture2-34.png).](figures/week09-lecture2-34.png){fig-alt="Finley’s narrower model foregrounds conquest and metropole domination. Stein’s broader archaeological model treats homeland connections as relevant and leaves the degree of control open to investigation."}
+
+The second deck distinguishes four perspectives (slides 38–43). **Transculturation** directs attention to transformation through sustained contact under potentially unequal conditions. **Creolization** asks how new cultural forms emerge through contact. **Ethnogenesis** concerns the formation or redefinition of a recognized ethnic collectivity. **Hybridization** concerns the recombination of practices or forms. A mixed pottery form might support a claim about recombination. A claim about ethnogenesis needs evidence that people sustained or recognized a new collective distinction.
+
+![Compare the caution under ethnogenesis with the caution under hybridization. If a vessel combines two manufacturing traditions, what additional evidence would support a claim that a new group came to be recognized? *Culture Contact and Networks 2*, slide 43. [Open full-size slide](figures/week09-lecture2-43.png).](figures/week09-lecture2-43.png){fig-alt="Four columns distinguish transculturation, creolization, ethnogenesis and hybridization. Each includes a caution. An argument for ethnogenesis needs evidence of identification, while hybridization concerns recombined forms and practices."}
+
+Jong-Haines and Riggs (2025) question the categories that place migrants and hosts on opposite sides and expect either cultural persistence or change. Ask which practices persisted, for whom, and in which settings. A household might retain familiar cooking techniques while participating in local ritual or learning a new style of decoration. The differences across practices are evidence to explain.
+
+Jennings (2025) uses Wari to ask how far objects, people, and ideas circulated relative to the reach of political authority. Apply that distinction to a Wari-style object outside the heartland. Local manufacture and adoption would support a different interpretation from repeated evidence of centrally organized production and administration. Consider which evidence could distinguish an expansive cultural horizon from direct rule in a particular locality.
+
+## Part IV. Worked case — Ceramic similarity in the Southwest and Mexican Northwest
+
+Peeples and Bischoff (2023, sections 3–5) analyze settlements in nine 50-year intervals from 1000 to 1449 CE. For each interval they estimate ceramic ware proportions at settlements. A node is a settlement. An undirected edge is weighted by a rescaled Brainerd–Robinson similarity score between 0 and 1. With two wares, for example, samples split 80:20 and 70:30 would score 0.90. That number describes the samples rather than a probability that two specific people met. A strong tie might reflect exchange, the movement of people, shared learning, or participation in the same production and distribution system. Brughmans and Peeples (2023, chapter 3) provide a way into this distinction by asking how observations become relational data.
+
+![Use the graph at left to identify a node and an edge. In the ceramic study, the dot stands for a settlement and the line is weighted by similarity. What would change if an edge instead recorded a documented shipment? Newman (2010, fig. 6.1), reproduced in *Culture Contact and Networks*, slide 49 (PDF p. 45). [Open full-size slide](figures/week09-lecture1-49.png).](figures/week09-lecture1-49.png){fig-alt="Two example graphs label vertices and edges. The simple graph at left illustrates points and links between them. The graph at right illustrates repeated links and self-links as alternative ways of representing relationships."}
+
+1. **Build the network.** Compare ceramic proportions between pairs of settlements in the same interval. This produces a similarity score, with higher values for more similar assemblages.
+2. **Change the geographical distance allowed.** At a short distance cutoff, only nearby pairs can contribute ties. As the cutoff increases, longer ties can enter the network. Distance limits which ties are eligible, while ceramic similarity determines their weights. The study starts with all pairs and steps down to the closest 1% of pairs. In the example in figure 3, shorter cutoffs reveal more and smaller groups by removing longer ties.
+3. **Detect communities and compare partitions.** Apply the Louvain method to identify groups with relatively strong internal connections. The authors repeat this across 100 percentile-based cutoffs for each time interval and use the adjusted Rand index to compare which sites are grouped together (section 4, figs. 3–4). A critical scale marks a break where groupings shift more sharply. A prototypical distance is the representative cutoff whose grouping is most similar to the other groupings within a range between breaks.
+4. **Compare the pattern through time.** The method finds five to seven ranges of cutoffs per interval, each with a representative distance. The three shortest partitions have mean prototypical distances of about 35, 81, and 151 km (section 6). These are summary distances across intervals, and the third varies more through time. Its comparison of mapped boundaries indicates greater persistence between consecutive intervals than between more widely separated ones (figs. 5–8). Ask which independent records could explain a particular shift before assigning it to migration.
+
+**Try the reasoning.** Imagine that sites on either side of a valley are grouped separately at a short cutoff and together when longer ties are allowed. The merged group tells us that cross-valley ceramic similarities matter to the broader partition. To test whether people moved across the valley, we would need chronologically comparable evidence of residence or settlement change. If thin-section analysis instead located most vessels in a single production zone, distribution from that zone would merit closer examination. Both processes can occur together.
+
+## Part V. Test a mechanism at the right scale
+
+Mills and Peeples (2023) put migration and network analysis into dialogue. Existing ties can help explain where people go, and migration can reorganize ties after settlement. To test the direction of that relationship, compare evidence from before and after a proposed move. Distinguish the geographic scale of the ties, the time span of the deposits, and the social scale of the claim. A change in settlement groups across a region can guide investigation of specific households. Household evidence can help explain who moved and how they made new ties.
+
+**A companion test from Chaco.** Mills and colleagues (2018, Conclusions) compare the timing of ceramic similarities and also examine smudging, a technique visible on some ceramic bowls. Their early network patterns show strong ties among Southern San Juan settlements and little support for the idea that migration from the Northern San Juan accompanied Chaco’s emergence in the 800s. Connections to the south and west have stronger support, including the distribution of smudged bowls, although the vessels could also have circulated. Ties across the river via Aztec Ruins and nearby sites emerge in the late eleventh and twelfth centuries and support a later, potentially two-way movement scenario. A tie that appears later cannot explain an earlier founding unless there is independent evidence for earlier movement.
+
+**Follow practices as well as links.** Ingold’s meshwork perspective and Knappett’s comparison of networks of objects and meshworks of things (migration lecture, slide 34) suggest a complementary question. If a graph summarizes pottery similarity between sites, what do we learn by following one vessel through manufacture, use, repair, and discard? Knutson’s (2021) study of walrus ivory follows dispersed objects across production and circulation contexts. Apply that reasoning to Uluburun and ask which parts of an object’s history disappear when you summarize the evidence as a single link.
+
+### Prepare for your Weekly Reflection
+
+- **Pathway A — GenAI Critical Evaluation.** Read both required papers before asking whether a ceramic network group can identify a migrant community. Check a specific claim in the response against both papers. In your one-page, single-spaced reflection, explain what the response clarified or missed, identify evidence that would change the conclusion, and include your principal prompt and how GenAI contributed.
+- **Pathway B — Scholarly Critical Comparison.** Compare two published interpretations. For example, use Mills et al.’s Chaco study to trace the case for early migration from the Northern San Juan and the evidence for earlier links to the south and west. Evaluate the assumptions and chronology using the assigned readings, then state your own qualified conclusion.
+
+See the current [Assignments page](../assignments/index.qmd#weekly-reflections-24) and syllabus for the reflection requirements, and Canvas for submission. The [Week 9 lecture index](../lecture-notes/index.qmd#week-9-mobility-migration-and-networks) lists lecture availability.
+
+## Critical reading and interpretation practice
+
+### 1. Trace an object
+
+The Uluburun cargo includes materials assigned to multiple sources. What does this establish and what remains to be tested?
+
+<details class="week09-feedback">
+<summary>Example response for question 1 — Trace an object</summary>
+
+Materials from several places converged in the cargo. Port records or comparable cargoes would help evaluate where exchanges took place.
+
+</details>
+
+<details class="week09-feedback">
+<summary>Explanation for question 1 — Trace an object</summary>
+
+Material provenance and the ship’s itinerary require separate inferences. A material could have travelled through several intermediaries before loading.
+
+</details>
+
+### 2. Explain access
+
+Major Maya centres have more obsidian than minor centres at similar distances. Give two explanations and a test.
+
+<details class="week09-feedback">
+<summary>Example response for question 2 — Explain access</summary>
+
+Major centres could have had preferential access, or the excavated deposits may represent different activities. Compare similar contexts and dates and seek independent indications of supply.
+
+</details>
+
+<details class="week09-feedback">
+<summary>Explanation for question 2 — Explain access</summary>
+
+Distance alone does not resolve why the fitted patterns differ. Comparable deposits help separate access from sampling.
+
+</details>
+
+### 3. Distinguish mobility from settlement
+
+A person buried locally has non-local childhood enamel and a vessel made locally. How far can you infer migration?
+
+<details class="week09-feedback">
+<summary>Example response for question 3 — Distinguish mobility from settlement</summary>
+
+The enamel points to a different childhood exposure, subject to the baseline. Evidence of sustained residence would strengthen an inference of migration.
+
+</details>
+
+<details class="week09-feedback">
+<summary>Explanation for question 3 — Distinguish mobility from settlement</summary>
+
+Burial place, childhood exposure and length of residence concern different parts of a life history. Vessel provenance adds information about an object.
+
+</details>
+
+### 4. Compare power and circulation
+
+A locally made vessel bears Wari-style decoration. Name evidence that would help evaluate direct administration.
+
+<details class="week09-feedback">
+<summary>Example response for question 4 — Compare power and circulation</summary>
+
+Look for repeated administrative practices or evidence of centrally organized procurement and labour in the same contexts.
+
+</details>
+
+<details class="week09-feedback">
+<summary>Explanation for question 4 — Compare power and circulation</summary>
+
+A local copy can reflect participation in an interaction sphere. Institutional evidence addresses the separate question of political authority.
+
+</details>
+
+### 5. Read a network edge
+
+What does a strong edge between two sites mean in Peeples and Bischoff’s analysis?
+
+<details class="week09-feedback">
+<summary>Example response for question 5 — Read a network edge</summary>
+
+The sites have similar ceramic ware proportions in the modeled interval.
+
+</details>
+
+<details class="week09-feedback">
+<summary>Explanation for question 5 — Read a network edge</summary>
+
+The edge is a weighted comparison. Several processes can generate the same similarity, including shared suppliers and contact between makers.
+
+</details>
+
+### 6. Interpret a critical scale
+
+A small increase in the distance cutoff substantially changes the site groupings. Which part of the model changed?
+
+<details class="week09-feedback">
+<summary>Example response for question 6 — Interpret a critical scale</summary>
+
+Longer pairs became eligible to contribute ties. Their similarity weights could shift the best-supported grouping.
+
+</details>
+
+<details class="week09-feedback">
+<summary>Explanation for question 6 — Interpret a critical scale</summary>
+
+The break concerns sensitivity to a modeling distance. It does not date a move or identify a traveled route.
+
+</details>
+
+### 7. Test a migration explanation
+
+After an interval of settlement change, two regions group together in the ceramic network. Design a comparison to test movement of people.
+
+<details class="week09-feedback">
+<summary>Example response for question 7 — Test a migration explanation</summary>
+
+Compare well-dated residence indicators and household practices in both regions before and after the shift. Test whether a new shared supplier explains the ceramics.
+
+</details>
+
+<details class="week09-feedback">
+<summary>Explanation for question 7 — Test a migration explanation</summary>
+
+Independent records can connect the network change to a plausible mechanism. Dating matters because the first explanation requires the proposed move to precede or coincide with the change.
+
+</details>
+
+## Self-check
+
+Name one observation that bears on an object’s movement, one on childhood residence, and one on a network grouping. What additional evidence would you need to connect them?
+
+<details class="week09-feedback">
+<summary>Example response for the self-check</summary>
+
+Sourced clay, enamel isotopes, and a partition derived from ceramic similarities address those three questions. I would first check whether the contexts and populations overlap in time.
+
+</details>
+
+<details class="week09-feedback">
+<summary>Explanation for the self-check</summary>
+
+A coherent argument explains the link between the kinds of evidence and shows why plausible alternatives fit less well.
+
+</details>
+
+## Required readings
+
+- Högberg, Anders, Kristian Brink, Torbjörn Brorsson, and Helena Malmström. 2025. “Transdisciplinary Theoretical Approaches to Migration Studies in Archaeology.” *Cambridge Archaeological Journal* 35(3), 418–434. [UBC Library](https://go.exlibris.link/M6fbmQgS) · [Open access](https://doi.org/10.1017/S0959774325000046)
+- Peeples, Matthew A., and Robert J. Bischoff. 2023. “Archaeological Networks, Community Detection, and Critical Scales of Interaction in the U.S. Southwest/Mexican Northwest.” *Journal of Anthropological Archaeology* 70, 101511. [UBC Library](https://go.exlibris.link/6p09bszG) · [DOI](https://doi.org/10.1016/j.jaa.2023.101511)
+
+## Optional readings
+
+- Brughmans, Tom, and Matthew A. Peeples. 2023. [*Network Science in Archaeology*](https://go.exlibris.link/4lQlmsKm). Cambridge University Press.
+- Jennings, Justin. 2025. [“Wari: Imperialism, Low Power, and Globalization in the Middle Horizon Central Andes.”](https://go.exlibris.link/3FCHNMSd) *Journal of Archaeological Research* 33(2), 249–296.
+- Jong-Haines, Julia, and Erin P. Riggs. 2025. [“Alternatives to Interpretive Binaries in Archaeologies of Migration.”](https://go.exlibris.link/LXk7cQ6t) *Journal of Anthropological Archaeology* 79, 101709.
+- Mills, Barbara J., and Matthew A. Peeples. 2023. “Migration and Archaeological Network Research.” In [*The Oxford Handbook of Archaeological Network Research*](https://go.exlibris.link/HcrMvdDV), edited by Tom Brughmans, Barbara J. Mills, Jessica Munson, and Matthew A. Peeples, pp. 492–511. Oxford University Press.
+
+
+### Companion readings from the Week 9 packet
+
+- Goldstein (2015), “Multiethnicity, Pluralism, and Migration in the South Central Andes,” and Stein (2005), “The Comparative Archaeology of Colonial Encounters,” support the comparison of households, institutions, and colonial relations.
+- Mills et al. (2018), “Evaluating Chaco Migration Scenarios Using Dynamic Social Network Analysis,” provides the comparison for testing the timing and direction of mobility.
+- Ingold (2011), *Redrawing Anthropology*, Knappett (2011), “Networks of Objects, Meshworks of Things,” and Knutson (2021), “Itinerant Assemblages and Material Networks,” support the contrast between graph summaries and the histories of specific materials.
