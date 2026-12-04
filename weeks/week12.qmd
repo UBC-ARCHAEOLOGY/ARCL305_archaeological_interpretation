@@ -1,28 +1,296 @@
 ---
 title: "Week 12 — Urbanism and Urban Diversity"
 toc: true
+toc-depth: 3
+back-to-top-navigation: false
 ---
+
+<style>
+.week12-feedback {
+  border: 1px solid #9aaaba;
+  border-radius: .35rem;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+}
+.week12-feedback > summary {
+  color: #153a60;
+  cursor: pointer;
+  font-weight: 600;
+}
+.week12-feedback > summary:focus-visible {
+  outline: 2px solid #245aa0;
+  outline-offset: .2rem;
+}
+.week12-feedback > p {
+  margin: .6rem 0 .25rem;
+}
+</style>
 
 ## Overview
 
-Study guide forthcoming.
+A city can have a street grid, a series of terraces, or neighbourhoods separated by fields. Each arrangement changes who can reach a market, who maintains a route, and where people meet. **How can archaeologists compare these arrangements and explain what they made possible for urban residents?**
 
-## Key Questions
+By the end, you should be able to compare demographic and functional definitions of a city, use plans and deposits to test claims about interaction and coordination, and distinguish the persistence of a place from the resilience of the people who lived there.
 
-Content forthcoming.
+## Part I. Recognize cities and recover urban life
 
-## Key Concepts
+Start with what a map records. Durable temples and palaces are often easier to identify than workshops, paths, and homes. Fernández-Götz and Smith (2024:232–236) ask what cities did and how people lived in them. A temple plan can show how access was arranged. Household deposits, work debris, and the routes linking a temple to surrounding homes can help show who had opportunities to use it.
 
-Content forthcoming.
+![Choose one durable building and one activity you would miss if you mapped only monuments. What additional survey or excavation evidence would help recover that activity? Updated lecture, slide 31. [Open full-size slide](figures/week12-slide-31.png).](figures/week12-slide-31.png){fig-alt="The lecture contrasts well-preserved monuments with urban activity in houses, streets, workshops, markets and other everyday settings."}
 
-## Required Readings
+**Demographic definitions** emphasize concentrations of people and often size, density, permanence and diversity. **Functional definitions** ask what institutions and activities were concentrated there and whom they served. A place with dispersed housing might still organize markets, production, or ritual over a wider territory. In either approach, explain how you set the boundary, what you counted, and whether your observations represent the same period.
 
-See the [course syllabus](../syllabus.qmd).
+![Compare the two columns. Which definition could recognize a dispersed settlement with regional services? What evidence would you need to establish those services? Updated lecture, slide 35, following Fernández-Götz and Smith (2024:232–233). [Open full-size slide](figures/week12-slide-35.png).](figures/week12-slide-35.png){fig-alt="Demographic approaches focus on concentration of people. Functional approaches focus on concentration of institutions, activities and regional services. These dimensions can diverge."}
 
-## Lecture Materials
+Yoffee and Terrenato (2015:1–5) show how histories centred on monumental institutions and literate elites shape what scholars recognize as urban. Use a different starting point. Begin with a household and follow its connections to streets, workspaces, and gathering places. Then ask which of those relations would make this place urban under the definition you chose.
 
-Lecture materials forthcoming.
+## Part II. Distinguish density from interaction
 
-## Weekly Reflection
+**Density** divides estimated residents by area. Its value changes with the boundary, especially when neighbourhoods include cultivated land or when large areas were occupied at different times. **Interaction frequency** is how often people actually encounter one another. Density can raise the opportunities for encounter, while routes, barriers, markets, schedules, and social rules affect whether those opportunities are used.
 
-See [Assignments](../assignments/index.qmd).
+Smith (2023, ch. 2) calls the social effects of many face-to-face encounters **energized crowding**. Repeated encounters can spread information, support exchange, or generate conflict. Treat this as a question about access and routine. Two dense blocks can be separated by controlled gates. Dispersed households connected by causeways may meet regularly at a market. To compare them, map route continuity and destinations and check disposal, repair, or wear for signs of recurring use.
+
+The case-packet study by Chase et al. (2023) shows how road networks and distributed infrastructure linked parts of some Maya cities. A comparative example from the additional packet is the Upano Valley in Ecuador. Rostain et al. (2024:183–189) report clustered platforms and plazas connected by roads in a landscape with agricultural drainage. Their chronology draws on excavated contexts. A mapped road provides a possible route. Evidence of contemporary use at its ends is needed to infer regular movement along it.
+
+## Part III. Ask who organized shared work
+
+**Institutions** are durable rules and arrangements that coordinate activities, such as collecting revenue or organizing maintenance. Urban order can also arise from how people repeatedly solve local problems. The lecture distinguishes **self-governance**, deliberate collective organization, from **self-coordination**, a pattern emerging from many separate decisions (slides 54–62). The same street can involve city-level construction, neighbourhood maintenance, and household decisions about where to trade.
+
+![Follow the two pathways into urban order. For a street repair, what evidence would distinguish work directed by an authority from repairs agreed by neighbours? Updated lecture, slide 62. [Open full-size slide](figures/week12-slide-62.png).](figures/week12-slide-62.png){fig-alt="The diagram connects formal institutions and generative processes such as local cooperation to urban order. The two pathways can operate together."}
+
+Use four questions: Who contributed labour or resources? Who administered the work? Who could use what was built? What would allow users to press a claim if rules or maintenance failed? Shared use does not tell us how work was financed. A central authority can build a widely accessible facility. A local group can maintain a facility and restrict entry.
+
+![Read each stage from contribution through accountability. Which item could a map of neighbourhood plazas support, and which would usually need additional evidence about decision-making? Updated lecture, slide 72, following Carballo and Feinman (2023, fig. 12) and Carballo et al. (2025). [Open full-size slide](figures/week12-slide-72.png).](figures/week12-slide-72.png){fig-alt="Collective action is broken into contributions, administration, public goods and accountability. Building shared space is one part of the process."}
+
+## Part IV. Worked case — Mesoamerican urban institutions and infrastructure
+
+Carballo, Feinman, and López Corral (2025:509–519) compare **35 archaeological cases**, using the best documented urban centres available to them. They ask whether differences in governance, residential arrangements, and shared infrastructure are associated with longevity. Compare Teotihuacan, Monte Albán, and Caracol with the same questions. What does the settlement layout show? How were households connected? What facilities involved shared work? Who might have coordinated it?
+
+![Locate Teotihuacan in Central Mexico, Monte Albán in Oaxaca, and Caracol in the southern Maya lowlands. Which comparisons require attention to terrain and water rather than location alone? Updated lecture, slide 64, compiled from Carballo et al. (2025, fig. 1), Chase et al. (2023, figs. 3–4), and Natural Earth. [Open full-size map](figures/week12-slide-64.png).](figures/week12-slide-64.png){fig-alt="Regional map places Teotihuacan and Tenochtitlan in Central Mexico, Monte Albán in Oaxaca, and Caracol and Chunchucmil in the Maya lowlands."}
+
+![Compare the lengths and overlap of the selected urban phases. Which sites can be compared at overlapping times, and which comparison asks how solutions differed across periods? Updated lecture, slide 66, with Monte Albán aerial photograph by Gary Feinman and Teotihuacan plan from Carballo et al. (2025:512, figs. 2b and 2d). [Open full-size timeline](figures/week12-slide-66.png).](figures/week12-slide-66.png){fig-alt="Approximate selected urban phases are plotted for Monte Albán, Teotihuacan, Caracol and Tenochtitlan. Their intervals overlap only in part."}
+
+### Start with layout and housing
+
+![Trace the aligned streets and compounds at Teotihuacan, then locate the hilltop and slope features at Monte Albán. Which neighbouring households might share a wall or terrace? Updated lecture, slide 68, from Chase et al. (2023:3, fig. 2), adapted from Carballo et al. and Nicholas and Feinman. [Open full-size plans](figures/week12-slide-68.png).](figures/week12-slide-68.png){fig-alt="The plans contrast Teotihuacan's orthogonal arrangement with Monte Albán's hilltop and slope layout. Shared features would have different positions in the two settings."}
+
+**Teotihuacan, Central Mexico.** The grid, central axis, and orientation of many compounds show a strongly coordinated layout. The city’s map includes more than 2,000 apartment compounds. Multi-family compounds commonly shared walls and patios. The average compound was approximately **60 m on a side** in the comparison (Carballo et al. 2025:512–514, figs. 2–3). Alignment supports common rules or planning. It leaves open how much work a central authority directed and how much local groups organized within that framework. Compare when streets, drains and compounds were laid out, and ask whether construction and repairs followed common standards across districts.
+
+**Monte Albán, Oaxaca.** The hilltop core and terraced slopes support an interpretation of housing adapted to relief. Terraces can create level building surfaces, retain soil and water, or serve several purposes. Shared retaining walls may have required upkeep across households. Unconnected terraces could instead have been managed separately. Trace continuous walls across compound boundaries and date their construction and repair before inferring collective work or assigning it to the political centre (Carballo et al. 2025:511–515, fig. 2b).
+
+![Compare the shared spaces in the patio-group, house compound, apartment, and Copán noble compound plans. Why might a large residence first be mistaken for a palace? What would help distinguish uses? Updated lecture, slide 78, from Carballo et al. (2025:513, fig. 3). [Open full-size figure](figures/week12-slide-78.png).](figures/week12-slide-78.png){fig-alt="Comparative house plans include smaller patio groups and larger compounds, including a Teotihuacan apartment compound and a Copán noble compound."}
+
+### Compare connections in the Maya lowlands
+
+**Caracol, Belize.** Begin with the spatial distribution of building groups and the roads that connect areas across the mapped city. Chase and colleagues (2023:6–7, figs. 3–4) describe causeways, agricultural terraces, and localized water storage associated with residences. These features support integration across dispersed building groups. Caracol could combine coordinated routes with maintenance closer to households. Map which facilities serve several groups, check whether roads and residences were in use together, and seek dated repairs to assess who coordinated maintenance. The whole plan combines evidence of activity over time.
+
+![Trace a route toward a cluster on the Caracol map and compare the broader extents mapped for Caracol and Tikal. A boundary marks an analytical estimate. What evidence would establish that the spaces it encloses were used at the same time? Updated lecture, slide 69, from Chase et al. (2023, fig. 3). [Open full-size maps](figures/week12-slide-69.png).](figures/week12-slide-69.png){fig-alt="Regional inset and settlement maps compare the mapped areas of Caracol and Tikal. The figure separates site extent from the distribution of activities within it."}
+
+![Compare the central 9 km² of Caracol with the mapped area of Chunchucmil. Which looks more tightly packed in the panels? Why would the Caracol window be insufficient to estimate citywide density? Updated lecture, slide 70, from Chase et al. (2023, fig. 4). [Open full-size plans](figures/week12-slide-70.png).](figures/week12-slide-70.png){fig-alt="Maps compare the central nine square kilometres of dispersed Caracol with more tightly spaced settlement at Chunchucmil. Caracol extends beyond the panel."}
+
+Treat a productive landscape as urban evidence where it is connected to residences and services. For example, chinampa plots in the Basin of Mexico depended on usable channels. The pattern makes maintenance a question to investigate. It leaves open how much work households, local corporate groups, or central authorities supplied. Carballo et al. (2025:514–515) discuss hydraulic works but do not include them in their shared-infrastructure coding. Compare them qualitatively without silently adding them to the index.
+
+![Trace a strip of fields and its adjacent channels in the image. Which repairs would affect several users? What evidence could place responsibility for those repairs at household, local, or city scale? Updated lecture, slide 74, from Carballo and Feinman (2023, fig. 6), adapted from Compañía Mexicana Aerofoto (1941), with a Plano Parcial de la Ciudad de México inset (Mediateca INAH). [Open full-size figure](figures/week12-slide-74.png).](figures/week12-slide-74.png){fig-alt="The image compares relic and active chinampa plots in the Basin of Mexico, showing long field strips and intervening water channels."}
+
+### Test an institutional interpretation at Tlajinga
+
+The citywide grid alone cannot tell us what residents did in a neighbourhood centre. In the southern Tlajinga district, Carballo et al. (2026:3–10) use a magnetic survey, excavation, comparative floor chemistry, and artifact frequencies to evaluate an elevated platform group. Keep the likely location of walls, the dating of their construction, and the activities observed within them separate.
+
+![Compare the magnetic pattern with the excavated and hypothesized room outlines at Complex 2:S4W1. Which parts of the plan are candidates for excavation? Updated lecture, slide 80, from Carballo et al. (2026:5, fig. 2). [Open full-size plan](figures/week12-slide-80.png).](figures/week12-slide-80.png){fig-alt="Magnetic gradients and excavated areas are mapped at Tlajinga. The interpretation proposes some architectural boundaries beyond the excavated areas."}
+
+![Locate early ground-level structures beneath later elevated construction. If the same place was rebuilt, what features might show a change in who could approach or use it? Updated lecture, slide 81, from Carballo et al. (2026:6, fig. 3). [Open full-size profile](figures/week12-slide-81.png).](figures/week12-slide-81.png){fig-alt="A stratigraphic profile and artifact images identify early structures underlying later parts of the Tlajinga platform. Persistence of place allows for changes in use."}
+
+In Complex 2, early structures are consistent with overlapping residential and ritual activity. Later excavated areas fit civic-ceremonial use more closely. The largest excavated patio at Complex 2:S4W1 measures about **145 m²**, compared with **28 m²** at Apartment Compound 18:S3E1 (table 1). Size provides room for more people but does not count participants. Platform floor chemistry is generally less enriched and patchier than in the apartment, consistent with different concentrations of food-related activity.
+
+![Compare how broadly the floor chemistry signals spread across the sampled apartment and platform spaces. What would make food processing more plausible in the apartment? Updated lecture, slide 82, from Carballo et al. (2026:8, fig. 4). [Open full-size figure](figures/week12-slide-82.png).](figures/week12-slide-82.png){fig-alt="Floor chemistry maps compare an apartment compound with a platform complex, showing different concentrations and spatial patterns in sampled activity areas."}
+
+Grinding tools occur at about **0.38 pieces per cubic metre** in the apartment sample and **0.10** in the neighbourhood-centre sample. Differences in ceramic vessel-form percentages fall within reported error (Carballo et al. 2026:7–9, fig. 5). Consider whether dumping or cleaning could alter these distributions. Together with architecture, the evidence supports different emphases in daily processing and gathering, while leaving room for overlapping activities. The buildings may have had more than one function and changed over time. The evidence does not identify who levied labour for construction.
+
+![Compare the grinding-tool result with the vessel-form error bars. Which comparison better distinguishes the excavated settings? Updated lecture, slide 83, from Carballo et al. (2026:9, fig. 5). [Open full-size graphs](figures/week12-slide-83.png).](figures/week12-slide-83.png){fig-alt="Grinding tools are denser in the sampled apartment contexts. Ceramic form percentages differ slightly, but their error ranges overlap."}
+
+### Compare longevity with responses to change
+
+![Read the urban variables separately from the ecological variables. Why would elevation matter when comparing terracing, density, and duration? Updated lecture, slide 77, following Carballo et al. (2025:511–518, table 1). [Open full-size slide](figures/week12-slide-77.png).](figures/week12-slide-77.png){fig-alt="Coded measures include population, density, housing, shared infrastructure, governance, and longevity. Elevation and precipitation provide ecological context."}
+
+Carballo et al. code shared terraces and walls and neighbourhood social facilities. They estimate **longevity** as the years a city remained its hinterland’s primary centre during its apogee, while its population stayed roughly at or above half its peak (2025:514). They omit cases where relevant values are missing and exclude occupations cut short by Spanish invasion from the longevity comparison. In their sample, the association between the collectivity score and shared infrastructure is **r = 0.75**, and that between shared infrastructure and longevity is **r = 0.46** (2025:515–519, table 1). The collectivity score partly incorporates architectural evidence, so the measures are not wholly independent. A longer-lived city might also have had more time to build infrastructure. The correlation is a reason to test the timing and mechanism at particular sites.
+
+![Compare persistence of a populated place, a region, and the well-being of residents. Which of these is directly addressed by the study’s longevity measure? Updated lecture, slide 85. [Open full-size slide](figures/week12-slide-85.png).](figures/week12-slide-85.png){fig-alt="Place-level habitation or prominence and regional continuity can diverge. Evidence of residents’ access, safety, and well-being answers separate questions."}
+
+For a **resilience** claim, name the change, the people or activity affected, a time interval, and what continued or changed. For Monte Albán, Carballo et al. (2025:511) describe long regional prominence followed by dispersal into smaller centres during the Epiclassic. Regional urban activity could continue as prominence shifted away from the hilltop capital. To demonstrate adaptation by particular households, we would need phased evidence of their movement or continued access to livelihoods. At Caracol, terraces and reservoirs addressed seasonal water and soil-management demands. Evidence for recurring maintenance supports adaptation during occupation. To test how residents faced later rainfall change, date repairs and changing use alongside independent environmental records. Infrastructure alone cannot establish that every household retained access or that one climatic event caused decline (Chase et al. 2023:6–7).
+
+![Follow the proposed chain from facilities to cooperation and longer prominence. Which links are observations or estimates, and which need evidence of how people responded to a specific change? Updated lecture, slide 86. [Open full-size slide](figures/week12-slide-86.png).](figures/week12-slide-86.png){fig-alt="The proposed pathway connects documented shared facilities with hypothesized coordination and response capacity, followed by estimated longer prominence."}
+
+**Compare similar problems across cities.** Teotihuacan’s aligned streets and apartment courtyards could organize movement in a compact setting. Monte Albán’s terraces could organize access and usable land on slopes. Caracol’s causeways and local reservoirs could connect dispersed residential groups. Each arrangement could support benefits beyond one household. To compare who organized those benefits, ask the same questions about construction dates, repair, access, and decisions in all three settings.
+
+## Part V. Prepare your Weekly Reflection
+
+Choose one published plan, measured comparison, or claim about longevity. State what the evidence can show and identify one observation that would change your assessment.
+
+- **Pathway A · GenAI Critical Evaluation.** Read both required articles, then ask a specific question about an inference. Compare the response with the original figures and text. In your one-page, single-spaced reflection explain what the response clarified, missed, or distorted. Include the main prompt and a brief account of how the tool contributed.
+- **Pathway B · Scholarly Critical Comparison.** Identify two published explanations of an urban problem. Compare the observations, assumptions, and scales of the two arguments, then use the required reading and original archaeological evidence to defend your own assessment. Bring a question to discussion.
+
+See the [Weekly Reflections instructions](../assignments/index.qmd#weekly-reflections-24), [Week 12 syllabus entry](../syllabus.qmd#week-12-urbanism-and-urban-diversity), and [lecture index](../lecture-notes/index.qmd#week-12-urbanism-and-urban-diversity). Check Canvas for submission details.
+
+
+## Critical reading and interpretation practice
+
+### 1. Identify a city using two definitions
+
+A settlement has dispersed housing and a market that serves three nearby settlements. What would a demographic definition ask? What would a functional definition ask?
+
+<details class="week12-feedback">
+<summary>Example response for question 1 — Identify a city using two definitions</summary>
+
+The demographic question is how many people lived within a defined area and how closely and permanently they lived together. The functional question is whether the market regularly served a wider region and what other services were concentrated there.
+
+</details>
+
+<details class="week12-feedback">
+<summary>Explanation for question 1 — Identify a city using two definitions</summary>
+
+A population estimate and evidence of regional services measure different features. Both claims depend on dates, coverage, and how the area under study is defined.
+
+</details>
+
+### 2. Compare two settlement plans
+
+Use the Teotihuacan and Monte Albán plans. Identify one observation on each that bears on how neighbouring households might have coordinated work.
+
+<details class="week12-feedback">
+<summary>Example response for question 2 — Compare two settlement plans</summary>
+
+At Teotihuacan, aligned compound walls or streets could require projects across property boundaries. At Monte Albán, a retaining wall shared by adjoining terraces could require joint maintenance. I would first determine which features were contemporary.
+
+</details>
+
+<details class="week12-feedback">
+<summary>Explanation for question 2 — Compare two settlement plans</summary>
+
+The plans make connections and possible dependencies visible. Coordination by households, a neighbourhood body, or a central authority requires additional evidence about sequence and organization.
+
+</details>
+
+### 3. Distinguish density from interaction
+
+One district has dense housing and restricted entrances. A second has more dispersed houses connected to the same market by causeways. Which would you expect to have more frequent encounters, and how would you test it?
+
+<details class="week12-feedback">
+<summary>Example response for question 3 — Distinguish density from interaction</summary>
+
+Either could support frequent encounters. I would compare route access, barriers, and evidence that the market and causeways were used regularly by the groups whose houses were occupied then.
+
+</details>
+
+<details class="week12-feedback">
+<summary>Explanation for question 3 — Distinguish density from interaction</summary>
+
+Residents per hectare measure spatial concentration. Frequency of encounter depends on movement and access as well as on how many people live nearby.
+
+</details>
+
+### 4. Test who organized infrastructure
+
+A continuous retaining wall crosses several house compounds. What would make neighbourhood coordination more plausible? What might favour an authority organizing the work?
+
+<details class="week12-feedback">
+<summary>Example response for question 4 — Test who organized infrastructure</summary>
+
+Repeated repairs in segments matching adjoining households could support local participation. Similar construction across several districts in one dated phase and independent evidence of labour mobilization could support city-level coordination.
+
+</details>
+
+<details class="week12-feedback">
+<summary>Explanation for question 4 — Test who organized infrastructure</summary>
+
+Shared use leaves several forms of organization open. Construction and maintenance may also have been managed at different scales.
+
+</details>
+
+### 5. Read the Tlajinga comparisons
+
+A platform complex has a large patio, fewer grinding tools per excavated volume, and ceramic percentages that overlap with apartment contexts. What is your strongest claim?
+
+<details class="week12-feedback">
+<summary>Example response for question 5 — Read the Tlajinga comparisons</summary>
+
+The platform provided more space for gatherings and the sampled deposits register less grinding activity. Together with its architecture, that supports a different activity emphasis. The ceramic comparison leaves room for domestic activity there as well.
+
+</details>
+
+<details class="week12-feedback">
+<summary>Explanation for question 5 — Read the Tlajinga comparisons</summary>
+
+A patio gives a potential setting for gathering, and tools provide another line of evidence. Overlapping ceramic percentages limit an exclusive civic interpretation.
+
+</details>
+
+### 6. Evaluate a resilience claim
+
+A city lost its position as the main regional centre. Two smaller towns grew later. What persisted? What would you need to show adaptation by the former capital’s residents?
+
+<details class="week12-feedback">
+<summary>Example response for question 6 — Evaluate a resilience claim</summary>
+
+Urban activity persisted in the region if the smaller centres grew after the capital declined. To show adaptation by its former residents, I would look for dated changes in households or practices and independent evidence connecting those residents to new livelihoods or locations.
+
+</details>
+
+<details class="week12-feedback">
+<summary>Explanation for question 6 — Evaluate a resilience claim</summary>
+
+Regional continuity, continuity at a site, and continuity for particular people have different time scales and evidence requirements.
+
+</details>
+
+### 7. Read a correlation as an argument
+
+Shared infrastructure and longevity are positively associated in the study. Give two causal possibilities and one way to test their direction.
+
+<details class="week12-feedback">
+<summary>Example response for question 7 — Read a correlation as an argument</summary>
+
+Facilities may have supported cooperation and continued prominence. Alternatively, cities that prospered longer may have had more opportunities to build shared facilities. I would date installations and repairs relative to the urban growth, disturbance, and recovery sequence.
+
+</details>
+
+<details class="week12-feedback">
+<summary>Explanation for question 7 — Read a correlation as an argument</summary>
+
+An association guides comparison. A tested mechanism requires temporal order and attention to competing explanations such as population, terrain, and preservation.
+
+</details>
+
+## Self-check
+
+Choose one shared urban feature. State what it could help residents do, name two plausible ways it was organized, and identify one observation that would help distinguish them.
+
+<details class="week12-feedback">
+<summary>Example response for the Week 12 self-check — Link an urban feature to a claim</summary>
+
+A causeway could connect dispersed residents with a market. It could have been built through neighbourhood agreements or organized by a broader authority. Dated construction sections and evidence of how work was allocated could distinguish local projects from one coordinated build.
+
+</details>
+
+<details class="week12-feedback">
+<summary>Explanation for the Week 12 self-check — Link an urban feature to a claim</summary>
+
+The route shows a possible connection, while the scale of construction and maintenance must be established separately. Establish whether the route and destinations were in use together before inferring a pattern of movement.
+
+</details>
+
+## Required readings
+
+- Fernández-Götz, Manuel, and Michael E. Smith. 2024. [The Archaeology of Early Cities: “What Is the City but the People?”](https://go.exlibris.link/hVN9YRDd). *Annual Review of Anthropology* 53(1):231–247.
+- Carballo, David M., Gary M. Feinman, and Aurelio López Corral. 2025. [Mesoamerican Urbanism: Indigenous Institutions, Infrastructure, and Resilience](https://go.exlibris.link/f0STHBWF). *Urban Studies* 62(3):507–524.
+
+## Optional readings
+
+- Smith, Michael E. 2023. [*Urban Life in the Distant Past: The Prehistory of Energized Crowding*](https://go.exlibris.link/4XBH9KF6). Cambridge University Press.
+- Yoffee, Norman, and Nicola Terrenato. 2015. [Introduction: A History of the Study of Early Cities](https://go.exlibris.link/Pj4f5s3b). In *The Cambridge World History, Volume 3: Early Cities in Comparative Perspective, 4000 BCE–1200 CE*, edited by Norman Yoffee, pp. 1–24. Cambridge University Press.
+
+### Supplementary sources used in the guide
+
+- Carballo, David M., and Gary M. Feinman. 2023. *Collective Action and the Reframing of Early Mesoamerica*. See figs. 6 and 12.
+- Carballo, David M., and colleagues. 2026. “Disentangling Community and Domestic Uses of Space in Teotihuacan’s Tlajinga District.” *Latin American Antiquity*. See figs. 2–5 and table 1.
+- Chase, Diane Z., and colleagues. 2023. “Mesoamerican Urbanism Revisited: Environmental Change, Adaptation, Resilience, Persistence, and Collapse.” *PNAS* 120(31):e2211558120.
+- Rostain, Stéphen, and colleagues. 2024. “Two Thousand Years of Garden Urbanism in the Upper Amazon.” *Science* 383:183–189.
