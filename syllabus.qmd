@@ -396,16 +396,9 @@ Feedback and suggestions about the course are welcome throughout the term, eithe
 
 ### Required Readings
 
-- Malafouris, Lambros 2023 What Is Cognitive Archaeology? The Material Engagement Approach. In The Oxford Handbook of Cognitive Archaeology, edited by Thomas Wynn, Karenleigh A. Overmann, and Frederick L. Coolidge, pp. 153–172. Oxford University Press, Oxford.
-
-- Criado-Boado, Felipe, Luis M. Martínez, Manuel J. Blanco, Diego Alonso-Pablos, and Jadranka Verdonkschot 2024 Archaeologiques of Sight: The Visual World Fosters the Engagement between Doing, Seeing, and Thinking. Journal of Anthropological Archaeology 73:101568.
-
-### Optional Readings
-
-- Currie, Adrian, and Anton Killin 2019 From things to thinking: Cognitive archaeology. Mind & Language 34(2):263-279.
-
-- O’Brien, Catherine, and Lambros Malafouris. 2025. Feeling How: MET and Embodied Cognition in the Learning of Pottery Skills. In Craft and Design Practice from an Embodied Perspective, edited by Nithikul Nimkulrat and Camilla Groth, pp. 53-65. New York: Routledge.
-
-- Renfrew, Colin, and Paul G. Bahn. 2020. Archaeology: Theories, Methods, and Practice. Eighth edition revised & updated. Thames & Hudson, London. (Chapter 10. What Did They Think? Cognition, Art, and Religion, pp. 386-429)
-
-- Wynn, Thomas, and Tony Berlant. 2019. The Handaxe Aesthetic. In Squeezing Minds From Stones: Cognitive Archaeology and the Evolution of the Human Mind, edited by Karenleigh A. Overmann and Frederick L. Coolidge, pp. 278-303. Oxford: Oxford University Press.
+- Renfrew, Colin, and Paul G. Bahn. 2020. *Archaeology: Theories, Methods, and Practice*. 8th revised and updated ed. Thames & Hudson. Chapter 10, “What Did They Think? Cognition, Art, and Religion,” pp. 386–429.
+- Criado-Boado, Felipe, Luis M. Martínez, Manuel J. Blanco, Diego Alonso-Pablos, and Jadranka Verdonkschot. 2024. [“Archaeologiques of Sight: The Visual World Fosters the Engagement between Doing, Seeing, and Thinking.”](https://go.exlibris.link/SftKgWfX) *Journal of Anthropological Archaeology* 73, 101568. [Open publisher version](https://doi.org/10.1016/j.jaa.2023.101568).
+- Currie, Adrian, and Anton Killin. 2019. [“From Things to Thinking: Cognitive Archaeology.”](https://go.exlibris.link/84sywLT9) *Mind & Language* 34(2), 263–279.
+- O’Brien, Catherine, and Lambros Malafouris. 2025. [“Feeling How: MET and Embodied Cognition in the Learning of Pottery Skills.”](https://go.exlibris.link/jPQVx1wy) In *Craft and Design Practice from an Embodied Perspective*, edited by Nithikul Nimkulrat and Camilla Groth, pp. 53–65. Routledge.
+- Malafouris, Lambros. 2023. [“What Is Cognitive Archaeology? The Material Engagement Approach.”](https://academic.oup.com/edited-volume/41984/chapter/393750734) In *The Oxford Handbook of Cognitive Archaeology*, edited by Thomas Wynn, Karenleigh A. Overmann, and Frederick L. Coolidge, pp. 153–172. Oxford University Press.
+- Wynn, Thomas, and Tony Berlant. 2019. [“The Handaxe Aesthetic.”](https://go.exlibris.link/XbXC0y3w) In *Squeezing Minds From Stones: Cognitive Archaeology and the Evolution of the Human Mind*, edited by Karenleigh A. Overmann and Frederick L. Coolidge, pp. 278–303. Oxford University Press.

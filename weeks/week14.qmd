@@ -1,28 +1,309 @@
 ---
 title: "Week 14 — Cognition, Mind, and Material Engagement"
 toc: true
+toc-depth: 3
+back-to-top-navigation: false
 ---
+
+<style>
+.week14-feedback {
+  border: 1px solid #9aaaba;
+  border-radius: .35rem;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+}
+.week14-feedback > summary {
+  color: #153a60;
+  cursor: pointer;
+  font-weight: 600;
+}
+.week14-feedback > summary:focus-visible {
+  outline: 2px solid #245aa0;
+  outline-offset: .2rem;
+}
+.week14-feedback > p {
+  margin: .6rem 0 .25rem;
+}
+</style>
 
 ## Overview
 
-Study guide forthcoming.
+**How can material traces tell us about past thinking, and how might things have helped people think?** A pot can preserve traces of making, supply feedback to a learner, and guide a viewer’s gaze. Each role calls for different evidence. This week follows a pot from the wheel to the eye-tracking experiment, then compares what handaxes, engravings, and built places can tell us about skill, meaning, and memory.
 
-## Key Questions
+By the end of the week, you should be able to:
 
-Content forthcoming.
+- State the background knowledge that connects a material trace to a claim about cognition.
+- Explain how bodies, tools, materials, and other people can participate in thinking and learning.
+- Read an eye-tracking result and distinguish measured modern responses from claims about ancient perception.
+- Compare alternatives for a planned place, a symmetrical tool, or a repeated motif, and name evidence that could change your judgment.
 
-## Key Concepts
+## Part I. From traces to claims about thinking
 
-Content forthcoming.
+Cognitive archaeology asks how we can investigate past perception, skill, memory, planning, and other ways of thinking through material evidence. Currie and Killin (2019, pp. 263–279) emphasize the reasoning between things and thinking. Suppose excavators recover a pot with a buckled wall. They observe a shape. An experimental comparison might show that excessive pressure while throwing can produce it. Collapse during drying could produce something similar. A series of wasters showing comparable distortions at the same stage could help distinguish the explanations. The finished wall gives us a starting point for investigating skilled action.
 
-## Required Readings
+![Follow the steps from trace to background knowledge to a claim. What observation would help distinguish drying from shaping? *Week 14 Cognition-and-Mind*, slide 3. Teaching diagram after Currie and Killin (2019). [Open full-size figure](figures/week14-b03.jpg).](figures/week14-b03.jpg){fig-alt="A three-step diagram links an uneven wall to a test of what reproduces it and then to a claim."}
 
-See the [course syllabus](../syllabus.qmd).
+Renfrew and Bahn (2020, ch. 10) use **cognitive maps** to discuss how prior knowledge gives places meaning. A street plan records spatial relationships. To infer how people learned to navigate, ask where routes joined, which landmarks were visible along them, and whether access differed by group. A landmark can also help sustain collective memory when people revisit it, maintain it, or tell stories there. Those activities require their own evidence, such as dated rebuildings or testimony with an established relationship to the place.
 
-## Lecture Materials
+![Compare the drawn features with the person’s knowledge of them. Which part could a plan preserve? *Week 14 Cognition and Mind*, slide 7. Underlying diagram credit unverified. [Open full-size figure](figures/week14-a07.jpg).](figures/week14-a07.jpg){fig-alt="Diagrams juxtapose a person and features in an environment to represent a cognitive map."}
 
-Lecture materials forthcoming.
+![Trace streets through the blocks. Which part of the pattern speaks to alignment, and what evidence would establish timing? *Week 14 Cognition and Mind*, slide 14. Renfrew and Bahn (2020), p. 407, fig. 10.44. Original plan credit and reuse unverified. [Open full-size figure](figures/week14-a14.jpg).](figures/week14-a14.jpg){fig-alt="Plan of Mohenjo-daro showing dense blocks crossed by major streets on near-right angles."}
 
-## Weekly Reflection
+Regular streets at Mohenjo-daro suggest coordination. A grid alone leaves open how it was produced. One coordinated episode predicts aligned features established at comparable dates. A lasting convention could produce a similarly regular layout across successive building episodes. Compare foundations, resurfacing, and changes at intersections. The same reasoning applies to the lecture’s Huanbei case. To evaluate a cosmological reading of orientation, seek evidence that distinguishes it from drainage, topography, or earlier constraints.
 
-See [Assignments](../assignments/index.qmd).
+Standard weights can help people compare quantities across transactions. A weight series supports an inference about standardized measures when regularly spaced masses recur and can be connected with weighing contexts. That leaves open whether merchants maintained conventions or officials enforced them. Likewise, a place marker may organize access or belonging, but specific symbolic meanings require relations among signs, contexts, and practices.
+
+![Compare the shapes and sizes of these Indus weights. What measurement would show whether they share a standard? *Week 14 Cognition and Mind*, slide 12. Renfrew and Bahn (2020), p. 405, fig. 10.41. Original figure credit and reuse unverified. [Open full-size figure](figures/week14-a12.jpg).](figures/week14-a12.jpg){fig-alt="Photographs show stone cubes and other standardized objects from Mohenjo-daro at several sizes."}
+
+## Part II. Learning and thinking with things
+
+In Malafouris’s material engagement approach (2023, pp. 153–172), thinking can unfold through practical engagement with materials. A potter applies pressure, feels resistance and sees the wall change, then adjusts. The outcome of one move supplies information for the next. The wheel and changing clay participate in how the problem is solved. The potter can have a goal throughout while changing how to pursue it.
+
+![Trace what changes after the first press. Which part of the cycle teaches the potter about this wall? *Week 14 Cognition-and-Mind*, slide 6. Teaching diagram after Malafouris (2023). [Open full-size figure](figures/week14-b06.jpg).](figures/week14-b06.jpg){fig-alt="Four-step loop moves from pressure to feeling a change, adjusting, and feeling new feedback."}
+
+![Compare a shared goal with a changed material condition. What would a successful adjustment look like? *Week 14 Cognition-and-Mind*, slide 7. Teaching diagram after Malafouris (2023). [Open full-size figure](figures/week14-b07.jpg).](figures/week14-b07.jpg){fig-alt="Three columns link an even-wall goal, softer clay, and earlier adjustment of pressure."}
+
+The lecture’s terms identify different aspects of the process. **Embodied** cognition depends on bodily capacities such as touch and coordinated movement. **Enacted** cognition takes shape through active engagement. **Extended** cognition can include external resources actively used in the task, such as a tally that holds running totals while a person calculates. **Distributed** cognition can span participants and resources, as when a learner and demonstrator coordinate a correction using clay, gesture, and talk. An artifact’s presence alone leaves its role in the activity open.
+
+![Choose two relations in the diagram. How might one be tested by changing the timing or tools of a task? *Week 14 Cognition and Mind*, slide 35. Slide credits Lambros Malafouris (2023). Underlying figure number unverified. [Open full-size figure](figures/week14-a35.jpg).](figures/week14-a35.jpg){fig-alt="Diagram places material engagement at the centre of relations including embodiment, distributed activity and extension."}
+
+O’Brien and Malafouris (2025, pp. 53–65) draw on interviews with learners using online pottery instruction. A close-up can show hand position. It gives the learner a movement to try, while the clay supplies the resistance they must learn to notice. Compare a slow change in pressure with simply repeating the same gesture. Success under one set of conditions could reflect imitation. An adjustment that works under changed clay conditions provides stronger evidence of attunement. This applies the Week 8 question about technological practice to the moment when a learner detects and corrects a problem.
+
+![Identify what a video demonstration supplies and what the learner must discover through practice. *Week 14 Cognition-and-Mind*, slide 8. Teaching diagram after O’Brien and Malafouris. [Open full-size figure](figures/week14-b08.jpg).](figures/week14-b08.jpg){fig-alt="Three stages show watching a demonstration, trying it with clay, and feeling the clay respond."}
+
+![Compare noticing, feeling, and acting. Which change can you observe when someone learns to respond earlier? *Week 14 Cognition-and-Mind*, slide 9. Teaching diagram after O’Brien and Malafouris. [Open full-size figure](figures/week14-b09.jpg).](figures/week14-b09.jpg){fig-alt="Three boxes depict noticing a wobble, sensing resistance, and adjusting the action."}
+
+## Part III. Worked case — Archaeologiques of Sight
+
+Criado-Boado and colleagues (2024, pp. 7–10, figs. 1 and 4–14) ask whether the visual organization of prehistoric pottery helps shape how people look, and whether changing styles could have reorganized the visual environments in which people learned to see. Their four experiments use **modern viewers** and materials that vary across tasks. In experiment 1, the stimulus set represented five styles from Galicia, in northwestern Iberia, alongside a plain handled comparison. Sixty-one viewers remained after seven exclusions, and each photograph was shown for 30 seconds (p. 8, n. 3). The five styles span the Middle and Late Neolithic, Early Bronze Age Bell Beaker, and Middle and Late Iron Age.
+
+![Compare rim, body, and decorative layout across the vessels. Predict which pair would best separate design from outline. *Week 14 Cognition-and-Mind*, slide 11. Criado-Boado et al. (2024), fig. 4, excerpted in lecture. Article CC BY-NC-ND 4.0. [Open full-size figure](figures/week14-b11.jpg).](figures/week14-b11.jpg){fig-alt="A row of six ceramic stimulus photographs shows variation in vessel proportions and decoration."}
+
+**What was recorded?** A *fixation* is a brief period during which the gaze stays near a location. A *saccade* is a quick movement between fixations. The authors use a vertical index to summarize the balance of near-vertical and near-horizontal saccades. The index is about direction. It cannot reveal which feature someone interpreted or what that feature meant to them.
+
+![Follow a line between two dots. Which measure describes the pause, and which describes the jump? *Week 14 Cognition-and-Mind*, slide 12. Original lecture schematic. [Open full-size figure](figures/week14-b12.jpg).](figures/week14-b12.jpg){fig-alt="A hypothetical gaze path over a vessel uses dots for fixations and lines for saccades."}
+
+**What pattern emerged?** In the first experiment, styles 1–2 elicited predominantly horizontal movements and styles 3–5 predominantly vertical movements (fig. 1). This is a comparison among the tested stimuli. The observation by itself leaves vessel proportions, decorative layout, task, and image presentation entangled. Looking at differences within experimental pairs can help pull them apart.
+
+![Compare the red and blue series across styles 1–5. Identify where their ordering reverses. *Week 14 Cognition-and-Mind*, slide 13. Criado-Boado et al. (2024), fig. 1. Article CC BY-NC-ND 4.0. [Open full-size figure](figures/week14-b13.jpg).](figures/week14-b13.jpg){fig-alt="Line chart shows horizontal saccades predominating for styles 1 and 2 and vertical saccades for styles 3 through 5."}
+
+**How did the authors test alternatives?** The later experiments altered decoration, orientation and aspect ratio, and compared some images across photographs and drawings. In Figure 12, the researchers add Middle Neolithic decoration to an undecorated Bell Beaker and Late Neolithic decoration to an undecorated Late Iron Age vessel. The index decreases for the decorated versions, indicating a shift toward horizontal exploration. That comparison supports an effect of decorative layout in the tested conditions. Figures 11 and 13 also show why outline and task matter. Rotating or presenting a stimulus differently can change the contribution of its proportions, and reading and looking at a face invite different scanpaths.
+
+![Compare versions of each vessel. Ask which change in the stimulus shifts the vertical index. *Week 14 Cognition-and-Mind*, slide 15. Criado-Boado et al. (2024), fig. 12. Article CC BY-NC-ND 4.0. [Open full-size figure](figures/week14-b15.jpg).](figures/week14-b15.jpg){fig-alt="Two charts compare gaze direction for pot images with and without altered decorative patterns."}
+
+**What would travel beyond the experiment?** The authors propose that people make objects which change the visual regularities around them, and that repeated engagement with those regularities may help structure perception. Their experiments measure the first link from presented material to modern visual behavior. A stronger historical argument would need to show how often particular designs appeared in ancient settings, who saw them, and under what conditions. To evaluate the authors’ link with social complexity, compare independent evidence of social organization with changes in design and viewing contexts. A chronology of styles or a vertical index supplies neither a direct measure of ancient cognition nor a measure of political organization.
+
+::: {.callout-note}
+## Compare two explanations
+
+If the pot’s **outline** accounts for the pattern, changing decoration while holding outline constant should have little effect. If **decorative layout** contributes, a change in the layout can shift gaze with the same outline. Both can contribute. To extend the result, keep the object and geometry fixed and change the viewing task. Predict where the resulting claim would apply.
+:::
+
+## Part IV. Eye tracking across settings — Central German pottery
+
+Vindrola-Padrós and colleagues (2026, Experiment protocol and Results, figs. 4–7) use mobile eye tracking with 41 complete or reconstructed vessels from central Germany, spanning 5500 to 1 BCE. Viewers could freely examine each vessel for 15 seconds. Thirty-six people took part, and three were excluded because of low angular accuracy. This comparison shifts the focus from saccade direction on presented images to the location and duration of fixations and changes in pupil diameter when people view vessels in a museum experiment.
+
+![Find a fixation cluster before reading its colour. Compare a cluster on decoration with one on a handle or crack. Vindrola-Padrós et al. (2026), fig. 4, p. 590 (PDF p. 12). CC BY-NC 4.0 article. The pottery selection photographs in fig. 2 are credited to Anna Sara Jagiolla, State Museum of Prehistory Halle (Saale). Separate photo reuse remains to be confirmed. [Open full-size figure](figures/week14-eye.jpg).](figures/week14-eye.jpg){fig-alt="Twelve vessel images show fixation dots coloured by when the fixation occurred during viewing, from early yellow to later orange and red."}
+
+Look at the position of the dots before interpreting their colours. In fig. 4 each example represents one participant viewing one vessel, and colour runs from earlier to later fixations. Decorative areas often attracted gaze. On some vessels, viewers also looked at a handle or cracks. The plot helps locate gaze in that viewing episode. To ask whether decorated areas generally draw attention, compare across people and vessels, account for the area occupied by a motif, and consider its position relative to the viewer.
+
+Duration and baseline-corrected pupil diameter varied across the sample and were correlated in the reported comparison. Neither identifies a thought on its own. Brightness, viewing distance, task, novelty, and expectations can affect what the measures mean. The question to carry between the studies is which feature of visual attention each measure tracks. For example, a motif can attract long fixations without changing the overall direction of saccades.
+
+A complementary study by Vindrola-Padrós, Scholtus and Nuthmann (2026) recorded eye movements while experienced and less experienced viewers inspected images of pots with or without manufacturing faults in free-viewing and directed tasks. It found differences associated with expertise. This tests a different mechanism from stylistic layout: practice can shape which features a person expects to inspect. The distinction connects the modern potter’s attention to the Week 8 problem of recognizing what requires an adjustment.
+
+Pettitt and colleagues’ critique of an earlier pottery gaze study (2020) gives students a further test. Compare a static view with a vessel turned in the hand or seen while serving, and compare a free-view task with a specific search task. A replicated pattern under several plausible conditions would strengthen the claim about what the form can do. Evidence about past settings is still needed to identify when that potential mattered.
+
+## Part V. Handaxes, engravings, and the limits of inference
+
+**Skill and aesthetics.** Wynn and Berlant (2019, pp. 278–303) take handaxe form seriously as evidence that can bear on aesthetic choices. Their FLK West example is unusually symmetrical among tools from the same locality. They interpret the reconstructed finishing removals as deliberate trimming (pp. 285–286, fig. 13.2). Symmetry can also develop while maintaining an edge, following a learned practice, or working around a blank’s constraints. The finished outline leaves much of the sequence open. Stileman and Key (2025) recorded 88 experimental reductions, following experts and novices through roughing out and finishing. The experiment makes it possible to compare the benefit of another strike for shape with the cost to the edge. Experts improved their handaxes with continued flaking, while novices accumulated errors and tended to degrade working edges. Stopping earlier could preserve a usable edge while limiting the chance to practise finishing. For an archaeological example, refits, scar sequences, raw material, and use-wear could help evaluate whether a relatively simple shape represents an early stopping point, a workable design, or an unanticipated constraint.
+
+![Compare the experimental forms. Identify a mark that could survive finishing and one earlier feature that could have been removed. *Week 14 Cognition-and-Mind*, slide 16. Stileman and Key (2025), fig. 1. CC BY 4.0 per deck credit. [Open full-size figure](figures/week14-b16.jpg).](figures/week14-b16.jpg){fig-alt="Handaxe views and a series of experimental stone pieces illustrate the variation hidden by a finished outline."}
+
+![Separate roughing out from finishing. What would you record between stages to evaluate change? *Week 14 Cognition-and-Mind*, slide 17. Teaching diagram after Stileman and Key (2025). [Open full-size figure](figures/week14-b17.jpg).](figures/week14-b17.jpg){fig-alt="Three stages compare a starting flake, a rough-out, and continued shaping in 88 experimental reductions."}
+
+![Compare the distributions before treating a change in shape as evidence of skill. What second outcome does the slide say should be checked? *Week 14 Cognition-and-Mind*, slide 18. Stileman and Key (2025), extracted fig. 5A. CC BY 4.0 per deck credit. [Open full-size figure](figures/week14-b18.jpg).](figures/week14-b18.jpg){fig-alt="Boxplots summarize outcomes by group. The slide highlights that shape improvements and edge quality can diverge."}
+
+**Symbols and specific meanings.** Repetition lets us investigate how designs were made and transmitted. It leaves open whether people used them to decorate, signal affiliation, or communicate a particular message. Pagnotta and colleagues (2026) use modern copying chains seeded with engravings from Blombos Cave and Diepkloof Rock Shelter. Participants copied under different task conditions. Designs in the communication condition became easier to discriminate, unlike the decoration and identity conditions in the same experiment. The authors use the comparison to weigh a proto-script account. The archaeological motifs fit the profiles produced under decoration and identity conditions more closely than the communication condition. This weighs against the specific communication model tested. The fit leaves the ancient roles and meanings unresolved. Contexts of display, circulation and recurrence might help distinguish those roles.
+
+![Trace the crossing incisions. What would distinguish a deliberately repeated motif from traces made in another routine activity? *Week 14 Cognition and Mind*, slide 27. Artifact from Blombos Cave. Underlying photograph credit unverified. [Open full-size figure](figures/week14-a27.jpg).](figures/week14-a27.jpg){fig-alt="Photograph of a Blombos ochre piece with intersecting incisions shown obliquely."}
+
+![Follow one row down the chain. What changed when each copy became the next model? *Week 14 Cognition-and-Mind*, slide 21. Pagnotta et al. (2026), fig. 5. CC BY 4.0 per deck credit. [Open full-size figure](figures/week14-b21.jpg).](figures/week14-b21.jpg){fig-alt="Table shows successive generations of copied designs across experimental conditions."}
+
+![Compare the square, triangle and circle series. Which task shows the decrease in the discriminability time measure? *Week 14 Cognition-and-Mind*, slide 23. Pagnotta et al. (2026), extracted fig. 7b. CC BY 4.0 per deck credit. [Open full-size figure](figures/week14-b23.jpg).](figures/week14-b23.jpg){fig-alt="A chart compares changes through generations for communication, identity, and decoration conditions."}
+
+**Belief, representation, and change.** In the first deck a Bronze Age carving from Scandinavia illustrates the difficulty of naming a depicted action without its context. In ritual archaeology, patterned access, residues, and repeated deposits can support a claim about recurrent practice more directly than a claim about a particular belief. A proposed interpretation of the figure should fit its setting and related representations. Renfrew’s *sapient paradox* asks why recognizable changes in parts of the material record do not track the emergence of the species in a simple sequence. Preservation, demography, transmission and institutions can change the visibility or persistence of practices. Stibbard-Hawkes (2025) uses material inventories from living hunter-gatherers to test the assumption that surviving toolkits directly indicate cognitive capacity. Ask which practices use objects that decay or leave few recognizable traces. A regional increase in surviving art therefore leaves open when a capacity or practice first arose.
+
+![Identify the visible figures and lines before naming the action. What contextual comparison would help distinguish your readings? *Week 14 Cognition and Mind*, slide 4. Renfrew and Bahn (2020), p. 386, fig. 10.1. Original drawing credit and reuse unverified. [Open full-size figure](figures/week14-a04.jpg).](figures/week14-a04.jpg){fig-alt="Traced Scandinavian Bronze Age rock carving showing two figures above a long curved form."}
+
+![Follow the arrows from a ritual to proposed experience and social consequences. Which link could a deposit most directly help test? *Week 14 Cognition and Mind*, slide 18. Renfrew and Bahn (2020), fig. 10.49, presenting Roy Rappaport’s model. Original graphic credit and reuse unverified. [Open full-size figure](figures/week14-a18.jpg).](figures/week14-a18.jpg){fig-alt="Lecture diagram links ritual, religious experience and social or ecological functions."}
+
+### Prepare for your Weekly Reflection
+
+- **Pathway A — GenAI Critical Evaluation.** Read the research first. Ask a model what one gaze measure lets an archaeologist infer, then verify one statement against the figure and method. Explain what the model assumed about the historical comparison and state what evidence you would use to test it. Record your principal prompt and explain how you used the response.
+- **Pathway B — Scholarly Critical Comparison.** Compare two published interpretations or methods for connecting a material feature to cognition. Use the methods to identify the different claims they can support. Ground your own provisional conclusion in a specific observation and say what would change it.
+
+See [Weekly Reflections](../assignments/index.qmd#weekly-reflections-24) for course instructions and Canvas for submission. See the [Week 14 lecture index](../lecture-notes/index.qmd#week-14-cognition-mind-and-material-engagement) for lecture availability.
+
+## Critical reading and interpretation practice
+
+### 1. Connect trace and claim
+
+A hypothetical kiln dump holds several vessels with buckled walls. Name an observation, a possible making process, and one way to test it.
+
+<details class="week14-feedback">
+<summary>Example response for question 1 — Connect trace and claim</summary>
+
+The repeated buckling is the observation. Uneven pressure on wet clay is one candidate explanation. Look for deformation at the same stage in throwing trials and compare it with drying trials.
+
+</details>
+
+<details class="week14-feedback">
+<summary>Explanation for question 1 — Connect trace and claim</summary>
+
+A common shape could arise at more than one stage. Comparing traces produced by known processes helps make the linking argument explicit.
+
+</details>
+
+### 2. Assess a planned layout
+
+Two excavated streets meet at right angles. How would you compare a single planning episode with a convention maintained over time?
+
+<details class="week14-feedback">
+<summary>Example response for question 2 — Assess a planned layout</summary>
+
+Compare dates of the first street surfaces and adjoining foundations. A shared initial construction horizon would support unified planning. Sequential dates with retained alignments would support a continuing convention.
+
+</details>
+
+<details class="week14-feedback">
+<summary>Explanation for question 2 — Assess a planned layout</summary>
+
+Regularity addresses spatial organization. Relative or absolute chronology is needed to distinguish how that organization developed.
+
+</details>
+
+### 3. Explain skilled adjustment
+
+A novice copies a teacher’s hand position, but a wetter pot starts to wobble. What evidence would show learning beyond copying?
+
+<details class="week14-feedback">
+<summary>Example response for question 3 — Explain skilled adjustment</summary>
+
+The learner recognizes the wobble earlier and successfully changes pressure on several wetter or softer walls.
+
+</details>
+
+<details class="week14-feedback">
+<summary>Explanation for question 3 — Explain skilled adjustment</summary>
+
+Successful adjustment under changing conditions connects perception to action. A repeated posture alone leaves the role of sensory feedback open.
+
+</details>
+
+### 4. Read a saccade result
+
+Figure 1 shows a higher share of near-vertical saccades for some tested pottery styles. What was measured, and what alternative motivates Figure 12?
+
+<details class="week14-feedback">
+<summary>Example response for question 4 — Read a saccade result</summary>
+
+The study measured the direction of gaze jumps. Vessel outline could matter, so comparing versions with altered decoration helps test a layout effect.
+
+</details>
+
+<details class="week14-feedback">
+<summary>Explanation for question 4 — Read a saccade result</summary>
+
+A difference across styles can combine several features. A within-object comparison narrows the inference to what changed in that comparison.
+
+</details>
+
+### 5. Compare fixation and direction
+
+In a hypothetical museum trial, viewers pause on a motif longer than on the rim, but saccade direction hardly changes. How can both results hold?
+
+<details class="week14-feedback">
+<summary>Example response for question 5 — Compare fixation and direction</summary>
+
+The motif could hold gaze longer during fixations while the paths between pauses remain comparably oriented.
+
+</details>
+
+<details class="week14-feedback">
+<summary>Explanation for question 5 — Compare fixation and direction</summary>
+
+Fixation duration and saccade direction measure different properties. Longer viewing leaves open whether the stimulus was difficult, familiar, or significant to a person.
+
+</details>
+
+### 6. Test a claim about handaxe form
+
+A hypothetical assemblage contains highly symmetrical handaxes. Give two explanations and a comparison that could change your assessment.
+
+<details class="week14-feedback">
+<summary>Example response for question 6 — Test a claim about handaxe form</summary>
+
+Knappers might have pursued visual regularity or repeatedly balanced usable edges. Compare edge function, scar sequences and unused refinements with experimental reductions.
+
+</details>
+
+<details class="week14-feedback">
+<summary>Explanation for question 6 — Test a claim about handaxe form</summary>
+
+Final symmetry can arise through different sequences. Evidence of further shaping where function gains little would strengthen the case for an additional goal, while still leaving learned convention in play.
+
+</details>
+
+### 7. Qualify a symbolic interpretation
+
+A repeated engraving differentiates two experimental copying groups. What would strengthen an archaeological identity claim, and what conclusion would remain open?
+
+<details class="week14-feedback">
+<summary>Example response for question 7 — Qualify a symbolic interpretation</summary>
+
+Show that its occurrence tracks an independently supported social distinction across sites or contexts while accounting for chronology. Its precise meaning would still be unresolved.
+
+</details>
+
+<details class="week14-feedback">
+<summary>Explanation for question 7 — Qualify a symbolic interpretation</summary>
+
+Association with a social distinction can support an identity-related use. A specific message would require evidence that connects individual signs with particular meanings.
+
+</details>
+
+## Self-check
+
+A hypothetical study finds a new motif coinciding with a shift in modern viewers’ scanpaths. Give a defensible claim, an inference that needs independent evidence, and one comparison to run next.
+
+<details class="week14-feedback">
+<summary>Example response for self-check — Assess a gaze change</summary>
+
+The tested images produced different gaze patterns in modern viewers. To infer that the motif changed ancient viewing practices, examine where and how the pots were seen. Hold vessel shape fixed and compare otherwise similar images with and without the motif.
+
+</details>
+
+<details class="week14-feedback">
+<summary>Explanation for self-check — Assess a gaze change</summary>
+
+The controlled comparison tests a material contribution to gaze. Archaeological context is needed to connect that possibility to past exposure, activity, and interpretation.
+
+</details>
+
+## Required readings
+
+- Renfrew, Colin, and Paul G. Bahn. 2020. *Archaeology: Theories, Methods, and Practice*. 8th revised and updated ed. Thames & Hudson. Chapter 10, “What Did They Think? Cognition, Art, and Religion,” pp. 386–429.
+- Criado-Boado, Felipe, Luis M. Martínez, Manuel J. Blanco, Diego Alonso-Pablos, and Jadranka Verdonkschot. 2024. [“Archaeologiques of Sight: The Visual World Fosters the Engagement between Doing, Seeing, and Thinking.”](https://go.exlibris.link/SftKgWfX) *Journal of Anthropological Archaeology* 73, 101568. [Open publisher version](https://doi.org/10.1016/j.jaa.2023.101568).
+- Currie, Adrian, and Anton Killin. 2019. [“From Things to Thinking: Cognitive Archaeology.”](https://go.exlibris.link/84sywLT9) *Mind & Language* 34(2), 263–279.
+- O’Brien, Catherine, and Lambros Malafouris. 2025. [“Feeling How: MET and Embodied Cognition in the Learning of Pottery Skills.”](https://go.exlibris.link/jPQVx1wy) In *Craft and Design Practice from an Embodied Perspective*, edited by Nithikul Nimkulrat and Camilla Groth, pp. 53–65. Routledge.
+- Malafouris, Lambros. 2023. [“What Is Cognitive Archaeology? The Material Engagement Approach.”](https://academic.oup.com/edited-volume/41984/chapter/393750734) In *The Oxford Handbook of Cognitive Archaeology*, edited by Thomas Wynn, Karenleigh A. Overmann, and Frederick L. Coolidge, pp. 153–172. Oxford University Press.
+- Wynn, Thomas, and Tony Berlant. 2019. [“The Handaxe Aesthetic.”](https://go.exlibris.link/XbXC0y3w) In *Squeezing Minds From Stones: Cognitive Archaeology and the Evolution of the Human Mind*, edited by Karenleigh A. Overmann and Frederick L. Coolidge, pp. 278–303. Oxford University Press.
+
+## Companion studies
+
+- Vindrola-Padrós, Bruno, Lizzie Scholtus, Antje Nuthmann, Kata Furholt, and Johannes Müller. 2026. [“Visual Patterns of Attention in Prehistoric Central Germany: An Eye-tracking Study on Pottery Styles.”](https://doi.org/10.1017/S0959774326100572) *Cambridge Archaeological Journal* 36, 579–601.
+- Vindrola-Padrós, Bruno, Lizzie Scholtus, and Antje Nuthmann. 2026. [“Breakage and Uncertainty: How Potters Visually Engage with Cracks and Faults.”](https://doi.org/10.1177/20416695261494926) *i-Perception* 17(6), 1–28.
+- Pettitt, Paul, Lisa-Elen Meyering, and Robert Kentridge. 2020. [“Bringing Science to the Study of Ancient Senses—Archaeology and Visual Psychology.”](https://doi.org/10.1080/00438243.2020.1909932) *World Archaeology* 52(2), 183–204.
+- Stileman, Finn, and Alastair Key. 2025. [“When Less Is More: Risk, Reward and Optimisation in Acheulean Handaxe Manufacture and the Impact of Skill.”](https://www.repository.cam.ac.uk/items/40737080-8106-4482-931e-52f0f7214153) *Journal of Archaeological Science* 182, 106343.
+- Pagnotta, Murillo, Izzy Wisher, Malte Lau Petersen, Felix Riede, Kristian Tylén, and Riccardo Fusaroli. 2026. [“The Evolution of Symbolic Artefacts: How Function Shapes Form.”](https://www.sciencedirect.com/science/article/pii/S1090513826000814) *Evolution and Human Behavior* 47(5), 106902.
+- Stibbard-Hawkes, Duncan N. E. 2025. “Reconsidering the Link Between Past Material Culture and Cognition in Light of Contemporary Hunter–Gatherer Material Use.” *Behavioral and Brain Sciences* 48, e1.
