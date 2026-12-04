@@ -68,7 +68,7 @@ An **itinerary** traces changes in a thing’s material, place, use, and relatio
 
 ![Use the branching example to give the grinding stone two possible routes after its first use. Which observation would support the route into a wall? Week 7 lecture, slide 14. [Open full-size slide 14](figures/week07-lecture-slide-14.jpg).](figures/week07-lecture-slide-14.jpg){fig-alt="Object biographies emphasize stages in a life history. The itinerary diagram emphasizes paths that can branch through reuse, movement, collection and analysis."}
 
-Joyce’s Ulua marble vases show why following movement matters. Compositional comparisons link many vessels to marble from a quarry near Santa Rita, and Joyce discusses carving likely in or near Travesia, subsequent circulation, and eventual collection (2012:124–125). The quarry, workshop, findspot, and museum each answer different questions about a vase’s history. Similarly, moving the compound’s stone into a wall would change what it enabled and what work was needed to use it again. Optional reading Bauer (2019) follows such relationships through movement, including after excavation.
+Joyce’s Ulua marble vases show why following movement matters. Compositional comparisons link many vessels to marble from a quarry near Santa Rita, and Joyce discusses carving likely in or near Travesia, subsequent circulation, and eventual collection (2012:124–125). The quarry, workshop, findspot, and museum each answer different questions about a vase’s history. Similarly, moving the compound’s stone into a wall would change what it enabled and what work was needed to use it again. Bauer (2019) follows such relationships through movement, including after excavation.
 
 ## Part III. Trace human–thing entanglement
 
@@ -152,7 +152,7 @@ Return to the hypothetical compound. Thin patches concentrated along a worn rout
 
 In your conclusion, identify a material property, the activity it could support, the conditions under which that link holds, and the work it required. Then name a rival explanation and an observation that could change your assessment. A pattern repeated across houses can support an inference about maintenance, while claims about any resident’s motives or experience demand evidence at a different scale.
 
-See the [Week 7 reading schedule](../syllabus.qmd#week-7-material-culture-and-materiality), [Week 7 lecture index](../lecture-notes/index.qmd#week-7-material-culture-and-materiality), and [Assignments page](../assignments/index.qmd).
+Read the two required texts listed below. See the [Week 7 lecture index](../lecture-notes/index.qmd#week-7-material-culture-and-materiality) and [Assignments page](../assignments/index.qmd) for the presentation and reflection instructions.
 
 ## Critical reading and interpretation practice
 
@@ -266,19 +266,19 @@ Composition measures the material that survived. A reconstruction can test what 
 
 ### 7. Bring the readings into conversation
 
-Use Joyce and Price to explain why a recovered object can support a question about lived experience while leaving more than one interpretation open.
+Use Joyce and Hodder to explain how following an object’s history can reveal a dependency. Name an observation that constrains the claim and a question it leaves open.
 
 <details class="week07-feedback">
 <summary>Example response for question 7 — Bring the readings into conversation</summary>
 
-Joyce’s Ulua vases (pp. 124–125) connect material composition with quarrying, carving, and circulation. Price’s Amarna cones (pp. 12–13) connect surviving wax to a question about fragrance and its value. In both cases the physical evidence constrains one point in a longer history.
+Joyce’s Ulua vases (pp. 124–125 in the supplied copy) link carving to the procurement of suitable marble. The sourcing comparison helps locate where the material came from while leaving individual journeys open. Hodder’s Abu Hureyra example (pp. 162–163) shows how households might rely on heavy food-processing equipment where it was kept. Seasonal return could produce repeated use without year-round residence.
 
 </details>
 
 <details class="week07-feedback">
 <summary>Explanation for question 7 — Bring the readings into conversation</summary>
 
-Quarry comparisons can support a source without establishing each vase’s journey. Wax composition can support a reconstruction without resolving how a cone was used or valued. Name the additional evidence that would connect the observed material to the proposed practice.
+Joyce traces how relationships to a thing change as it moves. Hodder asks what continued reliance on a thing makes possible and what new requirements follow. Keep the inferred source, route, and activity separate, and look for independent evidence of when and where people used the object.
 
 </details>
 
@@ -302,22 +302,18 @@ The response connects a material property to a task and a possible cost. It iden
 
 ## Required readings
 
-- Joyce, Rosemary A. 2012. Life with Things: Archaeology and Materiality. In *Archaeology and Anthropology: Past, Present and Future*, pp. 119–132 in the assigned copy.
-- Price, Robyn. 2026. Imagination, Materiality and Value: Unlocking Sensory Experience in Archaeology. *Cambridge Archaeological Journal*, FirstView, pp. 1–15. [Publisher DOI](https://doi.org/10.1017/S0959774326100523).
-
-### Optional readings
-
-- Bauer (2019), *Itinerant Objects*, pp. 335–352.
-- Kovacevich and Callaghan, *On Value and Values*, pp. 163–200, as listed in the syllabus.
-- Küchler and Carroll (2021), *A Return to the Object*.
-
-### Supplementary case study
-
 - Hodder, Ian. 2018. [Things and the Slow Neolithic: The Middle Eastern Transformation](https://go.exlibris.link/GcC1Grfq). *Journal of Archaeological Method and Theory* 25(1):155–177.
+- Joyce, Rosemary A. 2012. [Life with Things: Archaeology and Materiality](https://go.exlibris.link/x95FdycP). In *Archaeology and Anthropology: Past, Present and Future*, edited by David Shankland, pp. 133–145. Berg, New York. The supplied copy is numbered pp. 119–132, and the guide uses those page numbers.
+
+### Supplementary sources used in the guide
+
+- Price, Robyn. 2026. Imagination, Materiality and Value: Unlocking Sensory Experience in Archaeology. *Cambridge Archaeological Journal*, FirstView, pp. 1–15. [Publisher DOI](https://doi.org/10.1017/S0959774326100523).
+- Bauer (2019), *Itinerant Objects*, pp. 335–352.
+- Kovacevich and Callaghan (2023), *On Value and Values*, pp. 163–200.
+- Küchler and Carroll (2021), *A Return to the Object*.
 - Hodder, Ian. 2014. *The Entanglements of Humans and Things: A Long-Term View*. See pp. 19–20 on dependence and dependency.
 - Hodder, Ian. 2012. *Entangled*. See fig. 9.2 for the earlier Çatalhöyük tanglegram.
 - Hodder, Ian. 2018. *Where Are We Heading?* See pp. 113–116 on path dependence and partial reversals.
-
 - Hodder, Ian. 2022. Staying Egalitarian and the Origins of Agriculture in the Middle East. *Cambridge Archaeological Journal* 32(4):619–642. [Publisher DOI](https://doi.org/10.1017/S0959774322000063).
 - Hodder, Ian, and Angus Mol. 2016. Network Analysis and Entanglement. *Journal of Archaeological Method and Theory* 23:1066–1094. See fig. 1. [Publisher DOI](https://doi.org/10.1007/s10816-015-9259-6).
 - Ingold, Tim. 2007. Materials against Materiality. *Archaeological Dialogues* 14(1):1–16. [Publisher DOI](https://doi.org/10.1017/S1380203807002127).
