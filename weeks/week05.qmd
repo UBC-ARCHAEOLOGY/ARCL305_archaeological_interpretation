@@ -50,9 +50,19 @@ A storage study could ask how much food the compound could hold. Measure room ar
 
 The lecture calls this **disciplined openness** (22-slide export, slides 2–7). Start with a question and a scale. Explain what a perspective makes visible, what it takes for granted, and what would make its interpretation less plausible. The same room measurements may enter several arguments, with a different link between the evidence and each claim.
 
+![Read the open and disciplined branches together. Pick a question about the compound and name one observation and one assumption you would check. Week 5 lecture, 22-slide PDF, slide 4. [Open full-size slide 4](figures/week05-lecture-slide-04.jpg).](figures/week05-lecture-slide-04.jpg){fig-alt="Two branches connect openness to several perspectives with scrutiny of evidence, comparison, historical setting and ethics."}
+
+![Choose two of the traditions listed. For the storage rooms, write one question each could ask and identify where their evidence might overlap. Week 5 lecture, 22-slide PDF, slide 5. [Open full-size slide 5](figures/week05-lecture-slide-05.jpg).](figures/week05-lecture-slide-05.jpg){fig-alt="The slide presents archaeology as a field of coexisting and interacting theoretical traditions."}
+
+![Choose one shortcut in the slide. Explain what would go wrong if you used that shortcut to interpret the narrowed doorway, then name a check that would improve the argument. Week 5 lecture, 22-slide PDF, slide 7. [Open full-size slide 7](figures/week05-lecture-slide-07.jpg).](figures/week05-lecture-slide-07.jpg){fig-alt="Three boxes identify theory-free reasoning, unrestricted interpretation and mixing incompatible assumptions as shortcuts to avoid."}
+
 ## Part II. Use agency as a bridge concept
 
+![Choose one theme and ask how two approaches would investigate it. For example, what would each need to know about who repaired the courtyard and who used it? Week 5 lecture, 22-slide PDF, slide 10. [Open full-size slide 10](figures/week05-lecture-slide-10.jpg).](figures/week05-lecture-slide-10.jpg){fig-alt="The lecture shows gender, agency, symbols, material culture and Indigenous perspectives converging on archaeological questions."}
+
 Hegmon (2003:213, 216–217) describes **processual-plus** as a development in North American archaeology. Empirical inquiry and the testing of explanations continued as researchers pursued questions about gender, agency, symbolism, and other issues that crossed established theoretical divisions. Treat this as a description of research at a particular time and place. The lecture asks whose concerns are treated as additions when one tradition supplies the starting assumptions (22-slide export, slides 11–19). For example, a study that assigns labour to a self-contained household at the outset may miss how the division of labour itself produced household boundaries.
+
+![Choose a research method in one column and a topic in the other. How could a phase-by-phase plan comparison help investigate changing access to storage? Week 5 lecture, 22-slide PDF, slide 12. [Open full-size slide 12](figures/week05-lecture-slide-12.jpg).](figures/week05-lecture-slide-12.jpg){fig-alt="The lecture pairs empirical research commitments with topics such as agency, gender, meaning, identity and community perspectives."}
 
 ![Compare the slide’s emphasis on systems with its emphasis on actors and practice. In the compound, ask how an existing doorway constrained movement and how residents’ repeated repairs or changes could remake that constraint. ARCL305 Week 5 lecture, 22-slide PDF, slide 14. [Open full-size figure](figures/week05-lecture-agency.png).](figures/week05-lecture-agency.png){fig-alt="The lecture contrasts attention to systems with attention to actors and meanings. Practice theory connects them by asking how action takes place within existing arrangements and can reproduce or change them."}
 
@@ -60,7 +70,13 @@ Hegmon (2003:213, 216–217) describes **processual-plus** as a development in N
 
 Hegmon (2003:220) illustrates the shift with Pauketat’s work on Mississippian societies. His earlier account emphasized elite control of ideology. His later work also considered how actions by commoners and emerging elites produced mounds and hierarchies that not everyone intended. In the compound, a similar distinction matters. People might repair the courtyard to keep it usable while their repeated actions reinforce who owes work to whom.
 
+Gaydarska and colleagues (2024:7–8) point out that studies of migration can describe population movements while overlooking whether families moved together, who moved seasonally, and how mobility varied by age or gender. Apply that shift in scale to courtyard maintenance. A pattern of repeated repairs can support an argument about recurring work. To investigate its organization by age or gender, look for independently contextualized evidence about tasks and access over time. Treat any assignment of tasks to social categories as a claim to assess.
+
 Repeated resurfacing supports an inference of recurrent maintenance. It leaves the organization of work open. Shared repair materials and coordinated resurfacing across adjoining compounds could support cooperation, provided the episodes were contemporary. One crew working under central direction could also leave similar surfaces. A central crew and cooperating residents could both have contributed. Compare access, the timing of repairs, and how standardized the work was before inferring how work was organized.
+
+![Compare two questions about the doorway. What evidence would support a shift in where people could go? What additional evidence would help you assess what the boundary meant? Week 5 lecture, 22-slide PDF, slide 15. [Open full-size slide 15](figures/week05-lecture-slide-15.jpg).](figures/week05-lecture-slide-15.jpg){fig-alt="Symbolism and interpretation open questions about politics, ritual communication, identity and social memory that still call for evidence."}
+
+![Choose one change in vocabulary. For the compound, turn a label such as “ritual as integration” into a question about an activity and evidence that would connect that activity with cooperation. Week 5 lecture, 22-slide PDF, slide 17. [Open full-size slide 17](figures/week05-lecture-slide-17.jpg).](figures/week05-lecture-slide-17.jpg){fig-alt="Paired terms show changes in how archaeologists framed evolution, models, mobility, landscapes and ritual."}
 
 ## Part III. Decide how accounts relate
 
@@ -72,15 +88,27 @@ Repeated resurfacing supports an inference of recurrent maintenance. It leaves t
 
 **Premise-level disagreements** concern what an account assumes. If one survey counts households by enclosure walls and another by recurrent cooperation, their counts could refer to different units. Repair sequences across several compounds or shared access paths could test whether those units correspond in this case. If the evidence leaves the relationship unresolved, keep both definitions visible and explain what each count measures.
 
+Renfrew and Bahn (2020:492) use feedback to explain how the outcome of one activity changes conditions for the next round. In the **hypothetical compound**, if shared storage helped people bridge seasonal shortages and those benefits encouraged further contributions, the loop could reinforce pooling. To test it, compare several dated cycles. Look for evidence of food entering and leaving the stores and whether contributions continued or grew. If jar capacity expanded without evidence of repeated use, distinguish possible capacity from the proposed feedback.
+
+![Follow the arrow that returns from a later stage to an earlier one. In the compound, what observations would help test whether shared storage encouraged another round of contributions? Renfrew and Bahn (2020:492, unnumbered feedback diagram). [Open full-size reading figure](figures/week05-renfrew-bahn-feedback.jpg).](figures/week05-renfrew-bahn-feedback.jpg){fig-alt="Three stages labelled A, B and C lie on a forward flow. An arrow loops from the flow after B back to the flow before B, illustrating feedback."}
+
 Combining perspectives takes a linking argument. State how one result bears on the other, or why the contrast should stay open. The longer Week 5 deck (slides 20, 29–31, 35) uses this distinction to move from assembling perspectives to comparing claims.
+
+![Choose an assumption that would be easy to carry over when borrowing a method from another tradition. In the compound, how could starting with walls as the unit of analysis change what you count as cooperative work? Week 5 lecture, 22-slide PDF, slide 19. [Open full-size slide 19](figures/week05-lecture-slide-19.jpg).](figures/week05-lecture-slide-19.jpg){fig-alt="The slide asks who defines the baseline in processual-plus and whether critical approaches can change its starting assumptions."}
+
+The exchange between Moss (2005:581–583) and Hegmon (2005:588–590) gives that question a disciplinary example. Moss argues that folding feminist, Marxist and postcolonial critiques into a broad processual label can mute their challenges to archaeological practice and political authority. Hegmon replies that common ground can accommodate critical research and political commitments. In the compound case, ask whether a new perspective adds evidence about who did the work, changes how work and households are defined, or redirects who decides the research question.
 
 ## Part IV. Follow relations and ask who has authority
 
 Crellin and colleagues present dialogue as a way to expose differences and uncertainties (2021:185–187, 202). A **relational** inquiry can ask how a household was made and sustained through doing work together, moving between spaces, and maintaining obligations. That changes the unit of study. In the compound, map routes between courtyards and compare repair episodes across walls. The changed doorway might have redirected movement and helped sustain a new arrangement. This claim needs evidence about routes and timing. The authors distinguish several uses of relations (pp. 186–189). Modeling connections across rooms changes the unit of analysis. An ontological disagreement goes further and asks what kinds of entities and relations exist, for instance whether a household is a stable entity with ties to others or emerges through those ties.
 
+![Trace how one material feature enters a relation. For the narrowed doorway, explain how its physical arrangement could shape recurring movement and how later users could alter that arrangement. Week 5 lecture, 22-slide PDF, slide 16. [Open full-size slide 16](figures/week05-lecture-slide-16.jpg).](figures/week05-lecture-slide-16.jpg){fig-alt="The material-culture slide asks how objects and spaces can participate in social relations, memory and practice."}
+
 **Epistemic pluralism** asks how different ways of knowing shape an inquiry and whose judgments carry authority. Crellin and colleagues discuss Indigenous paradigms, distinct contexts of knowledge, and changes in power and authority (2021:190–191, 194–196). Applying the lesson to a project means working with the relevant Nation or community through its own protocols to establish who can set questions, guide interpretations, and decide what may be recorded or released. Different communities and knowledge holders may have different responsibilities and positions.
 
 ![Follow the decisions from question-setting to interpretation and sharing. In a project about a place, identify who could redirect a question or limit what goes on a public map. Original diagram informed by the longer Week 5 deck, slides 24–25, and Crellin and colleagues (2021:190–191, 194–196).](figures/week05-authority.svg){fig-alt="The diagram follows three project decisions: who sets questions, who guides evidence and interpretation, and who decides what information may be recorded or shared. Early decisions can change later work."}
+
+In the conclusion’s dialogue, Cipolla calls for assessing whether decolonization efforts change power and authority. Montgomery emphasizes structural inequality and the value of starting from the practices and priorities of specific people and places (Crellin et al. 2021:194–196). For a proposed map, identify a decision that could actually change hands and the evidence you would need to establish who made it.
 
 For example, researchers may propose publishing a map of movement routes. Knowledge holders with responsibility for the place may guide which relationships are appropriate to study, how the map should be interpreted, and whether sensitive locations can be included. A project could use an approved generalized map or restrict sharing under the agreed protocol. The protocol governs what the project can do. To defend a claim about the ancient doorway, explain which evidence is appropriate to that claim and how it supports it.
 
@@ -89,6 +117,8 @@ For example, researchers may propose publishing a map of movement routes. Knowle
 Return to the jars. If similar storage clusters, cooking residues, and access arrangements recur across compounds from the same phase, the pattern would support ordinary household provisioning. If one restricted room shows repeated deliveries tied independently to several producers, and dated deposits elsewhere show recurrent outward transfers, coordinated redistribution becomes more plausible. Fabric analysis and sourcing can link jars to a production region. Identifying particular producers, the origins of the contents, and any onward transfers takes independent evidence. Restricted access could also reflect safe storage.
 
 A qualified interpretation might say that the jars establish a storage concentration and that the phased doorway evidence suggests some control over access. The same observations leave open who supplied the stores and where goods went. Coordination and household provisioning could have operated together or at different times. Track the claims separately and explain what a new observation would change.
+
+![Use the slide’s collective monument as a second example. Choose a question about construction or repeated use and one about who can interpret or share information. Identify what would answer each question. Week 5 lecture, 22-slide PDF, slide 21. [Open full-size slide 21](figures/week05-lecture-slide-21.jpg).](figures/week05-lecture-slide-21.jpg){fig-alt="Two columns compare possible questions about a collective burial monument with prompts about evidence, assumptions and interpretive authority."}
 
 This is the move into [Week 6](week06.qmd). State the observation and claim, give the reasoning that connects them, identify a rival that fits, and specify what evidence would distinguish the accounts. If the disagreement concerns the question, unit of study, or authority to share, state that directly so students can see what the comparison can resolve.
 
@@ -242,7 +272,17 @@ The comparison names one pattern and specifies evidence that could change the re
 
 ## Reading guide
 
-The first two readings are required. The syllabus lists two optional chapters. Gaydarska and colleagues (2024:1–15) ask why gender remains marginalized in archaeological research and debate. Renfrew and Bahn (2020:476–503) compare ways of explaining change. Read them after the two required selections.
+**Required**
 
-- Hegmon, Michelle. 2003. Setting Theoretical Egos Aside: Issues and Theory in North American Archaeology. *American Antiquity* 68(2):213–243.
-- Crellin, Rachel J., Craig N. Cipolla, Lindsay M. Montgomery, Oliver J. T. Harris, and Sophie V. Moore. 2021. Conclusion: Continuing Dialogues. In *Archaeological Theory in Dialogue*, pp. 185–202.
+- Hegmon, Michelle. 2003. [Setting Theoretical Egos Aside: Issues and Theory in North American Archaeology](https://go.exlibris.link/tkM6n4kc). *American Antiquity* 68(2):213–243.
+- Crellin, Rachel J., Craig N. Cipolla, Lindsay M. Montgomery, Oliver J. T. Harris, and Sophie V. Moore. 2021. [Conclusion: Continuing Dialogues](https://go.exlibris.link/K8xNXV1S). In *Archaeological Theory in Dialogue*, pp. 185–202. Routledge.
+
+**Optional**
+
+- Gaydarska, Bisserka, Uroš Matić, Laura Coltofean, and Marta Díaz-Guardamino. 2024. Let's Talk About Gender—The Place of Gender in Current Archaeological Debates. In [*Gender Trouble and Current Archaeological Debates*](https://go.exlibris.link/ZLVXX1wy), pp. 1–15. Springer.
+- Renfrew, Colin, and Paul G. Bahn. 2020. Why Did Things Change? Explanation in Archaeology. In *Archaeology: Theories, Methods, and Practice*, 8th ed., pp. 476–503. Thames & Hudson.
+
+**Supplementary**
+
+- Moss, Madonna L. 2005. Rifts in the Theoretical Landscape of Archaeology in the United States: A Comment on Hegmon and Watkins. *American Antiquity* 70(3):581–587.
+- Hegmon, Michelle. 2005. No More Theory Wars: A Response to Moss. *American Antiquity* 70(3):588–590.
