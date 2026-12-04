@@ -1,28 +1,286 @@
 ---
 title: "Week 11 — Food, Cuisine, and Feasting"
 toc: true
+toc-depth: 3
+back-to-top-navigation: false
 ---
+
+<style>
+.week11-feedback {
+  border: 1px solid #9aaaba;
+  border-radius: .35rem;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+}
+.week11-feedback > summary {
+  color: #153a60;
+  cursor: pointer;
+  font-weight: 600;
+}
+.week11-feedback > summary:focus-visible {
+  outline: 2px solid #245aa0;
+  outline-offset: .2rem;
+}
+.week11-feedback > p {
+  margin: .6rem 0 .25rem;
+}
+</style>
 
 ## Overview
 
-Study guide forthcoming.
+**How can archaeologists tell what people prepared, how they shared it, and what relationships a meal helped create?** A charred seed, a cooking pot, and the fragments of a decorated cup each preserve a different part of the answer. At Cerro Baúl in southern Peru, brewery rooms and broken drinking vessels help us ask how Wari hosts organized production and participation.
 
-## Key Questions
+By the end, you should be able to connect a trace to a preparation or consumption practice, evaluate whether an assemblage represents a feast, and distinguish evidence of event scale from evidence of who took part.
 
-Content forthcoming.
+## Part I. Follow food from preparation to deposition
 
-## Key Concepts
+**Diet** concerns what people consumed. **Foodways** also include acquiring, processing, storing, serving, sharing, and discarding food. Think about where evidence enters the sequence. A carbonized seed can document a plant’s presence in a deposit. A cooking vessel may retain evidence of heating or contents. Human tissue can register longer-term dietary contributions over a period specific to that tissue. These observations have different time scales and different routes into the record (Banning 2026:239–250).
 
-Content forthcoming.
+![Choose one operation and identify a trace that could survive. What might enter a deposit during processing or disposal, and what would help you connect it with a particular meal? *Food and Feasting*, slide 4. [Open full-size slide](figures/week11-food-04.png).](figures/week11-food-04.png){fig-alt="A foodways sequence runs from procurement and storage through preparation, serving, eating, discard, and memory. Archaeological traces can enter the record at different stages."}
 
-## Required Readings
+Bones, seeds and vessels are only part of a meal. Charring may preserve seeds that would otherwise decay. Fragmentation can increase counts of identifiable bones without increasing the number of animals consumed. Recovery methods can favour larger or more visible remains. Identify what you counted, compare deposits recovered in similar ways, and determine whether material accumulated over time before treating a concentration as one event (Banning 2026:240–246, 255–256).
 
-See the [course syllabus](../syllabus.qmd).
+**Cuisine** is a learned repertoire of ways to transform, combine, and serve foods. Graff (2020:340–343) distinguishes the practices of preparation from ingredients or nutrient intake. The same grain can be boiled, milled, or fermented. To argue for a shared cuisine, compare recurring combinations of processing marks, vessels, and contexts in several households or events. One seed may identify an ingredient while leaving preparation open.
 
-## Lecture Materials
+## Part II. Commensality, feasts, and food politics
 
-Lecture materials forthcoming.
+**Commensality** means eating or drinking together. It can create intimacy or obligation while assigning different places or portions to participants. Hastorf (2017:179–182) treats ordinary meals and overtly political occasions as settings where authority can be enacted. Ask who can decide where others sit, when people are served, or who performs the work. The people who make an event possible may differ from the people publicly recognized as hosts.
 
-## Weekly Reflection
+![Compare the seated and reclining diners with the standing attendants. What relationships does this image present, and whose labour would you need to investigate through other sources? *Food and Feasting*, slide 8. Neo-Assyrian garden banquet relief, Nineveh, British Museum 124920. Reproduction from Banning (2026:256, fig. 11.4), after Justi et al. (1905:94). [Open full-size slide](figures/week11-food-08.png).](figures/week11-food-08.png){fig-alt="Neo-Assyrian banquet relief with seated or reclining diners and standing attendants. Their different positions direct attention to participation and service."}
 
-See [Assignments](../assignments/index.qmd).
+The banquet relief presents selected people and relationships from a royal point of view. It leaves open who else attended and what was actually served.
+
+A **feast** is a marked occasion of shared consumption. Establish what made an event unusual within the local range of meals. Banning (2026:254–256) compares possible clues such as quantity, uncommon foods, special preparation, serving equipment, and setting. A concentrated dump could be one event, accumulated refuse, or debris moved from elsewhere. Test the deposit’s formation before treating it as a meal. A small gathering with unusual foods and repeated serving practices can also be socially consequential.
+
+![Use the diagram to build a case from evidence that answers different questions. Pair a measure of scale with a clue about event timing. What alternative would still fit both? *Food and Feasting*, slide 13. [Open full-size slide](figures/week11-food-13.png).](figures/week11-food-13.png){fig-alt="Potential feast indicators include quantity, food variety, equipment, performance, space, and disposal. Several independent traces are needed to evaluate a feast hypothesis."}
+
+Twiss (2019:98–102) emphasizes that feasts can build cooperation and draw boundaries at the same time. Compare access to a courtyard with access to particular cups or portions inside it. A host might invite allies from outside while distinguishing their roles in service. Evidence of unequal treatment is a starting point for asking how an event was organized. It leaves motives open.
+
+![Compare solidarity, distinction, and hospitality. How might matching cups express connection while invitation or portioning still distinguished guests? *Food and Feasting*, slide 11. Later Inca wooden keros from Museo Inka, Cuzco. Photograph by Daniel Antonio Giannoni Succar, Nash (2012, fig. 56). [Open full-size slide](figures/week11-food-11.png).](figures/week11-food-11.png){fig-alt="Three boxes describe solidarity, distinction, and hospitality. The accompanying image shows a pair of similarly decorated Inca wooden cups of unequal size, a later comparison that opens questions about how people were served."}
+
+## Part III. Consuming Kero · production at Cerro Baúl
+
+Williams and Nash (2021:1–3) study **Cerro Baúl**, a Wari provincial centre in the Moquegua region of southern Peru near Tiwanaku communities. The study situates Wari expansion in the Middle Horizon (approximately 600–1000 CE) and proposes that the brewery may have been founded as early as 650 CE. Its latest surfaces and most recovered ceramics postdate 1000 CE. A **kero** is an Andean drinking tumbler, often with a flaring profile. The article also distinguishes other cup forms, including cups without flaring necks. **Molle beer** is a fermented drink made using the fruit of the Peruvian pepper tree (*Schinus molle*). *Chicha* here refers to Andean beer. The study considers maize beer and molle beer alongside the possibility of recipes combining ingredients. The authors ask how beverage preparation, cups, and ways of sharing could help create Wari elite identities and relationships.
+
+![Locate Cerro Baúl in the southern study region and examine the summit setting. What evidence beyond the map would show whether drinking equipment was used similarly in nearby communities? *Food and Feasting*, slide 16, including Williams and Nash (2021, fig. 1). [Open full-size slide](figures/week11-food-16.png).](figures/week11-food-16.png){fig-alt="Cerro Baúl appears on a hill above the valley. An inset map locates the summit and southern Peru study region."}
+
+### What supports brewing?
+
+The brewery occupies Unit 1 in the administrative core of Sector B. Four central rooms occupy about **250–300 m²**. The complex extends to **more than 400 m²** with adjacent structures. In **Room 2C**, the authors report upwards of a dozen hearths along the northwest wall, upright supports, spent fuel ash, and fragments from sooted and burnt vats. Pits in the floor contained spent molle seeds. **Rooms 4 and 42A** had large grinding stones, with a row still in place in 42A. **Room 1** contained about a dozen oversized jars along its north wall. The large vessels commonly stood nearly a metre tall. The authors report rim diameters up to **30 cm** and capacities of roughly **150–300 L** for the large forms (2021:2–4, figs. 2–4).
+
+![Find Room 2C’s row of hearths and vat supports, then locate Room 1 and Room 42A. How does separating these activities strengthen a production argument? *Food and Feasting*, slide 18, plan from Williams and Nash (2021:3, fig. 2). [Open full-size slide](figures/week11-food-18.png).](figures/week11-food-18.png){fig-alt="Brewery plan with the row of hearth and ash features in Room 2C, Room 1 in the centre, and Room 42A to the west. The map legend distinguishes vats, stones, and hearth or ash features."}
+
+A hearth supports heating. A grinding stone can process many foods. The brewing interpretation comes from their association with heat-altered vats, molle processing waste, capacity for storage, and spatially differentiated work areas. Some rooms could have supported other food preparation as well. The authors infer the likely operations from their context and the fit between them. The remains give limited purchase on exact recipes, proportions, or the contents of particular cups.
+
+![Choose two observations that support different stages of beverage production. Which evidence would survive if the same hearths had been used mainly for ordinary cooking? *Consuming Kero*, slide 7. [Open full-size slide](figures/week11-kero-07.png).](figures/week11-kero-07.png){fig-alt="Botanical remains, hearths, grinding stones, vessels, and work areas each support a different part of the interpretation of large-scale brewing."}
+
+## Part IV. Who drank, how, and with what consequences?
+
+### From vessel form to service
+
+Wide-mouthed sooted pots are compatible with heating. Narrow-necked oversized jars are better suited to holding liquid; serving bottles and drinking vessels provide a separate line of evidence for handling and consumption. The authors identify **over 28 cups** in the brewery assemblage, **11** in approximately **520 m²** excavated in the palace complex, and **16** in the roughly **130 m²** Unit 26 area associated with a terminal feasting event in Sector C (Williams and Nash 2021:5). These contexts differ in formation and excavation coverage. The comparison supports concentration in ceremonial and production-related contexts, while leaving the number of drinkers open.
+
+![Compare the mouths and bases of production, storage, and serving vessels. Which features are consistent with heating, and which identify opportunities for holding or dispensing liquids? What could confirm actual use? *Food and Feasting*, slide 22, drawings by J. Seagard, Field Museum, from Williams and Nash (2021:4, fig. 3). [Open full-size slide](figures/week11-food-22.png).](figures/week11-food-22.png){fig-alt="Vessel outlines contrast large cooking and storage forms with cups, serving vessels and other smaller forms. Shape supports a functional hypothesis that must be checked against traces and contexts."}
+
+### Scale, matching, and access
+
+The largest kero illustrated by example V003 holds **more than 1.5 L**, V005 **0.5 L or more**, and the smaller example cups V007 and V006 about **250 mL and 350 mL**, respectively (2021:5). These volumes describe capacity. Vessels could be partly filled, shared, or refilled. The large jars show the capacity to hold substantial quantities, leaving batch sizes and numbers served open. To estimate how many people could gather, examine circulation, access, and space. To identify participants, ask what evidence associates specific people with those places and vessels. Williams and Nash (2021:11) contrast smaller internal drinking venues at Cerro Mejía and Cerro Trapiche with large public feasts. Compare access and equipment across those settings before assuming that the same beverage recruited the same kinds of participants.
+
+Williams and Nash distinguish closely matched **sets** from looser **groups** whose forms or designs resemble one another. Sets A and B each contain at least four closely matched cups (2021:4–6, fig. 5). Such repetition supports deliberate coordination. The four front-facing deity keros share a design scheme, but details vary, leaving open whether the vessels were made together, replaced over time, or intentionally differentiated (fig. 6).
+
+![Compare band placement and proportions on the four reconstructed cups. What supports a coordinated set? Could four cups have served different people in successive rounds? *Food and Feasting*, slide 23, photographs by Patrick Ryan Williams, reproduced from Nash (2012, fig. 68). [Open full-size slide](figures/week11-food-23.png).](figures/week11-food-23.png){fig-alt="Four reconstructed Cerro Baúl cups have closely repeated profiles and painted bands. The photographs also show missing sections and joins after breakage."}
+
+### Drinking and social identity
+
+Dietler (2020:119–122) calls alcohol **embodied material culture**. People produce it to be consumed, and learn how much to drink, with whom, and under what conditions. Apply that idea to the Wari assemblage. A matching cup could coordinate gestures or rounds of service. Cup imagery, size, and how a vessel was held could also differentiate roles. To test a connection with identity, look for repeated associations between particular equipment, spaces, and ways of participating.
+
+![Compare the contexts in which cups occur in the Wari and Tiwanaku examples. How would different recovery or disposal histories affect a claim about who used them? *Consuming Kero*, slide 5, summarizing Williams and Nash (2021:2). [Open full-size slide](figures/week11-kero-05.png).](figures/week11-kero-05.png){fig-alt="The slide contrasts Wari cup concentration in institutional and ceremonial contexts with wider domestic and mortuary occurrence in the Tiwanaku comparison."}
+
+At least **15 drinking-vessel bases** bear marks scratched after firing (2021:7–11, fig. 10). The timing supports modification of completed vessels. A base mark might become visible to companions when a cup was lifted or be felt while it was held. Ownership, allocation of different beverages, and ritual roles are proposals. Different kinds of evidence would be needed to distinguish them. The authors also consider participation by women. Evidence from work areas and comparative contexts can raise questions about brewing and drinking roles, while cup sizes or base marks alone do not establish a drinker’s gender or status.
+
+![Compare the marked and unmarked positions on vessels. Which claim follows from a mark cut after firing, and which claims need evidence about use? *Food and Feasting*, slide 26, with an excerpt from Williams and Nash (2021:11, fig. 10), drawings by J. Seagard, Field Museum. [Open full-size slide](figures/week11-food-26.png).](figures/week11-food-26.png){fig-alt="A slide separates post-firing modification from hypotheses about ownership, beverage type, ritual stage, or identity. Its partial drawing panel shows marks on the bases of cups and keros."}
+
+![Read the two site columns separately. What evidence from another Wari-affiliated site could make a hypothesis more plausible, and what sample would be needed to test it at Cerro Baúl? *Consuming Kero*, slide 14, comparing Cerro Baúl with Quilcapampa and Biwer et al. (2022). [Open full-size slide](figures/week11-kero-14.png).](figures/week11-kero-14.png){fig-alt="The slide compares speculative reasons for marking Cerro Baúl cups with the association of vilca seeds and processed molle at Quilcapampa. The evidence comes from separate sites."}
+
+At Quilcapampa the association of vilca and processed molle gives an independent comparison (Biwer et al. 2022). It raises a possibility about some Wari drinking practices. It cannot identify a particular beverage at Cerro Baúl. Likewise, a distinctive cup style may show participation in a shared visual tradition, while provenance and context are needed to assess movement, local imitation, or the social identity of a person using it.
+
+### Compare two explanations using the published evidence
+
+**Structured hospitality.** The brewery’s capacity and concentrated drinking equipment fit institutional hosting. Matching sets, variable capacities, and marks could have organized service and signalled roles across repeated occasions. Ask whether sets and marks recur in contexts with independent evidence of restricted or differentiated access.
+
+**Service equipment brought together at closure.** Matching cups could have made service easier over the life of the brewery. Vessel fragments that join across rooms and differ in burning support deliberate breakage and dispersal in the closure event (2021:3). The final deposit can bring together vessels used by different people at different times. Ask which associations come from activity surfaces, which come from closure, and how you could distinguish ordinary service routines from the roles proposed for particular guests.
+
+Both accounts can contribute. A closure deposit preserves part of the history of service while complicating reconstruction of a single feast or guest list. Compare the brewery plan and vessel sets with the account of breakage before deciding which claim the evidence supports most directly.
+
+## Part V. Prepare your Weekly Reflection
+
+Frame a question about the strength of an inference. Choose one observation and its location in the publication, then identify a rival explanation and an observation that could change your mind.
+
+- **Pathway A · GenAI Critical Evaluation.** Read both required texts before consulting a tool. Ask it to evaluate a specific inference and check its claims against the original pages, captions, and contexts. In your one-page, single-spaced reflection, explain what it clarified, missed, or distorted. Include your principal prompt and a brief statement about how the tool contributed.
+- **Pathway B · Scholarly Critical Comparison.** Choose two published explanations of a focused foodways problem. Identify what each treats as evidence, compare their assumptions and the scale of their claims, then state your own assessment. Use the figures or published context descriptions to verify the comparison. Bring a question for discussion.
+
+See the [Weekly Reflections instructions](../assignments/index.qmd#weekly-reflections-24), [Week 11 syllabus entry](../syllabus.qmd#week-11-food-cuisine-and-feasting), and [lecture index](../lecture-notes/index.qmd#week-11-food-cuisine-and-feasting). Canvas provides official submission details.
+
+
+## Critical reading and interpretation practice
+
+### 1. Separate a plant remain from a recipe
+
+Charred maize appears beside a grinding stone. What can you infer, and what would you look for before claiming people brewed maize beer there?
+
+<details class="week11-feedback">
+<summary>Example response for question 1 — Separate a plant remain from a recipe</summary>
+
+Maize was present in the deposit, and grinding was possible in that setting. I would look for processing residues and for a dated association with heating vessels and features consistent with brewing.
+
+</details>
+
+<details class="week11-feedback">
+<summary>Explanation for question 1 — Separate a plant remain from a recipe</summary>
+
+Maize can be prepared in several ways. Independent traces of processing and liquid preparation help distinguish brewing from other uses.
+
+</details>
+
+### 2. Evaluate evidence for a feast
+
+A pit contains many bones and fragments of serving bowls. What could help distinguish one feast from repeated meals?
+
+<details class="week11-feedback">
+<summary>Example response for question 2 — Evaluate evidence for a feast</summary>
+
+I would check whether the pit represents one fill event or several layers and compare the amounts and serving equipment with similarly recovered household deposits. Refits and consistent burning or breakage could help reconstruct deposition.
+
+</details>
+
+<details class="week11-feedback">
+<summary>Explanation for question 2 — Evaluate evidence for a feast</summary>
+
+A high count can result from fragmentation or accumulation. Event timing and comparison with ordinary deposits help establish whether the assemblage was unusual.
+
+</details>
+
+### 3. Test the brewing interpretation
+
+In Room 2C at Cerro Baúl, choose two observations that support different parts of the brewing argument. What rival explanation could fit one of them?
+
+<details class="week11-feedback">
+<summary>Example response for question 3 — Test the brewing interpretation</summary>
+
+Sooted vats and ash suggest heating, and spent molle seeds support ingredient processing. The vats alone could have been used for another kind of cooking. Their association with molle waste and other specialized spaces makes brewing more plausible.
+
+</details>
+
+<details class="week11-feedback">
+<summary>Explanation for question 3 — Test the brewing interpretation</summary>
+
+Each trace answers a narrower question. The brewing claim draws strength from combining space, residue or discard, and vessel use.
+
+</details>
+
+### 4. Separate quantity from attendance
+
+The brewery had oversized jars and more than 28 cups. What can these observations suggest about scale? What extra evidence would help identify who took part?
+
+<details class="week11-feedback">
+<summary>Example response for question 4 — Separate quantity from attendance</summary>
+
+Jar capacity suggests substantial storage, and the cups support organized serving. I would compare access and the location of cup groups with independent evidence linking people or roles to the venue. Refills or reuse could change the number of people served.
+
+</details>
+
+<details class="week11-feedback">
+<summary>Explanation for question 4 — Separate quantity from attendance</summary>
+
+Storage capacity, vessel count, and attendance measure different things. A closure deposit also need not represent all equipment used at one time.
+
+</details>
+
+### 5. Compare explanations for matching cups
+
+What could distinguish repeated rounds of service from the allocation of matching cups to enduring social groups?
+
+<details class="week11-feedback">
+<summary>Example response for question 5 — Compare explanations for matching cups</summary>
+
+I would compare repeated arrangements of sets in contexts where access or group roles can be inferred independently. A pile of smashed matching cups supports coordinated equipment but could come from several occasions.
+
+</details>
+
+<details class="week11-feedback">
+<summary>Explanation for question 5 — Compare explanations for matching cups</summary>
+
+The two explanations predict different associations among vessels, spaces, and participants. Similar paint or shape supports matching without assigning a group identity.
+
+</details>
+
+### 6. Assess what a base mark can show
+
+A drinking vessel has a mark incised after firing. Give one material observation and two plausible interpretations. What could help distinguish them?
+
+<details class="week11-feedback">
+<summary>Example response for question 6 — Assess what a base mark can show</summary>
+
+The completed vessel was modified. It might identify who controlled the cup or how it was to be used. I would compare mark patterns across vessel forms and storage contexts, and seek evidence about contents for a beverage claim.
+
+</details>
+
+<details class="week11-feedback">
+<summary>Explanation for question 6 — Assess what a base mark can show</summary>
+
+When the mark was added is better supported than what it meant. Marks concentrated on bases could be visible during handling, but visibility alone does not establish the intended audience or meaning.
+
+</details>
+
+### 7. Connect drinking practices to identity
+
+What pattern would strengthen a claim that drinking at Cerro Baúl helped create a shared identity across differences? Give an alternative that could also produce stylistic variety.
+
+<details class="week11-feedback">
+<summary>Example response for question 7 — Connect drinking practices to identity</summary>
+
+Repeated use of different cup styles together in securely dated serving contexts, combined with independent evidence of linked communities, would strengthen the case. Style differences could also reflect local imitation or objects collected across time.
+
+</details>
+
+<details class="week11-feedback">
+<summary>Explanation for question 7 — Connect drinking practices to identity</summary>
+
+Identity is a claim about participation and relationships. Vessel styles provide evidence of visual practices and possible contact, while dated use contexts help test how those styles came together.
+
+</details>
+
+## Self-check
+
+Choose one Cerro Baúl observation. State a claim it supports, an interpretation that remains open, and the evidence that would help resolve it.
+
+<details class="week11-feedback">
+<summary>Example response for the Week 11 self-check — Separate trace and claim</summary>
+
+Joining fragments in different rooms with different degrees of burning support breakage and dispersal during closure. They leave open who used the cups or whether their final association represents one drinking event. Comparable groups of cups in dated use deposits would help assess routines before closure.
+
+</details>
+
+<details class="week11-feedback">
+<summary>Explanation for the Week 11 self-check — Separate trace and claim</summary>
+
+The formation of a deposit is itself an inference supported by refits and burning. To move from that deposit to a claim about past participants, find evidence nearer to the period and place of actual use.
+
+</details>
+
+## Required readings
+
+- Banning, E. B. 2026. [Food and Foodways in Archaeology](https://go.exlibris.link/CxfSJKgs). In *Archaeological Reasoning*, chapter 11, pp. 239–262.
+- Williams, Patrick Ryan, and Donna J. Nash. 2021. [Consuming Kero: Molle Beer and Wari Social Identity in Andean Peru](https://go.exlibris.link/Z2YBlq31). *Journal of Anthropological Archaeology* 63:101327.
+
+## Optional readings
+
+- Dietler, Michael. 2020. [Alcohol as Embodied Material Culture](https://go.exlibris.link/jVnXzN1j). In *Alcohol and Humans*, pp. 115–129.
+- Graff, Sarah R. 2020. [Archaeology of Cuisine and Cooking](https://go.exlibris.link/D3rVHvkr). *Annual Review of Anthropology* 49:337–354.
+- Hastorf, Christine Ann. 2017. [The Social Archaeology of Food](https://go.exlibris.link/GFwhtspy). See chapter 6, “Food Politics.”
+- Twiss, Katheryn C. 2019. [The Archaeology of Food](https://go.exlibris.link/42HbRsnD). See chapter 5, “Food and Politics.”
+
+### Case comparisons
+
+- Nash, Donna J. 2012. “The Art of Feasting: Building an Empire with Food and Drink.” In *Wari: Lords of the Ancient Andes*. Figures 56 and 68 show the later Inca pair and Cerro Baúl set discussed above.
+- Biwer, Matthew E., and colleagues. 2022. “Hallucinogens, Alcohol and Shifting Leadership Strategies in the Ancient Peruvian Andes.” *Antiquity* 96:142–158. The Quilcapampa context provides a comparison with Cerro Baúl.
