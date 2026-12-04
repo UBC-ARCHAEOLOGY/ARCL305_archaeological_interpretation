@@ -46,9 +46,11 @@ In [Week 2](week02.qmd), the section drawing showed why a flake beside a charcoa
 
 ### What makes a material trace significant?
 
-Urban and Schortman (2019:1–2) describe finding fragments of conch shell at La Sierra, an inland site in the Naco Valley of northwestern Honduras. Identifying the fragments gave them something to explain. Their occurrence inland and in an archaeological context made the find surprising, because the researchers had not expected imported shell. A coastal source would imply that the material moved, but it would not establish whether people acquired it through down-the-line exchange, direct travel or another route. The event shows how a find can become evidence when it challenges an expectation that the researchers can state and examine.
+Urban and Schortman (2019:1–2) describe finding fragments of conch shell at La Sierra, an inland site in the Naco Valley of northwestern Honduras. Identifying the fragments gave them something to explain. Their occurrence inland and in an archaeological context made the find surprising, because the researchers had not expected imported shell. The authors identify the Caribbean as the most likely source, at least 35 km away in a straight line. A coastal source would imply that the material moved, but it would not establish whether people acquired it through down-the-line exchange, direct travel or another route. The event shows how a find can become evidence when it challenges an expectation that the researchers can state and examine.
 
 Consider a **hypothetical workshop case** that we will follow this week. Several excavated compounds have fragments with firing defects, heat-altered features and finished pottery. Some comparable compounds have fewer traces of production. The record may support a claim about how pottery was made, where it was made or how producers organized exchange. Each claim has different requirements. An excavator can observe deformation, glaze and position. The conclusion that a concentration is a workshop depends on how those traces came to be together.
+
+![Follow the arrows from the recorded fragment to a claim about exchange. Identify the reasoning needed to connect the conch to a source and the further evidence needed to identify how it reached La Sierra. Week 3 lecture, slide 3. [Open full-size slide 3](figures/week03-lecture-slide-03.jpg).](figures/week03-lecture-slide-03.jpg){fig-alt="Three boxes run from present observations through inferential reasoning to claims about past behaviour and organization."}
 
 ### Three orientations toward archaeological knowledge
 
@@ -57,6 +59,10 @@ Consider a **hypothetical workshop case** that we will follow this week. Several
 ![Compare what each orientation takes seriously. In the workshop case, consistent recording helps establish a pattern, while interpreting a transfer as a gift or a sale requires evidence about what the exchange meant to participants. Source [ARCL305 Week 3 lecture, slide 4](../lecture-notes/index.qmd). [Open full-size figure](figures/week03-lecture-epistemologies.png).](figures/week03-lecture-epistemologies.png){fig-alt="The lecture slide compares positivism’s emphasis on observation and tests, idealism’s emphasis on meaning and intention, and realism’s emphasis on an independent past that constrains interpretation."}
 
 These approaches help us ask why the evidence should matter. Common sense may supply a candidate explanation, such as treating specialized pottery making as a paid occupation because that is familiar today. Explicit reasoning makes the assumption open to comparison with other ways of organizing labour. The archaeological record can constrain those comparisons without determining a single narrative.
+
+Trigger (1998:1–3) explains why systematic observation, attention to meaning, and constraints imposed by an external world can each inform archaeological work. Consider the workshop entrance. Measuring its size helps document access. Reconstructing who was allowed through it requires evidence about social practices. A well-recorded later wall might show that the entrance was blocked by the time the supposed workshop operated.
+
+Wylie (2017, Dewey lecture preprint pp. 3–4) returns to the [Fort Walsh example from Week 1](week01.qmd). The initial excavation focused on the fort’s buildings. Survey and excavation of the civilian townsite broadened the picture to household and commercial activities beyond the fort. For the workshop case, ask how surveying only the largest compounds would shape any later explanation of who produced pottery.
 
 ## Part II. Build and test explanations
 
@@ -70,13 +76,23 @@ A **linking argument** explains why a trace can support an inference about a pro
 
 **Induction** moves from observations to a provisional generalization, such as a recurring association of firing features and wasters in sampled compounds. **Abduction** proposes a possible explanation for a surprising pattern. For example, the concentration suggests repeated local firing. **Deduction** derives an expectation from a hypothesis and its conditions. If workshops routinely fired pots in a feature and debris was left in place, we should find production debris on associated surfaces. Recovering the expected trace increases support only to the extent that relevant alternatives predict it less well. Failing to find it counts more against the hypothesis if the surfaces are intact and sampling was adequate (Banning 2026:4–10; Orser 2015:69–88).
 
+A workshop could leave firing waste, and a later dump could also contain it. Concluding that a workshop must have stood there because you found waste is **affirming the consequent** (Orser 2015:71–72). Finding the waste gives you a reason to test the workshop explanation. Banning (2026:4–10) distinguishes a conclusion that follows necessarily from its premises from an abductive explanation that remains revisable. In this case, test the condition that the firing debris stayed where it formed. A refit between two fragments supports a common vessel. Their recorded positions help determine whether that vessel’s pieces stayed on the same surface.
+
 Urban and Schortman (2019:2–3) use **inference to the best explanation** to compare plausible accounts. Ask how much evidence each covers, which assumptions it needs, what could count against it, and whether it can make sense of new evidence without a string of exceptions. An inference goes beyond the observations and can be revised. **Equifinality** is one reason to keep alternatives in view: local production and disposal of waste made elsewhere may both leave dense concentrations. A formal hypothesis specifies enough to test an expectation. An underdeveloped suggestion can start inquiry, but it needs clearer assumptions or predictions before it can carry an explanation.
 
+![Use the first bullet to specify one finding that would weaken the workshop interpretation. Then use the second to explain why one empty sample might have limited force. Week 3 lecture, slide 8. [Open full-size slide 8](figures/week03-lecture-slide-08.jpg).](figures/week03-lecture-slide-08.jpg){fig-alt="The slide asks what evidence would count against an interpretation and distinguishes a meaningful test from treating one observation as decisive."}
+
+Urban and Schortman call an explanation’s ability to account for evidence acquired later **expandability** (2019:2). Suppose the working hypothesis is that firing occurred on an intact floor and some waste fell nearby. Finding another contemporary firing feature with refitting production debris on a comparable surface would extend the account’s reach. Finding fragments of the same vessel in a younger cut would require checking whether the source deposit was disturbed. State what kind of new evidence would make you revise the account.
+
 Smith (2017:521–522, 525–526) argues for empirically accountable social explanations and causal mechanisms. If workshop counts rise with population, that association leaves open the steps linking the two. More buyers could support specialist labour. Population and workshops could also rise together if a governing institution resettled producers. A useful hypothesis explains who acts, what connects their decisions, and where the candidate accounts yield different expectations. Correspondence asks whether claims fit the recorded evidence. Coherence asks whether claims at different levels work together. A coherent account still needs empirical tests (Trigger 2006:35–36).
+
+![Settlement size and workshop frequency might rise together. Propose one sequence of decisions that could connect them, then name a trace you would look for to differentiate it from a second mechanism. Week 3 lecture, slide 9. [Open full-size slide 9](figures/week03-lecture-slide-09.jpg).](figures/week03-lecture-slide-09.jpg){fig-alt="The lecture contrasts observed associations with explanations that specify a causal mechanism and expectations."}
 
 ## Part III. Three levels of archaeological theory
 
 ![Read the right-hand column first for a recurring pattern, then the middle column for a testable explanation of that pattern. The left-hand column gives broader principles that can inform the explanation. Source Urban and Schortman (2019:7, table 1.1), *Archaeological Theory in Practice*. [Open full-size figure](figures/week03-urban-levels.png).](figures/week03-urban-levels.png){fig-alt="Three columns compare high-level principles, middle-level explanations of recurring patterns, and low-level descriptions of relationships observed in the field."}
+
+![Read the lower box upward from observed patterns to explanations. Then read downward from a broad framework. Which empirical comparison could you derive from a question about the links between fuel costs and workshop location? Week 3 lecture, slide 11. [Open full-size slide 11](figures/week03-lecture-slide-11.jpg).](figures/week03-lecture-slide-11.jpg){fig-alt="The diagram arranges broad frameworks, testable social explanations and empirical generalizations vertically, with arrows in both directions between levels."}
 
 ### Start with a low-level generalization
 
@@ -100,9 +116,13 @@ The lecture illustrates the same distinctions with Boserup’s agricultural inte
 
 Binfordian middle-range reasoning asks how actions and formation processes produce spatial or material patterns. **Actualistic research** observes processes and their traces in the present through ethnoarchaeology, experiments or taphonomy. Binford’s observations at a Nunamiut hunting stand, for example, connected the distribution of debris with activities and discard. The lecture notes use small debris near an activity location and larger items tossed farther away to illustrate how measured relationships can yield expectations. Transfer to a past site requires checking relevant circumstances. Cleaning, duration of use and movement after deposition could change the pattern (lecture slides 19–21; Binford 1978).
 
+![Follow the path from surviving traces to past actions. In the workshop example, place the misfired sherd, the comparison firing, and the inference about how the defect formed in their respective positions. Week 3 lecture, slide 20. [Open full-size slide 20](figures/week03-lecture-slide-20.jpg).](figures/week03-lecture-slide-20.jpg){fig-alt="The lecture moves from observed traces through actualistic comparisons and formation research to inferred processes such as discard and activity organization."}
+
 At the hypothetical workshop, an experimental firing can help distinguish a heat-related defect from a break after burial. It evaluates the link between process and trace. To infer production **at that location**, also check the spatial and stratigraphic evidence connecting failures to an in-place firing feature. Hawkes’ ladder highlights why some claims require more inferential steps than others, and Schiffer’s formation analysis asks what altered those relationships. The difficulty of a claim depends on the evidence and warrants available in a particular case (lecture slides 16–17).
 
 ![In Hawkes’ ladder, the upward arrow marks increasingly insecure inference as the claims move from technology through subsistence and social organization toward spiritual life. The downward arrow marks increasing material visibility toward production and technology. At the workshop, firing defects compared with experimental pieces can help identify firing technology. A claim about who controlled labour requires other evidence, such as who could enter workshops, how tools and materials were supplied, and where pots went. Those observations can help compare household and institutional control. Source ARCL305 Week 3 lecture, slide 17. [Open full-size figure](figures/week03-lecture-hawkes.png).](figures/week03-lecture-hawkes.png){fig-alt="Hawkes’ ladder arranges technology, subsistence, social and political institutions, and spiritual life from bottom to top. The upward arrow marks increasingly insecure inference. The downward arrow marks increasing material visibility toward technology."}
+
+![Apply both prompts to one sherd. First ask which process produced its present position, then ask which additional steps are needed to infer who organized production. Week 3 lecture, slide 16. [Open full-size slide 16](figures/week03-lecture-slide-16.jpg).](figures/week03-lecture-slide-16.jpg){fig-alt="Two columns compare Hawkes’ concern with the warrants for claims and Schiffer’s concern with transformations between behaviour and the recorded deposit."}
 
 ### Mertonian empirical social theory
 
@@ -128,6 +148,8 @@ Suppose the larger concentration of defects survives the sampling checks and the
 | An institution provisions producers and directs deliveries. | Workshops and storage belong to the same phase and circulation system, with access and repeated deliveries concentrated through a restricted compound. | Secure production areas with independent access occur across many compounds and distribution repeatedly bypasses the proposed hub. |
 
 Neither distribution alone establishes its mechanism. Household workshops can satisfy institutional obligations, dispersed exchange can happen alongside central collection, and gifts or kin networks can move goods. Combine evidence with different dependencies. Sourcing can link pots to a production area. Dating can bear on when workshops and destinations were active. Access features and records of storage can bear on control. If all three depend on the same unverified phase assignment, apparent agreement may be misleading. This extends Week 2’s lesson about how evidence can challenge the categories that first made a pattern visible.
+
+![Start at empirical observations and choose one proposed mechanism. Give one pattern it predicts and one competing process that could produce that pattern. Week 3 lecture, slide 24. [Open full-size slide 24](figures/week03-lecture-slide-24.jpg).](figures/week03-lecture-slide-24.jpg){fig-alt="The diagram links household goods and production evidence to candidate mechanisms and testable expectations about access and distribution."}
 
 Lucas and Witmore (2022, supplementary) ask what commitment to theory can look like outside a single dominant paradigm. Start with a question and identify the work you need a concept to do. Compare the specific explanation with rivals, document the limits of the evidence and keep the theory open to revision.
 
@@ -285,20 +307,23 @@ The observation tests a specific expectation of the proposed mechanism. Workshop
 
 **Required**
 
-- Urban, Patricia A., and Edward M. Schortman. 2019. Explanation, Theory, and the Social Sciences. In *Archaeological Theory in Practice*, pp. 1–24. Routledge, Abingdon.
-- Smith, Michael E. 2017. Social Science and Archaeological Enquiry. *Antiquity* 91(356):520–528. [Publisher DOI](https://doi.org/10.15184/aqy.2017.19).
+- Urban, Patricia A., and Edward M. Schortman. 2019. Explanation, Theory, and the Social Sciences. In *Archaeological Theory in Practice*, pp. 1–24. Routledge, Abingdon. [UBC Library](https://go.exlibris.link/FNZYMdgk).
+- Smith, Michael E. 2017. Social Science and Archaeological Enquiry. *Antiquity* 91(356):520–528. [Publisher DOI](https://doi.org/10.15184/aqy.2017.19). [UBC Library](https://go.exlibris.link/JqGlSTJR).
 
 **Optional**
 
-- Banning, Edward B. 2026. Introduction: How Archaeologists Figure Things Out. In *Archaeological Reasoning: A Guide to Understanding the Past*, pp. 1–19. Bloomsbury Academic, New York.
-- Orser, Charles E., Jr. 2015. *Archaeological Thinking: How to Make Sense of the Past*. Chapters 1 and 4, pp. 1–25 and 69–88. Rowman & Littlefield, Lanham.
-- Trigger, Bruce G. 2006. Archaeological Interpretation. In *A History of Archaeological Thought*, 2nd ed., pp. 26–38. Cambridge University Press.
+- Banning, Edward B. 2026. Introduction: How Archaeologists Figure Things Out. In *Archaeological Reasoning: A Guide to Understanding the Past*, pp. 1–19. Bloomsbury Academic, New York. [UBC Library](https://go.exlibris.link/bLqGWpQm).
+- Orser, Charles E., Jr. 2015. *Archaeological Thinking: How to Make Sense of the Past*. Chapters 1 and 4, pp. 1–25 and 69–88. Rowman & Littlefield, Lanham. [UBC Library](https://go.exlibris.link/b9fd9QXn).
+- Trigger, Bruce G. 2006. Archaeological Interpretation. In *A History of Archaeological Thought*, 2nd ed., pp. 26–38. Cambridge University Press. [UBC Library](https://go.exlibris.link/JwV8ZlnP).
 
 **Supplementary**
 
 - Binford, Lewis R. 1978. Dimensional Analysis of Behavior and Site Structure: Learning from an Eskimo Hunting Stand. *American Antiquity* 43(3):330–361. [Publisher record](https://www.cambridge.org/core/journals/american-antiquity/article/dimensional-analysis-of-behavior-and-site-structure-learning-from-an-eskimo-hunting-stand/0305F6AE67A614CDCDC766CD08E4E240).
 - Lucas, Gavin, and Christopher Witmore. 2022. Paradigm Lost: What Is a Commitment to Theory in Contemporary Archaeology? *Norwegian Archaeological Review* 55(1):64–77. [Publisher DOI](https://doi.org/10.1080/00293652.2021.1986127).
 - Smith, Michael E. 2011. Empirical Urban Theory for Archaeologists. *Journal of Archaeological Method and Theory* 18:167–192. [Publisher DOI](https://doi.org/10.1007/s10816-010-9097-5).
+
+- Trigger, Bruce G. 1998. Archaeology and Epistemology: Dialoguing across the Darwinian Chasm. *American Journal of Archaeology* 102(1):1–34. [Stable article record](https://www.jstor.org/stable/506135).
+- Wylie, Alison. 2017. From the Ground Up: Philosophy and Archaeology. *Proceedings of the American Philosophical Association* 91:118–136. See pp. 3–4 in the supplied Dewey lecture preprint.
 
 ## Takeaway
 
