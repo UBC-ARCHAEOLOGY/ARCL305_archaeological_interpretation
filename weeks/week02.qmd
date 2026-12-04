@@ -56,6 +56,10 @@ Carver and Hummler (2024:3–10, figs. 1.1, 1.8) begin with what survives: limes
 
 A microscopic residue can help identify what was inside one vessel. A cluster of hearths and debris can help investigate how space was used within a building. Changing settlement distributions can bear on regional organization. These claims require different observations and different sampling. A single burned seed can establish the presence of a plant in a sampled deposit. It gives little basis for estimating the plant’s importance across a region.
 
+![Trace the sequence from valley to site to fragment. At which scale could you test where a task took place? At which could you test how settlements were distributed? Week 2 lecture, slide 4. [Open full-size slide 4](figures/week02-lecture-slide-04.jpg).](figures/week02-lecture-slide-04.jpg){fig-alt="The lecture juxtaposes a landscape, an excavation, a fragment and a magnified material texture to illustrate the scales of evidence."}
+
+Fagan and Durrani (2022:38–39) contrast intensive survey with a search for conspicuous sites. In a hypothetical valley, a bare field and a wooded slope might yield very different surface counts even if both were occupied. Before comparing settlement density, record what area was searched, how intensely, and what the ground surface allowed surveyors to see. Ask which observations can be compared on the same terms.
+
 Time has a scale too. A flake can be struck in an instant. A scatter may combine debris from several episodes. Before treating the hypothetical cluster as one meal and one toolmaking event, establish the time represented by the surface and the deposits you are comparing.
 
 ## Part II. Context, categories and association
@@ -70,6 +74,8 @@ Renfrew and Bahn (2020:50) distinguish three parts of a find’s context.
 | Provenience | Its horizontal and vertical position | Does the flake rest on the same surface as the charcoal patch or above it? |
 | Association | Relationships to finds and features | Do bones and flakes share a bounded deposit, or do their points only overlap on the plan? |
 
+![In the illustrated section, follow a boundary across the face. What would you record about that boundary and the objects on either side before assigning them to one deposit? Week 2 lecture, slide 5. [Open full-size slide 5](figures/week02-lecture-slide-05.jpg).](figures/week02-lecture-slide-05.jpg){fig-alt="A stratigraphic face with visible layers and stones illustrates matrix, location, and spatial association."}
+
 ![Follow the A–A′ line from plan to section. F1 looks close to the charcoal patch in plan, but it lies in later fill. F2 is farther away in plan and lies on the earlier surface. The section lets you evaluate which flake shares the patch’s context before arguing that the activities occurred together.](figures/week02-hearth-plan-section.svg){fig-alt="Hypothetical plan and aligned section. Flake F1 is closer to the charcoal patch horizontally but lies in later fill. Flake F2 rests at the earlier use surface beside the patch."}
 
 **Primary context** concerns material still at its original place of deposition. Even material deposited there can have been brought from another activity location before deposition. In **secondary context**, later movement has changed a find’s position. A flake in a redeposited fill can still preserve evidence of knapping technique while giving little leverage on where the knapping occurred. Precise recording lets us evaluate associations. Once those relationships are lost through unrecorded removal, an object’s shape alone can rarely recover them.
@@ -78,11 +84,21 @@ Renfrew and Bahn (2020:50) distinguish three parts of a find’s context.
 
 Schiffer’s distinction between **systemic context** and **archaeological context**, discussed by Carver and Hummler (2024:10–11) and Lucas (2012:99–102), connects a material’s role in ongoing practices with its position in a surviving record. A quern can be made, used, repaired, moved and reused as masonry before entering a collapse deposit. Its position in the collapse may bear on construction, while grinding wear reflects a separate episode in its life. Deposition can occur at different points along such a biography. Reuse, disturbance and excavation can change the recovered relationships afterward.
 
+![Follow one arrow between acquisition, making, use, repair or discard. Which part of the quern’s history might wear preserve, and which part would you investigate through its position in the wall? Week 2 lecture, slide 10. [Open full-size slide 10](figures/week02-lecture-slide-10.jpg).](figures/week02-lecture-slide-10.jpg){fig-alt="The slide uses an illustrated stone-tool sequence to show how making, use, maintenance, recycling and discard can leave different traces."}
+
 ### Build categories that answer the question
 
 An **attribute** is an observable or measurable property, such as the edge angle of a flake. An **artifact** is an object made, modified or used by people. An **ecofact** is a biological or environmental remain that bears on a question, such as charcoal that can inform a fuel study. A **feature** is a non-portable trace, such as a hearth, and can include several distinct contexts. These categories organize observations. Calling a set of finds an **activity area** takes a further argument connecting a distribution to a task.
 
+![Compare the whole flake with the magnified details. What can a measured edge angle help describe, and what other evidence would you need to infer how the edge was used? Week 2 lecture, slide 13. [Open full-size slide 13](figures/week02-lecture-slide-13.jpg).](figures/week02-lecture-slide-13.jpg){fig-alt="A stone flake appears beside magnified images of several edge areas at different scales."}
+
+![Inspect the boundary around the illustrated post. If the wood disappeared, what could remain in the ground to support an interpretation as a posthole? Week 2 lecture, slide 17. [Open full-size slide 17](figures/week02-lecture-slide-17.jpg).](figures/week02-lecture-slide-17.jpg){fig-alt="A buried post and surrounding stones illustrate how fixed features can leave boundaries or contrasting fills after the original materials decay."}
+
 A **depositional assemblage** is grouped by context. A **typological assemblage** is grouped by selected similarities, potentially across many deposits (Lucas 2012:194–196). Neither label establishes contemporaneity. Likewise, a **component** groups evidence assigned to a particular occupation or phase. It may span multiple layers and should be open to revision as the relationships are reassessed. Beyond the site, distinguish residential and specialized areas where the evidence allows, and check how survey coverage and visibility affect interpretations of the wider landscape.
+
+![Compare the near and far concentrations in this hearth schematic. The pattern suggests different discard zones. Which section observation or refit would help test that reading? Week 2 lecture, slide 19. [Open full-size slide 19](figures/week02-lecture-slide-19.jpg).](figures/week02-lecture-slide-19.jpg){fig-alt="A hearth-centred plan shows smaller fragments near the centre and coarser debris farther away."}
+
+![Compare grouping objects by the deposit they came from with grouping them by form. The slide describes a contemporary group. What would you check before calling the contents of this deposit contemporary? Week 2 lecture, slide 20. [Open full-size slide 20](figures/week02-lecture-slide-20.jpg).](figures/week02-lecture-slide-20.jpg){fig-alt="The slide pairs a deposit containing mixed objects with rows of objects sorted by form. A single deposit can hold pieces of different ages."}
 
 ## Part III. Formation, decay and preservation
 
@@ -91,6 +107,10 @@ A **depositional assemblage** is grouped by context. A **typological assemblage*
 Carver and Hummler (2024:10–11, figs. 1.9–1.10) describe an ongoing history of decay and dispersal. **Cultural formation processes** include cooking, cleaning, construction, demolition and excavation. **Natural formation processes** include erosion, sedimentation, chemical decay and animal burrowing. They can act together. People can dump debris in a hollow, where rainfall later sorts it, while roots cut across the deposits. Even after survival, recovery depends on what excavators sample and how they process it.
 
 ![In a hypothetical hearth deposit, firing produces ash, sweeping moves debris, burrowing mixes layers, burial affects what survives, and sampling affects what is found.](figures/week02-formation.svg){fig-alt="A formation sequence connects hearth use, swept discard, burrow disturbance, selective preservation and selective recovery. Each stage can change the evidence available for a claim."}
+
+![Look for clues to the order of collapse in the illustration. Pick one block and name an observation that might distinguish movement during collapse from later repositioning. Week 2 lecture, slide 25. [Open full-size slide 25](figures/week02-lecture-slide-25.jpg).](figures/week02-lecture-slide-25.jpg){fig-alt="A jumble of large stone blocks illustrates that what survives can move and change after a building is used."}
+
+![Use the decaying building as an analogy. Which differences between two collapsed buildings could reflect preservation conditions even if their occupants used similar materials? Week 2 lecture, slide 28. [Open full-size slide 28](figures/week02-lecture-slide-28.jpg).](figures/week02-lecture-slide-28.jpg){fig-alt="A partially collapsed timber building illustrates how weathering, decay, soil chemistry and other processes can alter the record."}
 
 Return to the scatter. If its surface is intact and the soil under the patch is heat-altered, burning in place gains support. If ash and debris are in a loose fill with no corresponding alteration beneath, dumping becomes more plausible, particularly if the deposit has a sharp boundary unrelated to the floor. Truncation or later resurfacing could also remove traces of heating. Record those alternatives instead of treating a single observation as decisive.
 
@@ -103,6 +123,8 @@ Return to the scatter. If its surface is intact and the soil under the patch is 
 The same activity can leave very different records in different soils. At Ozette, wet mud helped preserve Makah wooden objects and basketry that commonly decay on other sites (Renfrew and Bahn 2020:60–61). Dry and frozen settings can also preserve material that would otherwise be lost. At two similarly used hearths, one may yield identifiable seeds because they charred under suitable conditions and were recovered with flotation. Before treating their absence at the other hearth as evidence of a different diet, compare sampling, exposure to fire and preservation.
 
 Even rapid burial cannot make an entire site a snapshot. The debate over the **Pompeii premise** asks whether the material record can be treated as a preserved moment of living activity (Lucas 2012:102–105). A sealed room can preserve one moment of burial while containing objects left, removed or reused over a long period beforehand. A buried hearth may preserve its last firing especially well while containing residues of earlier firings. Sweeping can remove debris from its original position and create a new concentration that is itself evidence of cleaning (Lucas 2012:102–103).
+
+![Imagine a room sealed in one destruction event. Give one observation that could date that event and one object that might already have been old when the room was buried. Week 2 lecture, slide 31. [Open full-size slide 31](figures/week02-lecture-slide-31.jpg).](figures/week02-lecture-slide-31.jpg){fig-alt="The Pompeii premise slide uses standing ruins to prompt a distinction between the timing of burial and the longer history of the objects buried."}
 
 Experiments can help connect a process with consequences. Carver and Hummler (2024:16, fig. 1.15) describe an experimental mound at Sutton Hoo that stabilized after vegetation grew. Little material moved into its ditch. Comparing it with ancient ditch fills weakened simple mound erosion as the explanation and supported considering construction and later ploughing. Such **middle-range reasoning** tests how a process could produce a trace under known conditions. The further inference depends on how closely those conditions match the archaeological case.
 
@@ -122,7 +144,11 @@ Read the model from the bottom for the event sequence. Unit 100 existed before c
 
 If the hypothetical hearth contains several ash lenses with intact surfaces between them, a single episode becomes harder to defend. The lenses record repeated deposition. To infer repeated firing **at this hearth**, check for in-place burning rather than assuming each ash deposit formed there. Later cuts or burrows can bring earlier material into a later layer. Overlapping traces form a **palimpsest**, and **time averaging** can combine different episodes into one analytical unit. The combined sample may help characterize a long-term pattern while obscuring changes between episodes (Lucas 2012:106–109, fig. 6).
 
+![Find a buried deposit and a later intervention in the illustration. What physical contact would you have to see before recording which one came first? Week 2 lecture, slide 33. [Open full-size slide 33](figures/week02-lecture-slide-33.jpg).](figures/week02-lecture-slide-33.jpg){fig-alt="A cutaway landscape shows overlapping deposits and structures, illustrating how later activities can alter earlier layers."}
+
 Taylor and May (2024:807–810, figs. 2–3) distinguish recording unit relationships and building a matrix from the further work of grouping units into phases and periods. If two features lie below the same seal, both predate that seal. They need another link to show they were used together. Retain contact observations, context IDs, drawings, photographs and the logic of phase assignments so later researchers can retrace those decisions. That supports the findability, accessibility, interoperability and reusability of the records (Taylor and May 2024:805–806).
+
+Try following an archived layer number back to the drawing. If the archive has only a phase label, you cannot readily determine whether the phase groups units that physically touch or units correlated across trenches. Taylor and May’s workflow separates these steps so a later researcher can retain the observed sequence while testing another phasing.
 
 ![Follow the numbered unit from the drawn boundary into the stratigraphic record, then find where units are correlated and grouped by phase or period. Our profile and matrix model the recording steps. The later grouping supplies a further interpretation. James Stuart Taylor and Keith May (2024:807, fig. 2), [Antiquity](https://doi.org/10.15184/aqy.2024.60), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figure extracted without cropping its content. [Open full-size figure](figures/week02-taylor-may-fig2.png).](figures/week02-taylor-may-fig2.png){fig-alt="Taylor and May’s five-step workflow: number the unit, draw its boundaries, compile the stratigraphic record, correlate and group units by phase and period, then analyse finds and write the report."}
 
@@ -132,11 +158,19 @@ Taylor and May (2024:807–810, figs. 2–3) distinguish recording unit relation
 
 Wylie (2017:205–208) calls the concepts, technical methods and background knowledge that make data useful as evidence **scaffolding**. We rely on experiments and comparative marks to identify possible butchery, and on field conventions to map the bones’ contexts. These practices make the argument possible, but they can also hide material that does not fit established categories.
 
-In one example, Wylie (2017:209–210) describes work at the Roman Lankhills cemetery in Winchester that used oxygen and strontium measurements on tooth enamel to investigate origins and mobility. The project extracted new data from existing material. Assumptions about geographic baseline values and how isotope signatures relate to movement still mattered. Results did not consistently match earlier groupings into local and incoming individuals based partly on burial treatment. The material thus challenged the use of burial style as a direct marker of origin.
+![Use this conceptual illustration to follow the move from a curated sample to a measurement and a baseline comparison. Which new information comes from the instrument, and which step needs reference evidence? Week 2 lecture, slide 35. [Open full-size slide 35](figures/week02-lecture-slide-35.jpg).](figures/week02-lecture-slide-35.jpg){fig-alt="A tooth, plots and materials illustrate techniques for extracting measurements from existing collections and comparing them with reference data."}
+
+In one example, Wylie (2017:209–210) describes work at the Roman Lankhills cemetery in Winchester that used oxygen and strontium measurements on tooth enamel to investigate origins and mobility. The project extracted new data from existing material. Assumptions about geographic baseline values and how isotope signatures relate to movement still mattered. The isotope results did not consistently match earlier groupings into local and incoming individuals based partly on burial treatment. Wylie reports that burial treatment and isotopes agreed on the proposed central European origin in only one case. The oxygen measurements relate to drinking water and the strontium measurements to the geology reflected in food. Comparing both with reference values can narrow possibilities, although similar values can occur in different places (Wylie 2017:209–210, 222 n. 10). The material thus challenged the use of burial style as a direct marker of origin.
 
 ![Follow each route before comparing them. Burial treatment records funerary choices and helped shape earlier groupings. Enamel measurements compared with reference values constrain some accounts of origins and mobility. The mismatch tests the link between burial treatment and origin while leaving exact origins and identities uncertain. Based on Wylie (2017:209–210).](figures/week02-lankhills.svg){fig-alt="Two evidence paths at Lankhills contrast earlier groupings based partly on burial treatment with enamel isotope interpretations based on reference values. Their incomplete agreement weakens the use of burial treatment as a proxy for origin without settling identity."}
 
 Wylie (2017:212–214) also describes how comparison with houses that did not fit a typology based on Karanis, in Roman Egypt, exposed the limits of that typology. Recontextualizing old descriptions can matter as much as applying a new instrument. A third strategy uses new models to examine whether candidate processes would generate old patterns. In each case, identify what the original project recorded, why it grouped the observations as it did, and what an independent comparison can test.
+
+![Compare the house plans as teaching illustrations. If your type requires a second storey or an internal cooking space, how would you record a house that may lack both? Week 2 lecture, slide 34. [Open full-size slide 34](figures/week02-lecture-slide-34.jpg).](figures/week02-lecture-slide-34.jpg){fig-alt="Several different house plans illustrate similarities and differences that an established typology may fail to capture."}
+
+Wylie and Chapman (2015:3–5) treat archives and material records as sources that can question one another. In the hearth example, a field notebook might call a deposit a floor, while the section shows a boundary that cuts across it. If both records derive from the same excavation, check which observations were independently recorded and which one simply repeats the excavator’s interpretation.
+
+At Gila Naquitz in Oaxaca, Flannery and Reynolds used previously collected archaeological and palaeoecological data in a simulation of early subsistence (Wylie 2017:216–219). They varied assumptions about how a hypothetical group learned from experience. When they disabled feedback from prior choices, simulated performance peaked early and then fluctuated, unlike the archaeological pattern the researchers used for comparison. Like the simulation discussed in [Week 1](week01.qmd), this reuse tests whether specified processes can generate an outcome. It leaves open whether other processes could generate similar traces.
 
 ### Reassess the hearth and scatter
 
@@ -302,14 +336,19 @@ The proposed check combines technological relationships with context. Refitting 
 
 **Required**
 
-- Carver, Martin, and Madeleine Hummler. 2024. The Stuff. In *Archaeological Investigation*, 2nd ed., pp. 3–27. Routledge. [Chapter DOI](https://doi.org/10.4324/9781003185147-2).
-- Wylie, Alison. 2017. How Archaeological Evidence Bites Back: Strategies for Putting Old Data to Work in New Ways. *Science, Technology, & Human Values* 42(2):203–225. [Publisher DOI](https://doi.org/10.1177/0162243916671200).
+- Carver, Martin, and Madeleine Hummler. 2024. The Stuff. In *Archaeological Investigation*, 2nd ed., pp. 3–27. Routledge. [Chapter DOI](https://doi.org/10.4324/9781003185147-2). [UBC Library](https://go.exlibris.link/gX1ltYqt).
+- Wylie, Alison. 2017. How Archaeological Evidence Bites Back: Strategies for Putting Old Data to Work in New Ways. *Science, Technology, & Human Values* 42(2):203–225. [Publisher DOI](https://doi.org/10.1177/0162243916671200). [UBC Library](https://go.exlibris.link/4j9Y9K71).
 
 **Optional**
 
-- Lucas, Gavin. 2012. *Understanding the Archaeological Record*. Cambridge University Press, Cambridge.
+- Lucas, Gavin. 2012. *Understanding the Archaeological Record*. Cambridge University Press, Cambridge. [UBC Library](https://go.exlibris.link/LJ0tJVzC).
 - Renfrew, Colin, and Paul Bahn. 2020. What Is Left? The Variety of the Evidence. In *Archaeology: Theories, Methods, and Practice*, 8th ed., pp. 48–73. Thames & Hudson, London.
-- Taylor, James Stuart, and Keith May. 2024. Resurrecting, Reinterpreting and Reusing Stratigraphy: An Afterlife for Archaeological Data. *Antiquity* 98(399):805–820. [Publisher DOI](https://doi.org/10.15184/aqy.2024.60).
+- Taylor, James Stuart, and Keith May. 2024. Resurrecting, Reinterpreting and Reusing Stratigraphy: An Afterlife for Archaeological Data. *Antiquity* 98(399):805–820. [Publisher DOI](https://doi.org/10.15184/aqy.2024.60). [UBC Library](https://go.exlibris.link/HkwWJk4p).
+
+**Supplementary**
+
+- Fagan, Brian M., and Nadia Durrani. 2022. “Finding the Archive.” In *Archaeology: The Basics*, 4th ed. Routledge. [Chapter DOI](https://doi.org/10.4324/9781003183556-5).
+- Wylie, Alison, and Robert Chapman. 2015. “Material Evidence: Learning from Archaeological Practice.” In *Material Evidence: Learning from Archaeological Practice*, edited by Robert Chapman and Alison Wylie. Routledge.
 
 ## Takeaway
 
