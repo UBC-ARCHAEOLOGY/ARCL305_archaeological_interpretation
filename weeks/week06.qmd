@@ -49,11 +49,17 @@ A spindle can leave wear on the inside of a bowl. Finding wear is therefore rele
 
 Inference moves from a material trace to a proposition about the past. An argument gives others a way to assess whether that move is justified. An explanation addresses why or how something happened. Finding unusually large hearths, inferring preparation at scale and explaining why that activity was concentrated in one building are three distinct tasks. Site formation intervenes between any activity and recovery. A hearth may have been reused repeatedly, and refuse associated with it may have accumulated on a different timescale. **Equifinality** occurs when multiple histories yield the same observable pattern.
 
+![Begin with the recorded wear. State one inference about spindle use, identify what would justify it, and then pose a separate question about why people selected that bowl. Week 6 lecture, slide 5. [Open full-size slide 5](figures/week06-lecture-slide-05.jpg).](figures/week06-lecture-slide-05.jpg){fig-alt="The lecture distinguishes reasoning from trace to claim, justifying the inference, and explaining how or why an outcome occurred."}
+
 Smith (2023:38–40) traces how the debate over covering laws helped divert attention from how archaeologists actually support particular claims. A general relationship can guide a question, but its applicability to a specific deposit still requires argument. The renewed focus on warrants makes reasoning inspectable whether the claim concerns technology, politics or meaning.
 
 ### Claim, reason, evidence and warrant
 
 “Household production” is a topic. “People used these bowls to support spindles when spinning cotton” is a proposition. A reason might be that the wear is consistent with repeated spindle contact. Documented wear is the evidence for that reason. The warrant explains why this kind of contact should leave this pattern of wear and why that relationship applies to the recovered vessel. Backing could come from experiments and relevant comparanda. A rebuttal identifies conditions under which the link would weaken, such as independently documented wear from another use. A qualifier expresses the remaining strength and scope of the claim.
+
+![Start with the spindle-use claim. Identify the reason for it and the recorded observation that gives the reason support. Week 6 lecture, slide 9. [Open full-size slide 9](figures/week06-lecture-slide-09.jpg).](figures/week06-lecture-slide-09.jpg){fig-alt="Three boxes distinguish an archaeological claim, the reason offered for it, and evidence supporting that reason."}
+
+![Locate the link from data to claim, then find where backing and rebuttal enter. Use the bowl schematic below to give each box a concrete example. Week 6 lecture, slide 12. [Open full-size slide 12](figures/week06-lecture-slide-12.jpg).](figures/week06-lecture-slide-12.jpg){fig-alt="Toulmin’s diagram shows data, warrant, backing, qualifier and rebuttal connected to a claim."}
 
 ![Toulmin argument map. Abrasion at the bowl’s inner base is compatible with spindle use if repeated contact can produce that pattern. Comparative and experimental evidence supports the warrant, while other wear-producing uses challenge its specificity.](figures/week06-warrant.svg){fig-alt="Abrasion at the bowl’s inner base fits possible spindle use through a warrant about repeated contact. Backing supports that warrant and alternative wear processes challenge it."}
 
@@ -73,11 +79,17 @@ Ask what finding would make you revise a claim. If a building is interpreted as 
 
 Generate alternatives before treating a preferred account as secure. The causes may be compatible. A building can host gatherings during one period and function as a residence during another. Comparing explanations requires first deciding whether they address the same feature, spatial unit and time interval.
 
+![Choose a new observation you would look for in the communal-building case. Explain why finding it would matter beyond the evidence that suggested the interpretation. Week 6 lecture, slide 18. [Open full-size slide 18](figures/week06-lecture-slide-18.jpg).](figures/week06-lecture-slide-18.jpg){fig-alt="The map contrasts a story that can fit any known result with an explanation that generates a further test."}
+
 ### Analogy and models
 
 Artifact analogy compares features such as shape, material and traces of use. Ethnographic analogy draws on documented relationships among practices, materials and settings. A direct historical approach also requires evidence of historical connection. An analogy can start as a **heuristic** that generates a candidate hypothesis and become a **strengthened inference** as independent checks support the transfer. For example, if repeated spindle contact produces a comparable abrasion pattern across experimental bowls and documented use cases, check whether the recovered bowl shares the contact geometry and material conditions and whether other uses produce the same pattern. Its evidential force depends on a separate argument for transfer. Check both ends: establish the source-side relationship, then show that the conditions that made it work plausibly applied to the archaeological case. A familiar shape or a citation that repeats a claim supplies little backing when the relevant process is undocumented (Smith 2023:40–43; Wylie 1985:93–100).
 
+![Choose one check in each column. Which establishes that spindle contact produces the wear in a comparison case, and which bears on whether that comparison travels to the recovered bowl? Week 6 lecture, slide 22. [Open full-size slide 22](figures/week06-lecture-slide-22.jpg).](figures/week06-lecture-slide-22.jpg){fig-alt="Two columns distinguish strengthening comparative evidence from checking context and conditions in the archaeological case."}
+
 A model is also an argument (Smith 2023:49–51). The internal argument shows that chosen assumptions and rules generate a result. The external argument shows why those inputs and outputs bear on the archaeological record. A simulation of discard could produce an artifact concentration under its own rules. Before interpreting a concentration at a site, check whether sediment movement, collection boundaries and occupation duration make the simulated and recovered patterns comparable.
+
+![Suppose a discard simulation produces the expected concentration. Name a check on the behaviour of the model and a separate check on the actual site. Week 6 lecture, slide 24. [Open full-size slide 24](figures/week06-lecture-slide-24.jpg).](figures/week06-lecture-slide-24.jpg){fig-alt="Internal checks address assumptions, rules and simulated outputs. External checks address archaeological meaning, independent evidence and competing models."}
 
 ## Part III. Explain an outcome and specify its foil
 
@@ -85,6 +97,8 @@ A model is also an argument (Smith 2023:49–51). The internal argument shows th
 
 The lecture distinguishes three senses of explanation. The **pragmatic** sense asks whether an explanation enables successful action. If runoff is eroding a courtyard, diverting the water should slow the damage. The **semantic** sense makes an unfamiliar phenomenon intelligible through concepts. Calling repeated resurfacing *organized maintenance* helps us understand the repairs as coordinated activity. The traces may support coordination while leaving open who arranged the work and how. Concepts such as a modern maintenance department would import arrangements that the evidence has yet to establish. The **syntactic** sense asks how the statements fit together, such as whether a conclusion follows from a general relation and specified conditions.
 
+
+![Use the four labels to ask different questions about the same resurfacing episode. Which would require observing several links in a sequence, and which would ask what the resurfacing contributed to? Week 6 lecture, slide 25. [Open full-size slide 25](figures/week06-lecture-slide-25.jpg).](figures/week06-lecture-slide-25.jpg){fig-alt="Four boxes distinguish covering-law, systemic, functional and mechanism-based explanations. The guide adds an interpretive lens in the table below."}
 
 | Approach | What it tries to establish | What to ask of the evidence |
 |---|---|---|
@@ -104,13 +118,19 @@ Mechanisms can be **cognitive**, such as recognizing wear and deciding when to r
 
 A contrastive question asks why P occurred rather than Q. Compare a concentration of serving vessels in a large building with ordinary dwellings of the same period. This question directs attention toward differences in activities, recovery and deposition between buildings. Asking instead why the concentration occurs in one phase of the same building directs attention toward changes through time. The foil controls which features of an explanation are relevant (Fogelin 2007:613–619). Comparisons work best when recovery and occupation histories are comparable or differences can be accounted for.
 
+![Compare the two questions about Site A. Apply that change of foil to the building with serving vessels. Which new observations would matter when you move from comparing buildings to comparing phases? Week 6 lecture, slide 27. [Open full-size slide 27](figures/week06-lecture-slide-27.jpg).](figures/week06-lecture-slide-27.jpg){fig-alt="The slide gives several contrasts, including why one site grew rather than remaining small and why it became larger than another site."}
+
 ## Part IV. Compare explanations and use parsimony carefully
 
 ### From reasoning forms to IBE
 
 A deduction derives an expected observation from a hypothesis and auxiliary conditions. An induction generalizes from observed cases, with strength depending on the evidence and its representativeness. Abductive reasoning proposes a possible explanation for a pattern. **Inference to the best explanation** (IBE) compares the explanatory merits of candidates and provisionally favours the strongest. Terminology varies, and the distinction here separates generating a candidate from evaluating it. Observing a prediction of one hypothesis does not establish that hypothesis if its rivals predict the same observation.
 
+![Trace the comparison from plausible hypotheses to provisional preference. At which step would you check whether routine dumping has been left out of the account of serving vessels? Week 6 lecture, slide 30. [Open full-size slide 30](figures/week06-lecture-slide-30.jpg).](figures/week06-lecture-slide-30.jpg){fig-alt="Five steps move from observations through possible accounts and comparison to a provisional preference."}
+
 Fogelin (2007:603–613) argues that both processual and postprocessual archaeologists use this kind of comparison. In his discussion of explanatory virtues (2007:618–620), look for empirical breadth, generality, modesty of commitments, consistency with well-supported knowledge, testability, simplicity, and, as the seventh virtue, accounting for multiple foils. The virtues can pull in different directions. Empirical breadth concerns how much evidence an explanation accounts for. A multiplicity of foils tests its relevance across several explicit contrasts. The lecture’s **expandability** concerns whether a model can incorporate new evidence or processes while keeping the reasoning traceable. Keep track of which evidence each explanation accounts for and which claims were added mainly to rescue it. The **bad-lot problem** remains even when one candidate ranks first. A missing candidate could account for the pattern better.
+
+Cabrera (2023:1867–1869) explains why the best account in a short list can still lose to an alternative that was never considered. Background knowledge can help build the list. In the building example, use [Week 2](week02.qmd) to ask whether cleaning, discard, or later redeposition could have produced the same concentration. Those alternatives can change what you need to observe next.
 
 ![A concentration of serving vessels could result from episodic deposition or gradual discard. Stratigraphy tests timing. Meal scale and participation require further evidence.](figures/week06-alternatives.svg){fig-alt="Separate tests address deposition timing, meal scale and participation. Episodic deposits alone leave both household and communal gatherings possible."}
 
@@ -120,13 +140,21 @@ Pragmatic simplicity is useful when a model is easier to use or makes otherwise 
 
 In formal model comparisons, the issue can be relative flexibility, including how easily parameter choices let a model reproduce accidental features of a dataset. Prefer a model with fewer unsupported commitments when it explains the relevant observations comparably well and the comparison supports that preference. This can reduce false positives while raising the risk of overlooking genuinely complex causes. Older traits sometimes have causal priority, and one process may entail another. Either inference needs support for the proposed relationship. Neither can be inferred from simplicity alone (Lin et al. 2026:69–77).
 
+![Read the two error types against the distance-decay example below. What cause might you infer too readily, and what real behaviour might you miss if you accepted the simplest model too quickly? Week 6 lecture, slide 35. [Open full-size slide 35](figures/week06-lecture-slide-35.jpg).](figures/week06-lecture-slide-35.jpg){fig-alt="The slide contrasts falsely inferring a complex cause with overlooking one that actually operated."}
+
 Lin et al. (2026:76–77) discuss modelling in which variation in mobility, discard rate or both could account for a distance-decay pattern in Paleolithic lithic assemblages. In the lecture's schematic extension, suppose the abundance of a raw material declines with distance from its source. A neutral transport-and-discard model reproduces the broad decline. That finding licenses silence about additional causes for this pattern. It leaves planning, risk management and social signalling possible. To evaluate them, look for independently discriminating patterns, such as evidence about transport or curation that the neutral model fails to predict. The example is a schematic explanation of the logic summarized by Lin et al. (2026:76–77). It supplies no measured distances, fitted coefficients or site-specific conclusion.
 
 ## Part V. Keep a traceable interpretation
 
 ### From records through hypotheses to a reconstruction
 
-Campanaro (2021:423–428, figs. 5–8) asks whether the atrium of the House of the Greek Epigrams at Pompeii had a roof in its final phase. The alternatives are an inward-sloping Tuscan atrium roof with a central opening (*compluvium*) and an open court with simple overhanging eaves. Figure 7 records a tufa *impluvium* (rainwater basin, R.1.5/R.3.6) and the cistern beneath it (R.3.8). These records support the water-collection hypothesis (H.2.2), which both accounts in Figure 8 incorporate. The roofed account additionally links the basin to a prestige renovation (H.2.1) that Campanaro associates with Second Style decoration, an inward-draining roof and a coffered ceiling. The basin thus helps explain how the space worked under either reconstruction. The proposed renovation gives it a further role in the roofed account.
+![Find the point where an archived record becomes part of a hypothesis and the point where hypotheses form competing accounts. Keep those two steps separate in the atrium example. Week 6 lecture, slide 39. [Open full-size slide 39](figures/week06-lecture-slide-39.jpg).](figures/week06-lecture-slide-39.jpg){fig-alt="The lecture maps record selection, hypothesis formation, comparison, provisional choice, uncertainty, revision and documentation."}
+
+Campanaro (2021:423–428, figs. 5–8) asks whether the atrium of the House of the Greek Epigrams at Pompeii had a roof in its final phase. The alternatives are an inward-sloping Tuscan atrium roof with a central opening (*compluvium*) and an open court with simple overhanging eaves. Figure 7 records a tufa *impluvium* (rainwater basin, R.1.5/R.3.6), the cistern beneath it (R.3.8), and a channel in the cistern shaft (R.3.9). These records support the water-collection hypothesis (H.2.2), which both accounts in Figure 8 incorporate. The roofed account additionally links the basin to a prestige renovation (H.2.1) that Campanaro associates with Second Style decoration, an inward-draining roof and a coffered ceiling. The basin thus helps explain how the space worked under either reconstruction. The proposed renovation gives it a further role in the roofed account.
+
+![Start in the record table. Follow the blue diamond for the basin, the orange diamond for the cistern and the blue cross for the channel in the cistern shaft. Locate all three symbols at H.2.2, then check what H.2.1 draws on. Campanaro (2021:427, fig. 7), [publisher article](https://doi.org/10.1017/eaa.2021.6). [Open full-size figure 7](figures/week06-campanaro-fig7.png).](figures/week06-campanaro-fig7.png){fig-alt="Two tables connect named atrium records to hypotheses using coloured symbols. The water collection hypothesis draws on the basin, cistern and channel. The prestige hypothesis combines the basin with the covered-space hypothesis."}
+
+![Find the shared H.2.2 row, then compare H.2.1 and the covered or partially covered hypotheses. Match the blue A1 column and the yellow A2 column to the corresponding reconstructions. The images are model outputs formed from those choices. Campanaro (2021:428, fig. 8), [publisher article](https://doi.org/10.1017/eaa.2021.6). [Open full-size figure 8](figures/week06-campanaro-fig8.png).](figures/week06-campanaro-fig8.png){fig-alt="A hypothesis matrix and two digital reconstructions compare A1, an inward-draining Tuscan roof keyed blue, and A2, a partially unroofed space with overhanging eaves keyed yellow. Both use the water-collection hypothesis."}
 
 Campanaro provisionally favours the Tuscan roof as the account that best fits the available evidence. This ranking depends in part on how the features are dated and linked. The pipeline records those links so new excavation evidence or a rediscovered photograph can change a hypothesis and trigger a fresh comparison.
 
@@ -151,6 +179,8 @@ The lecture’s hypothetical building contains serving and drinking vessels, hig
 Archaeological interpretations can affect accounts of migration, ancestry, identity and heritage. Be explicit when a material distribution supports a statement about artifact movement but carries very little leverage on who moved or how they identified themselves. Where interpretations bear on living communities, document whose knowledge is relevant, what can appropriately be shared and who has authority to interpret or disclose it.
 
 Common failures include changing the scale of a claim mid-argument, double-counting clues produced by one depositional event, and using an impressive citation without checking what supports the warrant. GenAI can suggest candidates or counterexamples for critical evaluation. Its output supplies neither an archaeological observation nor scholarly backing by itself. Follow the course's verification requirements.
+
+The [Week 6 lecture materials](../lecture-notes/index.qmd#week-6-explanation-and-making-arguments) are available through the course lecture index.
 
 ### Connections across weeks
 
@@ -320,17 +350,19 @@ Compatibility only asks whether the result could occur under a candidate account
 
 **Required**
 
-- Lin, Sam C., Ross Pain, and Alex Mackay. 2026. On the Use of Parsimony in Archaeological Reasoning. *American Antiquity* 91(1):64–81. [Publisher DOI](https://doi.org/10.1017/aaq.2025.30).
-- Smith, Michael E. 2023. Making Good Arguments in Archaeology. In *Discourse and Argumentation in Archaeology: Conceptual and Computational Approaches*, edited by Cesar Gonzalez-Perez, Patricia Martin-Rodilla, and Martín Pereira-Fariña, pp. 37–54. Springer, Cham. [Publisher DOI](https://doi.org/10.1007/978-3-031-37156-1_3).
+- Lin, Sam C., Ross Pain, and Alex Mackay. 2026. On the Use of Parsimony in Archaeological Reasoning. *American Antiquity* 91(1):64–81. [Publisher DOI](https://doi.org/10.1017/aaq.2025.30). [UBC Library](https://go.exlibris.link/C5y9rVq5).
+- Smith, Michael E. 2023. Making Good Arguments in Archaeology. In *Discourse and Argumentation in Archaeology: Conceptual and Computational Approaches*, edited by Cesar Gonzalez-Perez, Patricia Martin-Rodilla, and Martín Pereira-Fariña, pp. 37–54. Springer, Cham. [Publisher DOI](https://doi.org/10.1007/978-3-031-37156-1_3). [UBC Library](https://go.exlibris.link/HZX91t0z).
 
 **Optional**
 
-- Campanaro, Danilo Marco. 2021. Inference to the Best Explanation (IBE) and Archaeology: Old Tool, New Model. *European Journal of Archaeology* 24(3):412–432. [Publisher DOI](https://doi.org/10.1017/eaa.2021.6).
-- Fogelin, Lars. 2007. Inference to the Best Explanation: A Common and Effective Form of Archaeological Reasoning. *American Antiquity* 72(4):603–626.
+- Campanaro, Danilo Marco. 2021. Inference to the Best Explanation (IBE) and Archaeology: Old Tool, New Model. *European Journal of Archaeology* 24(3):412–432. [Publisher DOI](https://doi.org/10.1017/eaa.2021.6). [UBC Library](https://go.exlibris.link/z9lDvrrC).
+- Fogelin, Lars. 2007. Inference to the Best Explanation: A Common and Effective Form of Archaeological Reasoning. *American Antiquity* 72(4):603–626. [UBC Library](https://go.exlibris.link/HhkxsX2C).
 
 **Supplementary**
 
 - Wylie, Alison. 1985. The Reaction against Analogy. *Advances in Archaeological Method and Theory* 8:63–111.
+
+- Cabrera, Frank. 2023. Inference to the Best Explanation: An Overview. In *Handbook of Abductive Cognition*, edited by Lorenzo Magnani. Springer. [Chapter DOI](https://doi.org/10.1007/978-3-031-10135-9_77).
 
 ## Takeaway
 
